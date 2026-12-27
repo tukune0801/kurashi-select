@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="毎日の暮らしに、ちょっと便利とお気に入りを。くらしセレクトの商品紹介サイトです。">
+<title>くらしセレクト｜暮らしのおすすめ</title>
+<style>
+:root{--ink:#252a28;--muted:#6d7771;--paper:#faf9f5;--green:#315c4b;--line:#e6e5dd;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-family:Georgia,serif;font-size:23px;font-weight:700;letter-spacing:.02em;color:var(--green)}
+.nav small{color:var(--muted);font-size:12px}
+.hero{padding:56px 0 42px;background:linear-gradient(120deg,#edf1e9,#f8f4e9)}
+.hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+.eyebrow{color:var(--green);font-size:12px;font-weight:700;letter-spacing:.14em}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.25;margin:12px 0 16px;letter-spacing:.02em}
+.hero p{color:#56615a;max-width:520px;margin:0}
+.hero-art{min-height:190px;border-radius:22px;background:linear-gradient(135deg,#d9e2d5,#f0e7d4);display:grid;place-items:center;color:var(--green);font-size:54px}
+section{padding:34px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:18px}
+h2{font-size:23px;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.categories{display:flex;gap:9px;overflow:auto;padding:2px 0 12px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:9px 15px;white-space:nowrap;font-size:13px;cursor:pointer}
+.chip.active{background:var(--green);color:#fff;border-color:var(--green)}
+.tools{display:flex;gap:10px;margin:12px 0 20px}
+input{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden}
+.photo{height:145px;background:#f0f0e9;display:grid;place-items:center;color:#849087;font-size:36px}
+.card-body{padding:15px}.tag{font-size:11px;color:var(--green);font-weight:700}
+.card h3{font-size:16px;margin:5px 0 7px}.card p{font-size:13px;color:var(--muted);margin:0 0 13px}
+.btn{display:block;text-align:center;padding:10px;border-radius:10px;background:#e8eee8;color:#315c4b;font-size:13px;font-weight:700}
+.notice{margin-top:22px;padding:14px 16px;background:#f1eee5;border-radius:12px;color:#665f50;font-size:12px}
+footer{margin-top:24px;padding:28px 0;background:#273a32;color:#eaf0e9;font-size:12px}
+footer p{color:#c5d0c8}.footer-links{display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:700px){.hero{padding:38px 0 30px}.hero-inner{grid-template-columns:1fr}.hero-art{min-height:110px;font-size:40px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.photo{height:112px}.card-body{padding:12px}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:390px){.grid{grid-template-columns:1fr 1fr}.card h3{font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#">くらしセレクト</a><small>暮らしのおすすめを、ひとつずつ。</small></div></header>
+<main>
+<section class="hero"><div class="wrap hero-inner"><div><div class="eyebrow">LIFE STYLE SELECT</div><h1>毎日の暮らしに、<br>ちょっと便利とお気に入りを。</h1><p>キッチン用品、生活雑貨、美容アイテム、家電など。使う人の目線で、暮らしに役立つ商品を紹介します。</p></div><div class="hero-art" aria-hidden="true">⌂　✳　♧</div></div></section>
+<section class="wrap"><div class="section-head"><div><h2>カテゴリーから探す</h2><p>気になるジャンルを選んでください。</p></div></div>
+<div class="categories" id="categories">
+<button class="chip active" data-category="すべて">すべて</button>
+<button class="chip" data-category="生活便利グッズ">生活便利グッズ</button>
+<button class="chip" data-category="キッチン用品">キッチン用品</button>
+<button class="chip" data-category="美容・コスメ">美容・コスメ</button>
+<button class="chip" data-category="家電・ガジェット">家電・ガジェット</button>
+<button class="chip" data-category="収納・インテリア">収納・インテリア</button>
+</div>
+<div class="tools"><input id="search" type="search" placeholder="商品名・キーワードで検索" aria-label="商品検索"></div>
+<div class="grid" id="products"></div>
+<div class="notice">※掲載商品・価格・在庫・リンクは公開前に確認してください。現在は開発用サンプル表示です。広告・アフィリエイトリンクを掲載する際は、利用するサービスの規約に従い、広告であることを分かりやすく表示します。</div>
+</section>
+</main>
+<footer><div class="wrap"><strong>くらしセレクト</strong><p>毎日の暮らしに役立つ商品を、わかりやすく紹介します。</p><div class="footer-links"><a href="#">運営者情報（準備中）</a><a href="#">プライバシーポリシー（準備中）</a><a href="#">お問い合わせ（準備中）</a></div><p>© くらしセレクト</p></div></footer>
+<script>
+const products = [
+ {name:"おすすめ商品 01",category:"生活便利グッズ",desc:"商品の特徴や便利な使い方をここに記載します。",icon:"✧"},
+ {name:"おすすめ商品 02",category:"キッチン用品",desc:"毎日の料理をサポートする商品の紹介欄です。",icon:"◇"},
+ {name:"おすすめ商品 03",category:"美容・コスメ",desc:"使用感や選ぶポイントをわかりやすく紹介します。",icon:"❀"},
+ {name:"おすすめ商品 04",category:"家電・ガジェット",desc:"暮らしを快適にする機能を紹介する欄です。",icon:"⌁"},
+ {name:"おすすめ商品 05",category:"収納・インテリア",desc:"部屋づくりに役立つポイントを紹介します。",icon:"⌂"},
+ {name:"おすすめ商品 06",category:"生活便利グッズ",desc:"商品の魅力やおすすめする理由を記載します。",icon:"＋"}
+];
+let selected="すべて";
+const grid=document.getElementById("products");
+function render(){
+ const q=document.getElementById("search").value.trim().toLowerCase();
+ const shown=products.filter(p=>(selected==="すべて"||p.category===selected)&&(p.name+p.category+p.desc).toLowerCase().includes(q));
+ grid.innerHTML=shown.map(p=>`<article class="card"><div class="photo" aria-hidden="true">${p.icon}</div><div class="card-body"><div class="tag">${p.category}</div><h3>${p.name}</h3><p>${p.desc}</p><span class="btn">商品情報・リンク準備中</span></div></article>`).join("")||"<p>該当する商品はありません。</p>";
+}
+document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{document.querySelector(".chip.active").classList.remove("active");b.classList.add("active");selected=b.dataset.category;render()}));
+document.getElementById("search").addEventListener("input",render);
+render();
+</script>
+</body></html>
