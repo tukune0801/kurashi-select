@@ -28,7 +28,7 @@ h2{font-size:23px;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);fon
 input{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden}
-.photo{height:145px;background:#f0f0e9;display:grid;place-items:center;color:#849087;font-size:36px}
+.photo{height:180px;background:#f0f0e9;display:grid;place-items:center;color:#849087;font-size:36px;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}.price{font-size:15px;font-weight:700;color:var(--green);margin:0 0 10px}
 .card-body{padding:15px}.tag{font-size:11px;color:var(--green);font-weight:700}
 .card h3{font-size:16px;margin:5px 0 7px}.card p{font-size:13px;color:var(--muted);margin:0 0 13px}
 .btn{display:block;text-align:center;padding:10px;border-radius:10px;background:#e8eee8;color:#315c4b;font-size:13px;font-weight:700}
@@ -54,25 +54,99 @@ footer p{color:#c5d0c8}.footer-links{display:flex;gap:18px;flex-wrap:wrap}
 </div>
 <div class="tools"><input id="search" type="search" placeholder="商品名・キーワードで検索" aria-label="商品検索"></div>
 <div class="grid" id="products"></div>
-<div class="notice">※掲載商品・価格・在庫・リンクは公開前に確認してください。現在は開発用サンプル表示です。広告・アフィリエイトリンクを掲載する際は、利用するサービスの規約に従い、広告であることを分かりやすく表示します。</div>
+<div class="notice">【PR】このページには楽天アフィリエイトの広告リンクが含まれます。価格は2026年12月28日確認時点のものです。最新価格は商品ページで確認してください。</div>
 </section>
 </main>
 <footer><div class="wrap"><strong>くらしセレクト</strong><p>毎日の暮らしに役立つ商品を、わかりやすく紹介します。</p><div class="footer-links"><a href="#">運営者情報（準備中）</a><a href="#">プライバシーポリシー（準備中）</a><a href="#">お問い合わせ（準備中）</a></div><p>© くらしセレクト</p></div></footer>
 <script>
 const products = [
- {name:"おすすめ商品 01",category:"生活便利グッズ",desc:"商品の特徴や便利な使い方をここに記載します。",icon:"✧"},
- {name:"おすすめ商品 02",category:"キッチン用品",desc:"毎日の料理をサポートする商品の紹介欄です。",icon:"◇"},
- {name:"おすすめ商品 03",category:"美容・コスメ",desc:"使用感や選ぶポイントをわかりやすく紹介します。",icon:"❀"},
- {name:"おすすめ商品 04",category:"家電・ガジェット",desc:"暮らしを快適にする機能を紹介する欄です。",icon:"⌁"},
- {name:"おすすめ商品 05",category:"収納・インテリア",desc:"部屋づくりに役立つポイントを紹介します。",icon:"⌂"},
- {name:"おすすめ商品 06",category:"生活便利グッズ",desc:"商品の魅力やおすすめする理由を記載します。",icon:"＋"}
+ {
+  "name": "滑らないハンガー スリム",
+  "category": "生活便利グッズ",
+  "price": "1,680円〜",
+  "desc": "服がずり落ちるクローゼットに。薄いので場所も取りません。",
+  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/eunicedress/cabinet/item4/euni-53r2.jpg?_ex=240x240",
+  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9166d2.4cec0d4a.5b9166d3.a0596b7b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feunicedress%2Feuni-53%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+ },
+ {
+  "name": "猫用ハンモック",
+  "category": "生活便利グッズ",
+  "price": "3,970円",
+  "desc": "冬の窓辺で丸くなる猫に。包まれる寝床が好きな子へ。",
+  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/raramart-phoenix/cabinet/ns00199/imgrc0114092725.jpg?_ex=800x800",
+  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9166d2.4cec0d4a.5b9166d3.a0596b7b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fraramart-phoenix%2Fns00199%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+ },
+ {
+  "name": "Yunth 生ビタミンC美白美容液",
+  "category": "美容・コスメ",
+  "price": "3,960円〜",
+  "desc": "くすみや毛穴が気になる肌に。レビュー45,705件の生ビタミンC美容液です。",
+  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/yunth/cabinet/07827163.jpg?_ex=240x240",
+  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9198bc.4c3f3e0f.5b9198bd.ffcf6f83/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyunth%2F10000000%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+ },
+ {
+  "name": "Hagoogi 充電式湯たんぽ 2個セット",
+  "category": "生活便利グッズ",
+  "price": "5,380円",
+  "desc": "布団に入った瞬間の冷たさを毎晩我慢してませんか。お湯いらずの充電式湯たんぽです。",
+  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hagoogi/cabinet/imgrc0096677938.jpg?_ex=240x240",
+  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9198bc.4c3f3e0f.5b9198bd.ffcf6f83/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhagoogi%2Flxe-set%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+ },
+ {
+  "name": "LOWYA 着る毛布 GROONY",
+  "category": "生活便利グッズ",
+  "price": "2,990円",
+  "desc": "暖房つけっぱなしは乾燥します。着る毛布ならソファでもデスクでも暖かいです。",
+  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/low-ya/cabinet/vg/groony/vg-groony_1.jpg?_ex=240x240",
+  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b88f5ff.8b2dcd2a.5b88f600.8a48d4e6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flow-ya%2Fvg-groony%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+ },
+ {
+  "name": "ライフジョイ 電気敷毛布",
+  "category": "家電・ガジェット",
+  "price": "2,970円",
+  "desc": "布団が冷たくて寝つけない夜に。日本製の電気敷毛布です。",
+  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifejoy-shop/cabinet/jbs401/jbs401_01.jpg?_ex=240x240",
+  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b8a1d6a.b1b0df3f.5b8a1d6b.8b40bdaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifejoy-shop%2Fjbs401%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+ },
+ {
+  "name": "マワリーナDX 冷蔵庫回転台",
+  "category": "キッチン用品",
+  "price": "2,728円",
+  "desc": "冷蔵庫の中で回して取り出す。調味料ラックの省スペース収納です。",
+  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/cogit/cabinet/page/093965_0605.jpg?_ex=240x240",
+  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9228bb.8223ce5e.5b9228bc.ae0c9d06/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcogit%2F093965%2F%3FvariantId%3D093965&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+ },
+ {
+  "name": "キッチン マグネットフック",
+  "category": "収納・インテリア",
+  "price": "2,380円",
+  "desc": "冷蔵庫やレンジフードに付けて収納。360度回転する強力マグネットフックです。",
+  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/bestselectmart/cabinet/gds/gds_009/gds-0090_00.jpg?_ex=240x240",
+  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9228bb.8223ce5e.5b9228bc.ae0c9d06/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbestselectmart%2Fse-gds-0090%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+ },
+ {
+  "name": "シートクッションボックス",
+  "category": "収納・インテリア",
+  "price": "3,720円",
+  "desc": "車のシートに固定できる収納ボックス。保冷・保温にも使えます。",
+  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifelivecmz/cabinet/car/car_013/car-0136_00.jpg?_ex=240x240",
+  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9228bb.8223ce5e.5b9228bc.ae0c9d06/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifelivecmz%2Ffb-car-0136%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+ },
+ {
+  "name": "フットパウダー 靴 消臭",
+  "category": "生活便利グッズ",
+  "price": "2,480円",
+  "desc": "靴のにおいが気になる日に。入れておくだけの消臭パウダーです。",
+  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/brownie00/cabinet/imgrc0097880854.jpg?_ex=240x240",
+  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b8a1d6a.b1b0df3f.5b8a1d6b.8b40bdaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrownie00%2Fwc-001%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+ }
 ];
 let selected="すべて";
 const grid=document.getElementById("products");
 function render(){
  const q=document.getElementById("search").value.trim().toLowerCase();
  const shown=products.filter(p=>(selected==="すべて"||p.category===selected)&&(p.name+p.category+p.desc).toLowerCase().includes(q));
- grid.innerHTML=shown.map(p=>`<article class="card"><div class="photo" aria-hidden="true">${p.icon}</div><div class="card-body"><div class="tag">${p.category}</div><h3>${p.name}</h3><p>${p.desc}</p><span class="btn">商品情報・リンク準備中</span></div></article>`).join("")||"<p>該当する商品はありません。</p>";
+ grid.innerHTML=shown.map(p=>`<article class="card"><div class="photo"><img src="${p.img}" alt="${p.name}" loading="lazy"></div><div class="card-body"><div class="tag">【PR】${p.category}</div><h3>${p.name}</h3><p>${p.desc}</p><p class="price">${p.price}</p><a class="btn" href="${p.url}" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る</a></div></article>`).join("")||"<p>該当する商品はありません。</p>";
 }
 document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{document.querySelector(".chip.active").classList.remove("active");b.classList.add("active");selected=b.dataset.category;render()}));
 document.getElementById("search").addEventListener("input",render);
