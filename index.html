@@ -1,276 +1,441 @@
-<!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="毎日の暮らしに、ちょっと便利とお気に入りを。くらしセレクトの商品紹介サイトです。">
-<title>くらしセレクト｜暮らしのおすすめ</title>
-<style>
-:root{--ink:#252a28;--muted:#6d7771;--paper:#faf9f5;--green:#315c4b;--line:#e6e5dd;--white:#fff}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.65}
-a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.logo{font-family:Georgia,serif;font-size:23px;font-weight:700;letter-spacing:.02em;color:var(--green)}
-.nav small{color:var(--muted);font-size:12px}
-.hero{padding:56px 0 42px;background:linear-gradient(120deg,#edf1e9,#f8f4e9)}
-.hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
-.eyebrow{color:var(--green);font-size:12px;font-weight:700;letter-spacing:.14em}
-h1{font-size:clamp(30px,5vw,52px);line-height:1.25;margin:12px 0 16px;letter-spacing:.02em}
-.hero p{color:#56615a;max-width:520px;margin:0}
-.hero-art{min-height:190px;border-radius:22px;background:linear-gradient(135deg,#d9e2d5,#f0e7d4);display:grid;place-items:center;color:var(--green);font-size:54px}
-section{padding:34px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:18px}
-h2{font-size:23px;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
-.categories{display:flex;gap:9px;overflow:auto;padding:2px 0 12px}
-.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:12px 18px;white-space:nowrap;font-size:15px;cursor:pointer}
-.chip.active{background:var(--green);color:#fff;border-color:var(--green)}
-.tools{display:flex;gap:10px;margin:12px 0 20px}
-input{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden}
-.photo{height:180px;background:#f0f0e9;display:grid;place-items:center;color:#849087;font-size:36px;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}.price{font-size:15px;font-weight:700;color:var(--green);margin:0 0 10px}
-.card-body{padding:15px}.tag{font-size:11px;color:var(--green);font-weight:700}
-.card h3{font-size:16px;margin:5px 0 7px}.card p{font-size:13px;color:var(--muted);margin:0 0 13px}
-.btn{display:block;text-align:center;padding:14px;border-radius:999px;background:#e07a2f;color:#fff;font-size:15px;font-weight:700}
-.notice{margin-top:22px;padding:14px 16px;background:#f1eee5;border-radius:12px;color:#665f50;font-size:12px}
-footer{margin-top:24px;padding:28px 0;background:#273a32;color:#eaf0e9;font-size:12px}
-footer p{color:#c5d0c8}.footer-links{display:flex;gap:18px;flex-wrap:wrap}
-@media(max-width:700px){.hero{padding:38px 0 30px}.hero-inner{grid-template-columns:1fr}.hero-art{min-height:110px;font-size:40px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.photo{height:112px}.card-body{padding:12px}.section-head{align-items:start;flex-direction:column}}
-@media(max-width:390px){.grid{grid-template-columns:1fr 1fr}.card h3{font-size:14px}}
-</style>
-</head>
-<body>
-<header><div class="wrap nav"><a class="logo" href="#">くらしセレクト</a><small>暮らしのおすすめを、ひとつずつ。</small></div></header>
-<main>
-<nav style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;padding:16px;background:#315c4b"><a style="color:#fff;font-weight:700" href="cat-ranking.html">猫用品</a><a style="color:#fff;font-weight:700" href="#products">暮らし雑貨</a><a style="color:#fff;font-weight:700" href="about.html">運営者情報</a></nav><section class="hero"><div class="wrap hero-inner"><div><div class="eyebrow">LIFE STYLE SELECT</div><h1>毎日の暮らしに、<br>ちょっと便利とお気に入りを。</h1><p>ペット用品、キッチン用品、生活雑貨、美容アイテム、家電など。猫と暮らす目線で、暮らしに役立つ商品を紹介します。</p></div><div class="hero-art"><a href="cat-ranking.html" style="color:#315c4b;font-size:20px;font-weight:700;text-decoration:none">🐱 猫用品ランキングを見る</a></div></div></section>
-<section class="wrap"><div class="section-head"><div><h2>カテゴリーから探す</h2><p>気になるジャンルを選んでください。</p></div></div>
-<div class="categories" id="categories">
-<button class="chip active" data-category="すべて">すべて</button>
-<button class="chip" data-category="ペット用品">ペット用品</button>
-<button class="chip" data-category="生活便利グッズ">生活便利グッズ</button>
-<button class="chip" data-category="キッチン用品">キッチン用品</button>
-<button class="chip" data-category="美容・コスメ">美容・コスメ</button>
-<button class="chip" data-category="家電・ガジェット">家電・ガジェット</button>
-<button class="chip" data-category="収納・インテリア">収納・インテリア</button>
-</div>
-<div class="tools"><input id="search" type="search" placeholder="商品名・キーワードで検索" aria-label="商品検索"></div>
-<div class="grid" id="products"></div>
-<div class="notice">【PR】このページには楽天アフィリエイトの広告リンクが含まれます。価格は2026年12月29日確認時点のものです。最新価格は商品ページで確認してください。</div>
-</section>
-</main>
-<footer><div class="wrap"><strong>くらしセレクト</strong><p>猫と暮らす毎日に役立つ商品を、わかりやすく紹介します。</p><div class="footer-links"><a href="about.html">運営者情報</a><a href="privacy.html">プライバシーポリシー</a><a href="#">お問い合わせ（準備中）</a></div><p>© くらしセレクト</p></div></footer>
-<script>
-const products = [
-{
- "name": "ぱくぱくローラー ペット毛取りクリーナー",
- "category": "ペット用品",
- "price": "2,420円",
- "desc": "猫の毛取りに。口コミ927件・評価4.63です。",
- "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nipponseal/cabinet/07071155/imgrc0125123405.jpg",
- "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9eda7d.04436e27.5b9eda7e.bd99f828/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponseal%2F001%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoYXicmlkX3VybCIsImNvbCI6MH0"
-},
-{
- "name": "洗えるペットシーツ 大判・厚手・防水",
- "category": "ペット用品",
- "price": "2,180円〜",
- "desc": "洗って繰り返し使えます。口コミ463件・評価4.68です。",
- "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hitsumi/cabinet/11789081/imgrc0126651582.jpg",
- "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9eda7d.04436e27.5b9eda7e.bd99f828/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhitsumi%2F0058l%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoYXicmlkX3VybCIsImNvbCI6MH0"
-},
-{
- "name": "ドッグスリング 犬・猫 抱っこ紐",
- "category": "ペット用品",
- "price": "2,580円〜",
- "desc": "抱っこでお出かけに。口コミ248件・評価4.61です。",
- "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/creaswing/cabinet/topimge/pet-311-0001.jpg",
- "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9eda7d.04436e27.5b9eda7e.bd99f828/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcreaswing%2Fpet-311-0001%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoYXicmlkX3VybCIsImNvbCI6MH0"
-},
-{
- "name": "猫 爪とぎベッド 爪研ぎソファ",
- "category": "ペット用品",
- "price": "3,880円",
- "desc": "爪とぎもベッドもこれ1つ。口コミ2,263件・評価4.74です。",
- "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/keytail/cabinet/10549775/original_2609/imgrc0137356050.jpg",
- "url": "https://a.r10.to/hPtBZM"
-},
-{
- "name": "壁紙ガード 貼るだけ猫の爪とぎ防止シート",
- "category": "ペット用品",
- "price": "2,180円",
- "desc": "壁紙を守る貼るだけシート。口コミ1,820件・評価4.52です。",
- "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tmartr/cabinet/thumb/wps_4424.jpg",
- "url": "https://a.r10.to/h5tztt"
-},
-{
- "name": "mofuwa グルーミングスプレー 300ml",
- "category": "ペット用品",
- "price": "2,970円〜",
- "desc": "ブラッシングのお供に。口コミ1,452件・評価4.65です。",
- "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/onetenth/cabinet/onetenth/gs03v3_1228.jpg",
- "url": "https://a.r10.to/hYr0Ho"
-},
-{
- "name": "ペット食器台 フードボウル 傾斜タイプ",
- "category": "ペット用品",
- "price": "3,200円〜",
- "desc": "食べやすい傾斜の食器台。口コミ675件・評価4.51です。",
- "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/pet-and-pet/cabinet/thumb/bowl-keat-l.jpg",
- "url": "https://a.r10.to/hPHVoj"
-},
-{
- "name": "mofuwa スキンケアミスト",
- "category": "ペット用品",
- "price": "3,300円〜",
- "desc": "猫の肌ケアに。口コミ481件・評価4.65です。",
- "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/onetenth/cabinet/onetenth/mist08_1228.jpg",
- "url": "https://a.r10.to/hRjliz"
-},
-{
- "name": "なつくんの乳酸菌 60日分 猫用",
- "category": "ペット用品",
- "price": "2,980円",
- "desc": "おなかの調子を整える乳酸菌。口コミ441件・評価4.73です。",
- "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rvoice/cabinet/thumb/natsukun.jpg",
- "url": "https://a.r10.to/h53gwU"
-},
- {
-  "name": "[CICADA] 排気口カバー フラット",
-  "category": "キッチン用品",
-  "price": "3,380円",
-  "desc": "置くだけで排気口の油汚れを防いで、調理スペースも広く使えます。",
-  "img": "https://tshop.r10s.jp/e-kit/cabinet/description/ek-hk60f01/ek-hk60f01_1.jpg?downsize=320:*",
-  "url": "https://a.r10.to/hP9PZ3"
- },
- {
-  "name": "冷蔵庫マット ゼロキーパー",
-  "category": "生活便利グッズ",
-  "price": "3,180円",
-  "desc": "透明で目立たず、冷蔵庫の下の床の傷や汚れを防ぎます。",
-  "img": "https://tshop.r10s.jp/e-kit/cabinet/description/ek-kbmr01mcl/ek-kbmr01_1.jpg?downsize=320:*",
-  "url": "https://a.r10.to/h9ip6W"
- },
- {
-  "name": "ONESTEP 非常用トイレセット 60回分",
-  "category": "生活便利グッズ",
-  "price": "2,980円",
-  "desc": "災害時の備えに。凝固剤・汚物袋・防臭袋がそろったセットです。",
-  "img": "https://tshop.r10s.jp/h2brothers/cabinet/medical/portabletoilet01r4.jpg?downsize=200:*",
-  "url": "https://a.r10.to/hgXc6f"
- },
- {
-  "name": "滑らないハンガー スリム",
-  "category": "生活便利グッズ",
-  "price": "1,680円〜",
-  "desc": "服がずり落ちるクローゼットに。薄いので場所も取りません。",
-  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/eunicedress/cabinet/item4/euni-53r2.jpg?_ex=240x240",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9166d2.4cec0d4a.5b9166d3.a0596b7b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feunicedress%2Feuni-53%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "猫用ハンモック",
-  "category": "ペット用品",
-  "price": "3,970円",
-  "desc": "冬の窓辺で丸くなる猫に。包まれる寝床が好きな子へ。",
-  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/raramart-phoenix/cabinet/ns00199/imgrc0114092725.jpg?_ex=800x800",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9166d2.4cec0d4a.5b9166d3.a0596b7b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fraramart-phoenix%2Fns00199%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "Yunth 生ビタミンC美白美容液",
-  "category": "美容・コスメ",
-  "price": "3,960円〜",
-  "desc": "くすみや毛穴が気になる肌に。レビュー45,705件の生ビタミンC美容液です。",
-  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/yunth/cabinet/07827163.jpg?_ex=240x240",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9198bc.4c3f3e0f.5b9198bd.ffcf6f83/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyunth%2F10000000%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "Hagoogi 充電式湯たんぽ 2個セット",
-  "category": "生活便利グッズ",
-  "price": "5,380円",
-  "desc": "布団に入った瞬間の冷たさを毎晩我慢してませんか。お湯いらずの充電式湯たんぽです。",
-  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hagoogi/cabinet/imgrc0096677938.jpg?_ex=240x240",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9198bc.4c3f3e0f.5b9198bd.ffcf6f83/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhagoogi%2Flxe-set%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "LOWYA 着る毛布 GROONY",
-  "category": "生活便利グッズ",
-  "price": "2,990円",
-  "desc": "暖房つけっぱなしは乾燥します。着る毛布ならソファでもデスクでも暖かいです。",
-  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/low-ya/cabinet/vg/groony/vg-groony_1.jpg?_ex=240x240",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b88f5ff.8b2dcd2a.5b88f600.8a48d4e6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flow-ya%2Fvg-groony%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "ライフジョイ 電気敷毛布",
-  "category": "家電・ガジェット",
-  "price": "2,970円",
-  "desc": "布団が冷たくて寝つけない夜に。日本製の電気敷毛布です。",
-  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifejoy-shop/cabinet/jbs401/jbs401_01.jpg?_ex=240x240",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b8a1d6a.b1b0df3f.5b8a1d6b.8b40bdaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifejoy-shop%2Fjbs401%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "マワリーナDX 冷蔵庫回転台",
-  "category": "キッチン用品",
-  "price": "2,728円",
-  "desc": "冷蔵庫の中で回して取り出す。調味料ラックの省スペース収納です。",
-  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/cogit/cabinet/page/093965_0605.jpg?_ex=240x240",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9228bb.8223ce5e.5b9228bc.ae0c9d06/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcogit%2F093965%2F%3FvariantId%3D093965&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "キッチン マグネットフック",
-  "category": "収納・インテリア",
-  "price": "2,380円",
-  "desc": "冷蔵庫やレンジフードに付けて収納。360度回転する強力マグネットフックです。",
-  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/bestselectmart/cabinet/gds/gds_009/gds-0090_00.jpg?_ex=240x240",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9228bb.8223ce5e.5b9228bc.ae0c9d06/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbestselectmart%2Fse-gds-0090%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "シートクッションボックス",
-  "category": "収納・インテリア",
-  "price": "3,720円",
-  "desc": "車のシートに固定できる収納ボックス。保冷・保温にも使えます。",
-  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifelivecmz/cabinet/car/car_013/car-0136_00.jpg?_ex=240x240",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b9228bb.8223ce5e.5b9228bc.ae0c9d06/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifelivecmz%2Ffb-car-0136%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "フットパウダー 靴 消臭",
-  "category": "生活便利グッズ",
-  "price": "2,480円",
-  "desc": "靴のにおいが気になる日に。入れておくだけの消臭パウダーです。",
-  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/brownie00/cabinet/imgrc0097880854.jpg?_ex=240x240",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b8a1d6a.b1b0df3f.5b8a1d6b.8b40bdaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrownie00%2Fwc-001%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "浮かせる水切りネットホルダー",
-  "category": "キッチン用品",
-  "price": "2,180円",
-  "desc": "三角コーナーいらず。浮かせて衛生的で、掃除もラクです。",
-  "img": "https://image.rakuten.co.jp/taigu188/cabinet/11403808/imgrc0136331600.jpg",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b931b0e.c7d6b48d.5b931b0f.4d37e47f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaigu188%2Fshort_sieve%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "遮光アイマスク Suyamee",
-  "category": "生活便利グッズ",
-  "price": "2,480円",
-  "desc": "遮光率99.99%。光が気になって眠れない夜に。",
-  "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hibiwa/cabinet/10549764/10659795/12608328/suyamee_251220.jpg",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b931b0e.c7d6b48d.5b931b0f.4d37e47f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhibiwa%2Fsuyamee-000%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- },
- {
-  "name": "圧縮トラベルポーチ8点セット",
-  "category": "生活便利グッズ",
-  "price": "2,790円〜",
-  "desc": "ファスナーで圧縮。旅行の荷物をすっきり仕分けできます。",
-  "img": "https://image.rakuten.co.jp/samfolk/cabinet/12730900/13431065/13645369/imgrc0086902254.jpg",
-  "url": "https://hb.afl.rakuten.co.jp/ichiba/5b931c7e.8e67808c.5b931c7f.3e4d828f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsamfolk%2Fsa20%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
- }
-];
-let selected="すべて";
-const grid=document.getElementById("products");
-function render(){
- const q=document.getElementById("search").value.trim().toLowerCase();
- const shown=products.filter(p=>(selected==="すべて"||p.category===selected)&&(p.name+p.category+p.desc).toLowerCase().includes(q));
- grid.innerHTML=shown.map(p=>`<article class="card"><div class="photo"><img src="${p.img}" alt="${p.name}" loading="lazy"></div><div class="card-body"><div class="tag">【PR】${p.category}</div><h3>${p.name}</h3><p>${p.desc}</p><p class="price">${p.price}</p><a class="btn" href="${p.url}" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る</a></div></article>`).join("")||"<p>該当する商品はありません。</p>";
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>くらしセレクト｜毎日の暮らしに、ちょうどいいものを。</title><meta content="暮らしの困りごとから、猫用品・キッチン用品・生活便利グッズなどを探せるライフスタイルメディアです。" name="description"/><style>
+:root{color-scheme:light;--ink:#17323a;--bg:#fff;--soft:#eef4f3;--main:#0f6e68;--sun:#f2c14e}
+*{box-sizing:border-box;margin:0}body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8}
+header{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:12px 20px;z-index:2;border-bottom:1px solid var(--soft)}
+a{color:inherit}header a{text-decoration:none;font-size:14px}header b{font-size:18px}
+.hero{position:relative;height:78vh;min-height:440px;overflow:hidden}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s}.slide.on{opacity:1}
+.s0{background:linear-gradient(150deg,#9cc9c2,#2f7d77)}.s1{background:linear-gradient(150deg,#f6dc98,#c9863b)}.s2{background:linear-gradient(150deg,#b9cbe0,#4a6788)}
+.copy{position:absolute;left:0;bottom:0;background:var(--bg);padding:24px 28px 8px 20px;border-radius:0 32px 0 0}
+h1{font-size:clamp(30px,8vw,60px);line-height:1.35}
+section{padding:72px 20px;max-width:1040px;margin:auto}
+h2{font-size:30px;margin-bottom:28px}h2 small{display:block;font-size:13px;color:var(--main);letter-spacing:.08em}
+.grid{display:grid;gap:36px 20px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.ph{aspect-ratio:4/3;display:grid;place-items:center;color:#fff;border-radius:4px 40px 4px 4px}.p0{background:#6fa8a1}.p1{background:#c99a4a}.p2{background:#6d87a6}.p3{background:#8a9b6e}
+.tag{font-size:12px;color:var(--main);margin-top:10px}.price{font-weight:700}
+.btn{display:block;text-align:center;background:var(--main);color:#fff;border-radius:99px;padding:10px;margin-top:8px}.off{background:#e3e8e8;color:#4c5c60}
+input{width:100%;font-size:16px;padding:12px 18px;border:2px solid var(--main);border-radius:99px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 32px}button{font:inherit;font-size:14px;padding:6px 16px;border-radius:99px;border:1px solid var(--main);background:var(--bg);color:var(--ink)}button[aria-pressed=true]{background:var(--main);color:#fff}
+.band{background:var(--soft)}ul{list-style:none;padding:0}li{border-top:1px solid #cbdbd9;padding:20px 0}li h3{font-size:20px}
+footer{background:var(--ink);color:#fff;padding:40px 20px;font-size:13px}
+.ph{overflow:hidden;background:var(--soft)}.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.acard a{text-decoration:none}.note{font-size:13px;color:#4c5c60;margin:-12px 0 28px}.pr{font-size:13px;color:#4c5c60;margin:0 0 20px}
+header nav{display:flex;gap:16px}
+.trouble{background:var(--soft);border-radius:0 0 32px 32px}
+.trouble .box{background:#fff;border:2px solid var(--main);border-radius:20px;padding:24px}
+.trouble p.lead{margin:-12px 0 18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.tags button{background:#fff}
+#tcount{font-size:14px;color:var(--main);font-weight:700;margin-top:10px}
+@media(max-width:640px){section{padding:48px 16px}.grid{grid-template-columns:repeat(2,1fr);gap:28px 12px}h2{font-size:24px}.card h3,.acard h3{font-size:15px;line-height:1.5}.hero{min-height:380px}header{padding:12px 16px}}
+@media(prefers-reduced-motion:reduce){.slide{transition:none}}
+
+/* PREMIUM EDITORIAL REDESIGN */
+.category-intro{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #e7e5de;background:#fbfaf7;padding:0 clamp(18px,5vw,76px)}.category-intro a{padding:23px 12px;text-align:center;text-decoration:none;border-right:1px solid #e7e5de;font-family:Georgia,serif;font-size:11px;letter-spacing:.14em;color:#8b754d}.category-intro a:first-child{border-left:1px solid #e7e5de}.category-intro span{display:block;margin-top:4px;font-family: sans-serif;font-size:11px;letter-spacing:.04em;color:#5e6b63}@media(max-width:640px){.category-intro{grid-template-columns:repeat(2,1fr);padding:0 16px}.category-intro a{padding:15px 4px}.category-intro a:nth-child(3){border-left:1px solid #e7e5de}.category-intro a:nth-child(3),.category-intro a:nth-child(4){border-top:1px solid #e7e5de}}
+:root{--ink:#202d29;--bg:#fbfaf7;--soft:#f0f1eb;--main:#315c50;--sun:#d6b77a}
+html{scroll-behavior:smooth}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;letter-spacing:.015em;background:#fbfaf7;color:#24332e}
+header{padding:15px clamp(18px,5vw,76px);background:rgba(251,250,247,.96);border-bottom:1px solid #e7e5de;backdrop-filter:blur(14px)}
+header b{font-family:Georgia,"Yu Mincho",serif;font-size:21px;letter-spacing:.08em;color:#24473e}
+header nav{gap:clamp(12px,2.4vw,34px)}
+header nav a{font-size:12px;letter-spacing:.08em;color:#52625a;transition:color .2s}
+header nav a:hover{color:#b18a4b}
+.hero{height:min(780px,78vh);min-height:540px;background:#d9ded6}
+.slide{background-size:cover;background-position:center}
+.s0{background-image:linear-gradient(90deg,rgba(16,34,29,.56),rgba(16,34,29,.05)),url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2200&q=85");}
+.s1{background-image:linear-gradient(90deg,rgba(42,36,25,.48),rgba(42,36,25,.04)),url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=85");}
+.s2{background-image:linear-gradient(90deg,rgba(24,39,44,.48),rgba(24,39,44,.04)),url("https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=2200&q=85");}
+.copy{left:clamp(18px,7vw,110px);bottom:clamp(26px,7vw,88px);max-width:min(720px,86vw);padding:0;background:transparent;color:#fff;border-radius:0}
+.copy h1{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(36px,6.5vw,76px);font-weight:500;letter-spacing:.06em;line-height:1.55;text-shadow:0 2px 24px rgba(0,0,0,.18)}
+.hero-kicker{font-size:11px;letter-spacing:.22em;margin-bottom:16px;color:#f1dfbd}
+.hero-desc{font-size:clamp(13px,1.5vw,16px);margin-top:14px;letter-spacing:.08em}
+.hero-link{display:inline-flex;align-items:center;gap:28px;margin-top:28px;padding:12px 22px;border:1px solid rgba(255,255,255,.75);color:white;text-decoration:none;font-size:12px;letter-spacing:.1em;transition:.2s}
+.hero-link:hover{background:#fff;color:#263c34}
+section{max-width:1180px;padding:88px clamp(18px,5vw,76px)}
+h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(25px,3vw,36px);font-weight:500;letter-spacing:.07em;margin-bottom:30px;color:#263c34}
+h2 small{font-family:Arial,sans-serif;font-size:10px;letter-spacing:.24em;color:#9b8051;margin-bottom:8px}
+.trouble{max-width:none;padding:84px max(18px,calc((100vw - 1028px)/2));background:#eff1eb;border-radius:0}
+.trouble .box{border:1px solid #d9ded5;border-radius:2px;padding:clamp(20px,4vw,42px);box-shadow:0 12px 35px rgba(37,57,47,.04)}
+.trouble p.lead{font-size:14px;color:#647169;line-height:2;margin-bottom:22px}
+input{border:1px solid #cbd3ca;border-radius:2px;background:#fff;padding:15px 18px;outline:none}
+input:focus{border-color:#315c50;box-shadow:0 0 0 3px rgba(49,92,80,.1)}
+.tags,.chips{gap:9px}
+.tags button,.chips button{border:1px solid #d5dbd2;border-radius:2px;background:#fff;padding:9px 16px;font-size:12px;transition:.2s}
+.tags button:hover,.chips button:hover,.chips button[aria-pressed=true]{background:#315c50;color:#fff;border-color:#315c50}
+#tcount{font-size:12px;color:#6d806f;font-weight:500}
+.grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:42px 24px}
+.acard,.card{min-width:0}
+.acard a{text-decoration:none}
+.ph{aspect-ratio:5/4;border-radius:0;background:#e9e9e3}
+.ph img{transition:transform .6s ease}
+.acard:hover .ph img,.card:hover .ph img{transform:scale(1.045)}
+.tag{font-size:10px;letter-spacing:.1em;color:#9a8053;margin:13px 0 7px}
+.acard h3,.card h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:18px;line-height:1.65;font-weight:500;color:#293c34}
+.card{background:#fff;padding:0 0 18px;border:1px solid #eeeee8;box-shadow:0 5px 24px rgba(35,50,42,.035);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(35,50,42,.09)}
+.card .ph{border:0}
+.card .tag,.card h3,.card>p:not(.tag),.card .btn{margin-left:17px;margin-right:17px}
+.card h3{margin-top:3px}
+.card>p:not(.tag){font-size:12px;line-height:1.8;color:#68736c;margin-top:7px}
+.price{font-size:16px!important;color:#293c34!important;margin-top:13px!important}
+.btn{display:inline-block;text-align:center;background:#315c50;color:#fff;border-radius:0;padding:11px 18px;margin-top:15px;font-size:11px;letter-spacing:.08em;text-decoration:none;transition:.2s}
+.btn:hover{background:#203f36}
+.acard .btn{display:block;margin-top:17px}
+.note,.pr{font-size:11px;color:#7a837c;line-height:1.9}
+.band{background:#f1f2ed}
+.band section{max-width:1280px}
+#items .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+#articles .grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+#articles .ph{aspect-ratio:4/3}
+#articles .acard h3{font-size:19px}
+section>p:not(.note):not(.pr){max-width:760px;color:#5e6b63;font-size:14px;line-height:2.2}
+ul li{border-color:#dce1d9}
+ul li h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:17px;font-weight:500}
+footer{background:#20372f;color:#e9eee8;padding:42px clamp(18px,5vw,76px);line-height:2;letter-spacing:.04em}
+@media(max-width:640px){
+ header{align-items:flex-start;gap:10px;flex-direction:column;padding:12px 16px}
+ header b{font-size:19px}
+ header nav{width:100%;justify-content:space-between;gap:8px}
+ header nav a{font-size:10px}
+ .hero{height:68vh;min-height:470px}
+ .copy{left:22px;bottom:42px;max-width:calc(100% - 44px)}
+ .copy h1{font-size:clamp(34px,9vw,48px)}
+ .hero-desc{font-size:12px}
+ .hero-link{margin-top:20px;padding:10px 16px}
+ section{padding:56px 16px}
+ .trouble{padding:56px 16px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
+ #items .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}
+ .card{padding-bottom:12px}
+ .card .tag,.card h3,.card>p:not(.tag),.card .btn{margin-left:10px;margin-right:10px}
+ .card h3{font-size:14px}
+ .card>p:not(.tag){font-size:11px}
+ .price{font-size:14px!important}
+ .card .btn{display:block;padding:9px 5px;font-size:10px}
+ .acard h3{font-size:15px}
+ .acard .btn{font-size:10px;padding:10px}
 }
-document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{document.querySelector(".chip.active").classList.remove("active");b.classList.add("active");selected=b.dataset.category;render()}));
-document.getElementById("search").addEventListener("input",render);
-render();
+
+
+/* TSUKUNE HERO PHOTO */
+.hero{
+  background-image:linear-gradient(90deg,rgba(251,250,247,.18) 0%,rgba(251,250,247,0) 68%),url("images/3a2609c817.jpg");
+  background-size:cover;
+  background-position:center 48%;
+}
+.hero .slide{display:none}
+.hero .copy{
+  background:rgba(251,250,247,.84);
+  color:#3d2b1c;
+  padding:clamp(18px,3vw,32px);
+  border-radius:2px 28px 2px 28px;
+  max-width:min(680px,84vw);
+  box-shadow:0 12px 38px rgba(47,38,25,.10);
+  backdrop-filter:blur(5px);
+}
+.hero .copy h1{color:#3d2b1c}
+.hero .hero-desc{color:#514538}
+@media(max-width:640px){
+  .hero{background-position:62% center;height:66vh;min-height:460px}
+  .hero .copy{left:14px;bottom:24px;max-width:calc(100% - 28px);padding:17px 18px}
+}
+
+
+/* PHOTO CATEGORY TILES */
+.category-photo-grid{
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:14px;
+  padding:22px clamp(16px,4vw,64px);
+  border:0;
+  background:#fbfaf7;
+}
+.category-photo-grid a{
+  position:relative;
+  display:block;
+  padding:0;
+  overflow:hidden;
+  border:0;
+  border-radius:14px;
+  aspect-ratio:1.18/1;
+  color:#fff;
+  font-family:inherit;
+  font-size:15px;
+  letter-spacing:.02em;
+  box-shadow:0 5px 18px rgba(38,45,38,.10);
+}
+.category-photo-grid a img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .35s ease;
+}
+.category-photo-grid a:hover img{transform:scale(1.045)}
+.category-photo-grid a span{
+  position:absolute;
+  inset:auto 0 0;
+  margin:0;
+  padding:30px 8px 12px;
+  color:#fff;
+  font-size:clamp(12px,1.1vw,16px);
+  font-weight:700;
+  letter-spacing:.02em;
+  text-shadow:0 1px 5px rgba(0,0,0,.45);
+  background:linear-gradient(transparent,rgba(0,0,0,.62));
+}
+@media(max-width:900px){.category-photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.category-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:16px}.category-photo-grid a{border-radius:10px}}
+
+
+/* ARTICLE PHOTO PRESENTATION */
+#articles .acard .ph{overflow:hidden;aspect-ratio:16/10;background:#e9e6dc}
+#articles .acard .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+#articles .acard:hover .ph img{transform:scale(1.035)}
+
+
+/* Product area refinement: warm, calm, mobile-first */
+:root{
+  --ink:#3b2a18;
+  --main:#5b6b16;
+  --soft:#f5f1e8;
+}
+body{background:#fffdf8;color:#3b2a18}
+header{
+  background:rgba(255,253,248,.97);
+  box-shadow:0 2px 14px rgba(70,48,20,.06);
+}
+header b{color:#563715;font-family:"Yu Mincho","Hiragino Mincho ProN",serif}
+header nav a{color:#33291f;font-weight:600}
+#items{background:#f8f5ed;border-radius:28px;padding:clamp(26px,5vw,54px);max-width:1160px}
+#items h2{color:#422c18}
+#items .note,#items .pr{line-height:1.8}
+#items .chips{gap:9px;margin:20px 0 24px}
+#items .chips button{
+  border:1px solid #c9b993;background:#fffdf8;color:#59452b;
+  padding:9px 15px;font-weight:600;transition:.2s;
+}
+#items .chips button[aria-pressed=true],
+#items .chips button:hover{background:#5b6b16;border-color:#5b6b16;color:white}
+#items .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+#items .card{
+  background:#fff;border:1px solid #eee7d9;border-radius:18px;
+  padding:13px;overflow:hidden;box-shadow:0 5px 18px rgba(66,44,24,.07);
+  transition:transform .22s ease,box-shadow .22s ease;
+  display:flex;flex-direction:column;align-items:stretch;
+}
+#items .card:hover{transform:translateY(-4px);box-shadow:0 10px 25px rgba(66,44,24,.12)}
+#items .card .ph{aspect-ratio:1/1;border-radius:12px;background:#f7f5ef;margin-bottom:12px}
+#items .card .ph img{width:100%;height:100%;object-fit:contain;padding:5px}
+#items .card .tag{
+  display:inline-block;align-self:flex-start;margin:0 0 7px;padding:3px 8px;
+  background:#f3eddf;border-radius:5px;color:#80612e;font-size:11px;font-weight:700;
+}
+#items .card h3{font-size:16px;line-height:1.55;color:#382a1d;margin-bottom:7px}
+#items .card>p:not(.tag){font-size:13px;line-height:1.65;color:#71685d;margin-bottom:6px}
+#items .card .price{font-size:19px!important;color:#4e6016!important;font-weight:800;margin-top:auto;padding-top:9px}
+#items .card .btn{
+  display:block;background:#5b6b16;color:#fff;border-radius:9px;
+  padding:12px 10px;margin-top:10px;font-size:14px;font-weight:700;
+  text-decoration:none;box-shadow:0 3px 0 #3f4b0e;
+}
+#items .card .btn:hover{background:#465411}
+#items .pr{background:#fff;border-left:3px solid #b79a60;padding:10px 13px;border-radius:0 8px 8px 0}
+#items #none{padding:24px;text-align:center;color:#756b5c}
+@media(max-width:760px){
+  #items{margin:0 10px;padding:25px 14px;border-radius:20px}
+  #items .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  #items .card{padding:9px;border-radius:13px}
+  #items .card .ph{margin-bottom:8px;border-radius:9px}
+  #items .card h3{font-size:13px;line-height:1.45}
+  #items .card>p:not(.tag){font-size:11px;line-height:1.5}
+  #items .card .price{font-size:16px!important}
+  #items .card .btn{font-size:12px;padding:10px 5px}
+  #items .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:5px}
+  #items .chips button{white-space:nowrap;flex:0 0 auto}
+}
+@media(max-width:520px){
+  header{align-items:flex-start;gap:8px;flex-direction:column}
+  header nav{width:100%;overflow-x:auto;gap:18px;padding:2px 0 5px}
+  header nav a{white-space:nowrap;font-size:12px}
+}
+
+.taglinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.taglinks a{font-size:13px;color:var(--main)}
+
+/* Page navigation panel */
+.page-check{max-width:1180px;padding-top:58px;padding-bottom:58px}
+.page-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;border:1px solid #e8e3d8;text-decoration:none;color:#3b2a18;transition:.2s}
+.page-links a:hover{border-color:#9b8051;background:#faf7ef}
+.page-links strong{font-size:15px;font-weight:700}
+.page-links span{font-size:12px;color:#777064}
+@media(max-width:640px){.page-links{grid-template-columns:1fr}header nav{flex-wrap:wrap;justify-content:flex-start!important;gap:8px 14px!important}header nav a{font-size:11px!important}}
+
+</style><style>
+/* mobile readability fix */
+@media(max-width:640px){
+ header nav a{font-size:14px!important;padding:10px 0;display:inline-block;white-space:nowrap}
+ .hero .copy .hero-link{color:#fff!important;background:#315c50!important;border-color:#315c50!important;font-size:14px!important;opacity:1!important}
+ .hero .copy>:first-child{color:#5c4520!important;opacity:1!important;font-size:12px!important}
+ .hero .copy .hero-desc{font-size:14px!important}
+ #items .grid{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}
+ #items .card h3{font-size:17px!important}
+ #items .card>p:not(.tag){font-size:14px!important;line-height:1.7!important}
+ #items .card .tag{font-size:12px!important}
+ #items .card>p.price:not(.tag){font-size:20px!important}
+ #items .card .btn{font-size:15px!important;padding:13px 8px!important}
+ .acard h3{font-size:15px!important}
+}
+
+/* Page navigation panel */
+.page-check{max-width:1180px;padding-top:58px;padding-bottom:58px}
+.page-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;border:1px solid #e8e3d8;text-decoration:none;color:#3b2a18;transition:.2s}
+.page-links a:hover{border-color:#9b8051;background:#faf7ef}
+.page-links strong{font-size:15px;font-weight:700}
+.page-links span{font-size:12px;color:#777064}
+@media(max-width:640px){.page-links{grid-template-columns:1fr}header nav{flex-wrap:wrap;justify-content:flex-start!important;gap:8px 14px!important}header nav a{font-size:11px!important}}
+
+</style>
+<style>
+
+/* おすすめ商品：PCは4列、スマホは2列（4商品が見渡せる配置） */
+@media (min-width: 641px) {
+  #items .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 22px 16px !important;
+  }
+}
+@media (max-width: 640px) {
+  #items .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 18px 12px !important;
+  }
+  #items .card .ph { aspect-ratio: 1 / 1; }
+  #items .card h3 { font-size: 14px !important; line-height: 1.5 !important; }
+  #items .card > p:not(.tag) { font-size: 12px !important; line-height: 1.6 !important; }
+  #items .card > p.price:not(.tag) { font-size: 17px !important; }
+  #items .card .btn { font-size: 12px !important; padding: 10px 5px !important; }
+}
+
+
+/* Page navigation panel */
+.page-check{max-width:1180px;padding-top:58px;padding-bottom:58px}
+.page-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;border:1px solid #e8e3d8;text-decoration:none;color:#3b2a18;transition:.2s}
+.page-links a:hover{border-color:#9b8051;background:#faf7ef}
+.page-links strong{font-size:15px;font-weight:700}
+.page-links span{font-size:12px;color:#777064}
+@media(max-width:640px){.page-links{grid-template-columns:1fr}header nav{flex-wrap:wrap;justify-content:flex-start!important;gap:8px 14px!important}header nav a{font-size:11px!important}}
+
+</style>
+<style>
+/* ============================================================
+   DESIGN ADJUSTMENT（デザイン調整・最終レイヤー）
+   - 既存の雰囲気（ヒーロー写真、生成り背景、深緑基調）はそのまま維持
+   - おすすめ商品グリッド: PC 4列 / タブレット 3列 / スマホ 2列
+   - 商品画像: aspect-ratio + object-fit でサイズとバランスを統一
+   - タップ領域 44px 以上、フォーカス表示、余白と階層で信頼感を補強
+   ============================================================ */
+section{scroll-margin-top:84px}
+h2{line-height:1.5}
+:focus-visible{outline:3px solid var(--main);outline-offset:2px;border-radius:4px}
+
+/* おすすめ商品: 4分割グリッド（PC） */
+@media(min-width:1025px){
+  #items .grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:24px 18px!important}
+}
+@media(min-width:641px) and (max-width:1024px){
+  #items .grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:22px 16px!important}
+}
+
+/* 商品画像: サイズとバランスを統一 */
+#items .card .ph{aspect-ratio:1/1!important;overflow:hidden;background:#f7f5ef}
+#items .card .ph img{width:100%;height:100%;object-fit:contain;object-position:center;padding:6px;background:#f7f5ef}
+#articles .acard .ph{aspect-ratio:16/10!important;overflow:hidden}
+#articles .acard .ph img{width:100%;height:100%;object-fit:cover;object-position:center}
+.category-photo-grid a img{width:100%;height:100%;object-fit:cover;object-position:center}
+
+/* カード内の縦位置を揃える（価格とボタンを下端に） */
+#items .card{display:flex;flex-direction:column}
+#items .card .price{margin-top:auto}
+
+/* タップ領域 44px 以上 */
+header nav a{display:inline-flex;align-items:center;min-height:44px}
+.hero-link{min-height:44px}
+#items .chips button,.tags button{min-height:44px}
+#items .card .btn,.acard .btn{min-height:44px;display:flex;align-items:center;justify-content:center}
+.taglinks a{display:inline-flex;align-items:center;min-height:44px;padding:6px 2px}
+input{min-height:48px;font-size:16px}
+
+/* スマホ最適化: 商品一覧 2列、文字とボタンを読みやすく押しやすく */
+@media(max-width:640px){
+  #items .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px 10px!important}
+  #items .card{padding:9px}
+  #items .card h3{font-size:14px!important;line-height:1.5!important}
+  #items .card>p:not(.tag){font-size:12px!important;line-height:1.6!important}
+  #items .card>p.price:not(.tag){font-size:17px!important}
+  #items .card .tag{font-size:11px!important}
+  #items .card .btn{font-size:13px!important;padding:11px 4px!important;min-height:44px}
+  #articles .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}
+  .acard h3{font-size:14px!important;line-height:1.5!important}
+  .acard .btn{min-height:44px;font-size:12px!important}
+  .tags button,#items .chips button{font-size:13px}
+  section{padding:52px 16px}
+}
+
+/* Page navigation panel */
+.page-check{max-width:1180px;padding-top:58px;padding-bottom:58px}
+.page-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;border:1px solid #e8e3d8;text-decoration:none;color:#3b2a18;transition:.2s}
+.page-links a:hover{border-color:#9b8051;background:#faf7ef}
+.page-links strong{font-size:15px;font-weight:700}
+.page-links span{font-size:12px;color:#777064}
+@media(max-width:640px){.page-links{grid-template-columns:1fr}header nav{flex-wrap:wrap;justify-content:flex-start!important;gap:8px 14px!important}header nav a{font-size:11px!important}}
+
+</style>
+</head><body>
+<header><b><a href="index.html">くらしセレクト</a></b><nav><a href="index.html">トップ</a><a href="#items">商品</a><a href="#articles">記事</a><a href="#category-list">カテゴリー</a><a href="privacy.html">プライバシー</a><a href="about.html">運営者情報</a><a href="contact.html">お問い合わせ</a></nav></header>
+<div aria-label="明るいリビングでくつろぐ白と茶色の猫、ツクネのイメージ写真" class="hero" role="img"><div class="copy"><p class="hero-kicker">GOOD CHOICES FOR EVERYDAY LIFE</p><h1>毎日の暮らしに、<br/>ちょうどいいものを。</h1><p class="hero-desc">暮らしの「ちょっと困った」を、心地よい選択に。</p><a class="hero-link" href="#trouble">暮らしのヒントを探す <span>→</span></a></div></div>
+<div aria-label="カテゴリー" id="category-list" class="category-intro category-photo-grid">
+<a data-category="ペット用品" href="#items"><img alt="ペット用品" src="images/1ff5707eb8.jpg"/><span>ペット用品</span></a>
+<a data-category="キッチン用品" href="#items"><img alt="キッチン用品" src="images/95763ca5d5.jpg"/><span>キッチン用品</span></a>
+<a data-category="生活便利グッズ" href="#items"><img alt="生活便利グッズ" src="images/fbba12bd08.jpg"/><span>生活便利グッズ</span></a>
+<a data-category="美容・コスメ" href="#items"><img alt="美容・コスメ" src="images/b6b0d310d7.jpg"/><span>美容・コスメ</span></a>
+<a data-category="家電・ガジェット" href="#items"><img alt="家電・ガジェット" src="images/2329c048cb.jpg"/><span>家電・ガジェット</span></a>
+<a data-category="収納・インテリア" href="#items"><img alt="収納・インテリア" src="images/9835e539e4.jpg"/><span>収納・インテリア</span></a>
+</div>
+<section class="trouble" id="trouble"><h2><small>TROUBLE SEARCH</small>お困りごとから探す</h2><p class="lead">悩みを言葉で入れてください。関連するお役立ち記事と商品だけに絞り込みます。例：「爪とぎ」「毛」「キッチン 汚れ」</p><div class="box"><input aria-label="お困りごとで探す" id="tq" placeholder="お困りごとを入力（例：爪とぎ、毛、キッチン 汚れ）" type="search"/><div aria-label="悩みタグ" class="tags"><button data-t="爪とぎ" type="button">爪とぎ</button><button data-t="毛" type="button">猫の毛</button><button data-t="キッチン 汚れ" type="button">キッチンの汚れ</button><button data-t="寒い" type="button">寒い・冷え</button><button data-t="眠れない" type="button">眠れない</button><button data-t="収納" type="button">収納</button><button data-t="におい" type="button">におい</button><button data-t="旅行" type="button">旅行</button><button data-t="防災" type="button">防災</button><button data-t="肌" type="button">肌の悩み</button><button data-t="" type="button">すべて表示</button></div><div aria-label="お困りごと記事" class="taglinks"><a href="tag-tsumetogi.html">爪とぎの記事を読む</a><a href="tag-neko-no-ke.html">猫の毛の記事を読む</a><a href="tag-kitchen-yogore.html">キッチンの汚れの記事を読む</a><a href="tag-samui-hie.html">寒い・冷えの記事を読む</a><a href="tag-nemurenai.html">眠れないの記事を読む</a><a href="tag-shuunou.html">収納の記事を読む</a><a href="tag-nioi.html">においの記事を読む</a><a href="tag-ryokou.html">旅行の記事を読む</a><a href="tag-bousai.html">防災の記事を読む</a><a href="tag-hada.html">肌の悩みの記事を読む</a></div><p id="tcount" role="status"></p></div></section>
+<section id="articles"><h2><small>ARTICLES</small>暮らしのお役立ち記事</h2><p class="note">【PR】記事には楽天アフィリエイトの広告リンクが含まれます。ランキングは編集部おすすめで、実際の売上順位や口コミ順位ではありません。</p><p class="note">価格・送料・在庫・レビュー内容は変動します。最新情報は各楽天市場の商品ページでご確認ください。</p><div class="grid"><article class="acard"><a href="cat-article.html"><div class="ph"><img alt="猫用品の選び方" loading="lazy" src="images/ca8b2b3a2c.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>猫用品の選び方</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="kitchen-article.html"><div class="ph"><img alt="キッチン用品の選び方" loading="lazy" src="images/10774b6592.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>キッチン用品の選び方</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="benri-article.html"><div class="ph"><img alt="生活便利グッズの選び方" loading="lazy" src="images/a82cd1c525.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>生活便利グッズの選び方</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="nichiyou-article.html"><div class="ph"><img alt="日用品・生活雑貨の選び方" loading="lazy" src="images/ca2088dd4d.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>日用品・生活雑貨の選び方</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="souji-article.html"><div class="ph"><img alt="掃除・洗濯用品の選び方" loading="lazy" src="images/d02cdca301.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>掃除・洗濯用品の選び方</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="shuunou-article.html"><div class="ph"><img alt="収納・インテリアの選び方" loading="lazy" src="images/27c6180f16.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>収納・インテリアの選び方</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="biyou-article.html"><div class="ph"><img alt="美容・コスメの選び方" loading="lazy" src="images/4322a73a79.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>美容・コスメの選び方</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="kaden-article.html"><div class="ph"><img alt="家電・ガジェットの選び方" loading="lazy" src="images/9185b4c8dc.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>家電・ガジェットの選び方</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="tag-tsumetogi.html"><div class="ph"><img alt="爪とぎの記事" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/keytail/cabinet/10549775/original_2609/imgrc0137356050.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>爪とぎで困っている人へ</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="tag-neko-no-ke.html"><div class="ph"><img alt="猫の毛の記事" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/nipponseal/cabinet/07071155/imgrc0125123405.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>猫の毛で困っている人へ</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="tag-kitchen-yogore.html"><div class="ph"><img alt="キッチンの汚れの記事" loading="lazy" src="https://tshop.r10s.jp/e-kit/cabinet/description/ek-hk60f01/ek-hk60f01_1.jpg?downsize=320:*"/></div><p class="tag">【PR】編集部おすすめ</p><h3>キッチンの汚れで困っている人へ</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="tag-samui-hie.html"><div class="ph"><img alt="寒い・冷えの記事" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hagoogi/cabinet/imgrc0096677938.jpg?_ex=240x240"/></div><p class="tag">【PR】編集部おすすめ</p><h3>寒い・冷えで困っている人へ</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="tag-nemurenai.html"><div class="ph"><img alt="眠れないの記事" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hibiwa/cabinet/10549764/10659795/12608328/suyamee_251220.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>眠れないで困っている人へ</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="tag-shuunou.html"><div class="ph"><img alt="収納の記事" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/eunicedress/cabinet/item4/euni-53r2.jpg?_ex=240x240"/></div><p class="tag">【PR】編集部おすすめ</p><h3>収納で困っている人へ</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="tag-nioi.html"><div class="ph"><img alt="においの記事" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/brownie00/cabinet/imgrc0097880854.jpg?_ex=240x240"/></div><p class="tag">【PR】編集部おすすめ</p><h3>においで困っている人へ</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="tag-ryokou.html"><div class="ph"><img alt="旅行の記事" loading="lazy" src="https://image.rakuten.co.jp/samfolk/cabinet/12730900/13431065/13645369/imgrc0086902254.jpg"/></div><p class="tag">【PR】編集部おすすめ</p><h3>旅行で困っている人へ</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="tag-bousai.html"><div class="ph"><img alt="防災の記事" loading="lazy" src="https://tshop.r10s.jp/h2brothers/cabinet/medical/portabletoilet01r4.jpg?downsize=200:*"/></div><p class="tag">【PR】編集部おすすめ</p><h3>防災で困っている人へ</h3><span class="btn">記事を読む →</span></a></article><article class="acard"><a href="tag-hada.html"><div class="ph"><img alt="肌の悩みの記事" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/yunth/cabinet/07827163.jpg?_ex=240x240"/></div><p class="tag">【PR】編集部おすすめ</p><h3>肌の悩みで困っている人へ</h3><span class="btn">記事を読む →</span></a></article></div><p hidden="" id="anone">該当する記事がありません。別の言葉で探してください。</p></section>
+<section><h2><small>ABOUT</small>くらしセレクトについて</h2><p>猫用品、キッチン用品、生活便利グッズなど、暮らしに役立つ楽天市場の商品をカテゴリー別に紹介するサイトです。お役立ち記事で比較しながら、自分に合った商品を選べます。</p></section>
+<div class="band"><section id="items"><h2><small>ITEMS</small>おすすめ商品</h2><input aria-label="キーワードで探す" id="q" placeholder="キーワードで探す" type="search"/><div class="chips"><button aria-pressed="true" data-c="">すべて</button><button aria-pressed="false" data-c="ペット用品">ペット用品</button><button aria-pressed="false" data-c="生活便利グッズ">生活便利グッズ</button><button aria-pressed="false" data-c="キッチン用品">キッチン用品</button><button aria-pressed="false" data-c="美容・コスメ">美容・コスメ</button><button aria-pressed="false" data-c="家電・ガジェット">家電・ガジェット</button><button aria-pressed="false" data-c="収納・インテリア">収納・インテリア</button></div><p class="pr">【PR】このページには楽天アフィリエイトの広告リンクが含まれます。価格は2026年12月29日確認時点のものです。最新価格は商品ページで確認してください。表示は編集部おすすめです。</p><div class="grid"><article class="card" data-c="ペット用品"><div class="ph"><img alt="ぱくぱくローラー ペット毛取りクリーナー" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/nipponseal/cabinet/07071155/imgrc0125123405.jpg"/></div><p class="tag">【PR】ペット用品｜編集部おすすめ</p><h3>ぱくぱくローラー ペット毛取りクリーナー</h3><p>猫の毛取りに。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b9eda7d.04436e27.5b9eda7e.bd99f828/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponseal%2F001%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoYXicmlkX3VybCIsImNvbCI6MH0" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="ペット用品"><div class="ph"><img alt="洗えるペットシーツ 大判・厚手・防水" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hitsumi/cabinet/11789081/imgrc0126651582.jpg"/></div><p class="tag">【PR】ペット用品｜編集部おすすめ</p><h3>洗えるペットシーツ 大判・厚手・防水</h3><p>洗って繰り返し使えます。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b9eda7d.04436e27.5b9eda7e.bd99f828/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhitsumi%2F0058l%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoYXicmlkX3VybCIsImNvbCI6MH0" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="ペット用品"><div class="ph"><img alt="ドッグスリング 犬・猫 抱っこ紐" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/creaswing/cabinet/topimge/pet-311-0001.jpg"/></div><p class="tag">【PR】ペット用品｜編集部おすすめ</p><h3>ドッグスリング 犬・猫 抱っこ紐</h3><p>抱っこでお出かけに。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b9eda7d.04436e27.5b9eda7e.bd99f828/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcreaswing%2Fpet-311-0001%2F&amp;link_type=hybrid_url&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoYXicmlkX3VybCIsImNvbCI6MH0" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="ペット用品"><div class="ph"><img alt="猫 爪とぎベッド 爪研ぎソファ" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/keytail/cabinet/10549775/original_2609/imgrc0137356050.jpg"/></div><p class="tag">【PR】ペット用品｜編集部おすすめ</p><h3>猫 爪とぎベッド 爪研ぎソファ</h3><p>爪とぎもベッドもこれ1つ。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://a.r10.to/hPtBZM" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="ペット用品"><div class="ph"><img alt="壁紙ガード 貼るだけ猫の爪とぎ防止シート" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/tmartr/cabinet/thumb/wps_4424.jpg"/></div><p class="tag">【PR】ペット用品｜編集部おすすめ</p><h3>壁紙ガード 貼るだけ猫の爪とぎ防止シート</h3><p>壁紙を守る貼るだけシート。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://a.r10.to/h5tztt" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="ペット用品"><div class="ph"><img alt="mofuwa グルーミングスプレー 300ml" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/onetenth/cabinet/onetenth/gs03v3_1228.jpg"/></div><p class="tag">【PR】ペット用品｜編集部おすすめ</p><h3>mofuwa グルーミングスプレー 300ml</h3><p>ブラッシングのお供に。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://a.r10.to/hYr0Ho" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="ペット用品"><div class="ph"><img alt="ペット食器台 フードボウル 傾斜タイプ" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/pet-and-pet/cabinet/thumb/bowl-keat-l.jpg"/></div><p class="tag">【PR】ペット用品｜編集部おすすめ</p><h3>ペット食器台 フードボウル 傾斜タイプ</h3><p>食べやすい傾斜の食器台。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://a.r10.to/hPHVoj" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="ペット用品"><div class="ph"><img alt="mofuwa スキンケアミスト" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/onetenth/cabinet/onetenth/mist08_1228.jpg"/></div><p class="tag">【PR】ペット用品｜編集部おすすめ</p><h3>mofuwa スキンケアミスト</h3><p>猫の肌ケアに。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://a.r10.to/hRjliz" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="ペット用品"><div class="ph"><img alt="なつくんの乳酸菌 60日分 猫用" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/rvoice/cabinet/thumb/natsukun.jpg"/></div><p class="tag">【PR】ペット用品｜編集部おすすめ</p><h3>なつくんの乳酸菌 60日分 猫用</h3><p>猫用の乳酸菌サプリメントです。原材料・与え方・注意事項は商品ページで確認してください。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://a.r10.to/h53gwU" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="キッチン用品"><div class="ph"><img alt="[CICADA] 排気口カバー フラット" loading="lazy" src="https://tshop.r10s.jp/e-kit/cabinet/description/ek-hk60f01/ek-hk60f01_1.jpg?downsize=320:*"/></div><p class="tag">【PR】キッチン用品｜編集部おすすめ</p><h3>[CICADA] 排気口カバー フラット</h3><p>置くだけで排気口の油汚れを防いで、調理スペースも広く使えます。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://a.r10.to/hP9PZ3" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="生活便利グッズ"><div class="ph"><img alt="冷蔵庫マット ゼロキーパー" loading="lazy" src="https://tshop.r10s.jp/e-kit/cabinet/description/ek-kbmr01mcl/ek-kbmr01_1.jpg?downsize=320:*"/></div><p class="tag">【PR】生活便利グッズ｜編集部おすすめ</p><h3>冷蔵庫マット ゼロキーパー</h3><p>透明で目立たず、冷蔵庫の下の床の傷や汚れを防ぎます。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://a.r10.to/h9ip6W" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="生活便利グッズ"><div class="ph"><img alt="ONESTEP 非常用トイレセット 60回分" loading="lazy" src="https://tshop.r10s.jp/h2brothers/cabinet/medical/portabletoilet01r4.jpg?downsize=200:*"/></div><p class="tag">【PR】生活便利グッズ｜編集部おすすめ</p><h3>ONESTEP 非常用トイレセット 60回分</h3><p>災害時の備えに。凝固剤・汚物袋・防臭袋がそろったセットです。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://a.r10.to/hgXc6f" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="生活便利グッズ"><div class="ph"><img alt="滑らないハンガー スリム" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/eunicedress/cabinet/item4/euni-53r2.jpg?_ex=240x240"/></div><p class="tag">【PR】生活便利グッズ｜編集部おすすめ</p><h3>滑らないハンガー スリム</h3><p>服がずり落ちるクローゼットに。薄いので場所も取りません。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b9166d2.4cec0d4a.5b9166d3.a0596b7b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feunicedress%2Feuni-53%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="ペット用品"><div class="ph"><img alt="猫用ハンモック" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/raramart-phoenix/cabinet/ns00199/imgrc0114092725.jpg?_ex=800x800"/></div><p class="tag">【PR】ペット用品｜編集部おすすめ</p><h3>猫用ハンモック</h3><p>冬の窓辺で丸くなる猫に。包まれる寝床が好きな子へ。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b9166d2.4cec0d4a.5b9166d3.a0596b7b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fraramart-phoenix%2Fns00199%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="美容・コスメ"><div class="ph"><img alt="Yunth 生ビタミンC美白美容液" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/yunth/cabinet/07827163.jpg?_ex=240x240"/></div><p class="tag">【PR】美容・コスメ｜編集部おすすめ</p><h3>Yunth 生ビタミンC美白美容液</h3><p>生ビタミンC配合をうたう美容液です。成分・使い方・注意事項は商品ページで確認してください。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b9198bc.4c3f3e0f.5b9198bd.ffcf6f83/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyunth%2F10000000%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="生活便利グッズ"><div class="ph"><img alt="Hagoogi 充電式湯たんぽ 2個セット" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hagoogi/cabinet/imgrc0096677938.jpg?_ex=240x240"/></div><p class="tag">【PR】生活便利グッズ｜編集部おすすめ</p><h3>Hagoogi 充電式湯たんぽ 2個セット</h3><p>布団に入った瞬間の冷たさを毎晩我慢してませんか。お湯いらずの充電式湯たんぽです。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b9198bc.4c3f3e0f.5b9198bd.ffcf6f83/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhagoogi%2Flxe-set%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="生活便利グッズ"><div class="ph"><img alt="LOWYA 着る毛布 GROONY" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/low-ya/cabinet/vg/groony/vg-groony_1.jpg?_ex=240x240"/></div><p class="tag">【PR】生活便利グッズ｜編集部おすすめ</p><h3>LOWYA 着る毛布 GROONY</h3><p>暖房つけっぱなしは乾燥します。着る毛布ならソファでもデスクでも暖かいです。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b88f5ff.8b2dcd2a.5b88f600.8a48d4e6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flow-ya%2Fvg-groony%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="家電・ガジェット"><div class="ph"><img alt="ライフジョイ 電気敷毛布" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/lifejoy-shop/cabinet/jbs401/jbs401_01.jpg?_ex=240x240"/></div><p class="tag">【PR】家電・ガジェット｜編集部おすすめ</p><h3>ライフジョイ 電気敷毛布</h3><p>布団が冷たくて寝つけない夜に。日本製の電気敷毛布です。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b8a1d6a.b1b0df3f.5b8a1d6b.8b40bdaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifejoy-shop%2Fjbs401%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="キッチン用品"><div class="ph"><img alt="マワリーナDX 冷蔵庫回転台" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/cogit/cabinet/page/093965_0605.jpg?_ex=240x240"/></div><p class="tag">【PR】キッチン用品｜編集部おすすめ</p><h3>マワリーナDX 冷蔵庫回転台</h3><p>冷蔵庫の中で回して取り出す。調味料ラックの省スペース収納です。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b9228bb.8223ce5e.5b9228bc.ae0c9d06/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcogit%2F093965%2F%3FvariantId%3D093965&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="収納・インテリア"><div class="ph"><img alt="キッチン マグネットフック" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/bestselectmart/cabinet/gds/gds_009/gds-0090_00.jpg?_ex=240x240"/></div><p class="tag">【PR】収納・インテリア｜編集部おすすめ</p><h3>キッチン マグネットフック</h3><p>冷蔵庫やレンジフードに付けて収納。360度回転する強力マグネットフックです。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b9228bb.8223ce5e.5b9228bc.ae0c9d06/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbestselectmart%2Fse-gds-0090%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="収納・インテリア"><div class="ph"><img alt="シートクッションボックス" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/lifelivecmz/cabinet/car/car_013/car-0136_00.jpg?_ex=240x240"/></div><p class="tag">【PR】収納・インテリア｜編集部おすすめ</p><h3>シートクッションボックス</h3><p>車のシートに固定できる収納ボックス。保冷・保温にも使えます。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b9228bb.8223ce5e.5b9228bc.ae0c9d06/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifelivecmz%2Ffb-car-0136%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="生活便利グッズ"><div class="ph"><img alt="フットパウダー 靴 消臭" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/brownie00/cabinet/imgrc0097880854.jpg?_ex=240x240"/></div><p class="tag">【PR】生活便利グッズ｜編集部おすすめ</p><h3>フットパウダー 靴 消臭</h3><p>靴のにおいが気になる日に。入れておくだけの消臭パウダーです。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b8a1d6a.b1b0df3f.5b8a1d6b.8b40bdaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrownie00%2Fwc-001%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjEwMHgxMDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="キッチン用品"><div class="ph"><img alt="浮かせる水切りネットホルダー" loading="lazy" src="https://image.rakuten.co.jp/taigu188/cabinet/11403808/imgrc0136331600.jpg"/></div><p class="tag">【PR】キッチン用品｜編集部おすすめ</p><h3>浮かせる水切りネットホルダー</h3><p>三角コーナーいらず。浮かせて衛生的で、掃除もラクです。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b931b0e.c7d6b48d.5b931b0f.4d37e47f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaigu188%2Fshort_sieve%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="生活便利グッズ"><div class="ph"><img alt="遮光アイマスク Suyamee" loading="lazy" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hibiwa/cabinet/10549764/10659795/12608328/suyamee_251220.jpg"/></div><p class="tag">【PR】生活便利グッズ｜編集部おすすめ</p><h3>遮光アイマスク Suyamee</h3><p>遮光率99.99%。光が気になって眠れない夜に。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b931b0e.c7d6b48d.5b931b0f.4d37e47f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhibiwa%2Fsuyamee-000%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="card" data-c="生活便利グッズ"><div class="ph"><img alt="圧縮トラベルポーチ8点セット" loading="lazy" src="https://image.rakuten.co.jp/samfolk/cabinet/12730900/13431065/13645369/imgrc0086902254.jpg"/></div><p class="tag">【PR】生活便利グッズ｜編集部おすすめ</p><h3>圧縮トラベルポーチ8点セット</h3><p>ファスナーで圧縮。旅行の荷物をすっきり仕分けできます。</p><p class="price">価格・在庫は商品ページでご確認ください</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b931c7e.8e67808c.5b931c7f.3e4d828f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsamfolk%2Fsa20%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article></div><p hidden="" id="none">該当する商品がありません。別の言葉で探してください。</p></section></div>
+<section><h2><small>POLICY</small>大切にすること</h2><ul><li><h3>確認した情報だけを載せる</h3><p>未確認の価格やリンクは掲載しません。</p></li><li><h3>探しやすくする</h3><p>カテゴリーとキーワードで絞り込めます。</p></li><li><h3>広告を明示する</h3><p>当サイトは楽天アフィリエイトを利用しています。広告リンクには【PR】と表示します。</p></li></ul></section>
+<section id="page-check" class="page-check"><h2><small>PAGE GUIDE</small>くらしセレクト・ページ確認</h2><div class="page-links"><a href="index.html"><strong>トップページ</strong><span>商品・記事・カテゴリーを確認</span></a><a href="#items"><strong>商品・記事・カテゴリー</strong><span>トップページ内の商品・記事・カテゴリーへ</span></a><a href="privacy.html"><strong>プライバシーポリシー</strong><span>個人情報・広告・免責事項</span></a><a href="about.html"><strong>運営者情報</strong><span>くらしセレクト編集部について</span></a><a href="contact.html"><strong>お問い合わせ</strong><span>お問い合わせフォーム</span></a></div></section>
+<footer>くらしセレクト<br/>【PR】楽天アフィリエイトの広告リンクを含みます。編集部おすすめは売上順位や口コミ順位ではありません。<br/><a href="index.html" style="color:#fff">トップページ</a>　<a href="#items" style="color:#fff">商品・記事・カテゴリー</a>　<a href="privacy.html" style="color:#fff">プライバシーポリシー</a>　<a href="about.html" style="color:#fff">運営者情報</a>　<a href="contact.html" style="color:#fff">お問い合わせ</a></footer>
+<script>
+
+let c='';const q=document.getElementById('q'),tq=document.getElementById('tq');
+const SYN={'爪とぎ':['爪とぎ','爪研ぎ','壁紙'],'毛':['毛取り','猫の毛','ブラッシング','グルーミング'],'キッチン':['キッチン','排気口','冷蔵庫','水切り'],'汚れ':['汚れ','掃除','水切り','壁紙'],'寒い':['湯たんぽ','毛布','暖房','布団','冷た'],'冷え':['湯たんぽ','毛布','布団','冷た'],'眠れない':['アイマスク','遮光','布団','毛布'],'収納':['収納','ハンガー','フック','ポーチ','回転台'],'におい':['消臭','におい','乳酸菌'],'旅行':['トラベル','ポーチ','圧縮','スリング','お出かけ'],'防災':['非常用','災害','備え'],'肌':['美容液','スキンケア','ミスト','くすみ','毛穴'],'猫':['猫','ペット'],'掃除':['掃除','毛取り','水切り'],'洗濯':['洗える','シーツ','ハンガー']};
+const AKEY={'cat-article.html':'猫 ペット 爪とぎ 毛取り 食器 おなか 肌 ブラッシング におい','kitchen-article.html':'キッチン 汚れ 油汚れ 冷蔵庫 水切り 収納 掃除','benri-article.html':'便利 寒い 冷え 眠れない 旅行 防災 におい 収納 日用品','nichiyou-article.html':'日用品 生活雑貨 ハンガー 収納 におい 掃除','souji-article.html':'掃除 洗濯 毛取り 汚れ 壁紙 爪とぎ キッチン','shuunou-article.html':'収納 インテリア 車 冷蔵庫 キッチン 旅行','biyou-article.html':'美容 コスメ 肌 くすみ 毛穴 眠れない','kaden-article.html':'家電 ガジェット 寒い 冷え 布団 毛布','tag-tsumetogi.html':'爪とぎ お困りごと','tag-neko-no-ke.html':'猫の毛 お困りごと','tag-kitchen-yogore.html':'キッチンの汚れ お困りごと','tag-samui-hie.html':'寒い・冷え お困りごと','tag-nemurenai.html':'眠れない お困りごと','tag-shuunou.html':'収納 お困りごと','tag-nioi.html':'におい お困りごと','tag-ryokou.html':'旅行 お困りごと','tag-bousai.html':'防災 お困りごと','tag-hada.html':'肌の悩み お困りごと'};
+function terms(){return tq.value.trim().split(/[\s　]+/).filter(Boolean)}
+function match(text){return terms().every(t=>(SYN[t]||[t]).some(w=>text.includes(w)))}
+function f(){let k=0,a=0;
+document.querySelectorAll('.card').forEach(e=>{const ok=(!c||e.dataset.c===c)&&e.textContent.includes(q.value.trim())&&match(e.textContent);e.hidden=!ok;if(ok)k++});
+document.querySelectorAll('.acard').forEach(e=>{const href=e.querySelector('a').getAttribute('href');const ok=match(e.textContent+' '+(AKEY[href]||''));e.hidden=!ok;if(ok)a++});
+document.getElementById('none').hidden=k>0;document.getElementById('anone').hidden=a>0;
+document.getElementById('tcount').textContent=terms().length?('関連記事 '+a+'本・関連商品 '+k+'件を表示中'):'記事18本・商品25件を表示中';}
+q.oninput=f;tq.oninput=f;
+document.querySelectorAll('.chips button').forEach(x=>x.onclick=()=>{c=x.dataset.c;document.querySelectorAll('.chips button').forEach(y=>y.setAttribute('aria-pressed',y===x));f()});
+document.querySelectorAll('.tags button').forEach(x=>x.onclick=()=>{tq.value=x.dataset.t;f();document.getElementById('articles').scrollIntoView({behavior:'smooth'})});
+f();
+</script><script>
+document.querySelectorAll('.category-photo-grid a[data-category]').forEach(link=>{
+  link.addEventListener('click',()=>{
+    const category=link.dataset.category;
+    const button=document.querySelector('.chips button[data-c="'+category+'"]');
+    if(button) button.click();
+  });
+});
 </script>
 </body></html>
