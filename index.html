@@ -673,6 +673,32 @@ body>section.nekoday{margin-top:26px!important}
 /* 商品カードのitem番号を大きく */
 #items .card::before{font-size:clamp(19px,2.4vw,25px)!important;padding:2px 8px!important;background:rgba(255,255,255,.88)!important;border:0!important;border-radius:6px!important;color:#3a5a9c!important;font-style:italic;letter-spacing:.02em;text-shadow:0 1px 0 #fff}
 </style>
+<style id="no-frame-all">
+/* 枠はいらない（2027-01-02 ユーザー依頼）：写真・商品/記事カードの細い青枠1px以外、枠・横線・縦線を全部外す。区切りは青い破線＋魚のみ */
+*,*::before,*::after{border:0!important}
+header,footer,main,body>section,section,div{box-shadow:none!important}
+body::before,body::after{border:0!important}
+hr{border:0!important;background:transparent!important;height:0!important}
+/* 区切り：青い破線＋魚アイコン（トップは既存、他ページも統一） */
+body>section,main>section{position:relative;border-top:2px dashed #4a6fa5!important}
+body>section:first-of-type,main>section:first-of-type{border-top:0!important}
+main>section::before{content:"🐟";position:absolute;top:-17px;left:50%;transform:translateX(-50%);background:#ffffff;padding:0 14px;font-size:22px;line-height:1;z-index:2;border:0!important}
+main>section:first-of-type::before{content:none!important}
+/* 写真・カードだけ細い青枠1pxを維持 */
+img{border:1px solid #4a6fa5!important;border-radius:3px}
+.ph img,.neko-frame img,.nc-poly img,.hero img{border:0!important;border-radius:0!important}
+.card,.acard,.relcard{border:1px solid #4a6fa5!important;border-radius:4px!important;box-shadow:none!important}
+.card:hover,.acard:hover,.relcard:hover{box-shadow:0 6px 16px rgba(74,111,165,.12)!important}
+/* 枠なしでも分かるよう薄い背景で区別 */
+.page-links a,.trouble .box{background:#f4f8fc!important}
+.pointbox{background:#fdf3f7!important}
+.faq h3{background:#f4f8fc!important}
+input[type="search"],input[type="text"],input:not([type]){background:#eef5fb!important;border:0!important}
+.chips button,.tags button{border:0!important;background:#eef5fb!important}
+.chips button[aria-pressed="true"],.tags button[aria-pressed="true"]{background:#4a6fa5!important;color:#fff!important}
+tbody tr:nth-child(even) td{background:#f7fafc!important}
+.btn,.nekoday-links a,.nc-links a{border:0!important;box-shadow:0 3px 10px rgba(74,111,165,.16)!important}
+</style>
 </head><body>
 <header><b><a href="index.html">くらしセレクト</a></b><nav><a href="index.html">トップ</a><a href="#items">商品</a><a href="#articles">記事</a><a href="#category-list">カテゴリー</a><a href="privacy.html">プライバシー</a><a href="about.html">運営者情報</a><a href="contact.html">お問い合わせ</a></nav></header>
 <div aria-label="明るいリビングでくつろぐ白と茶色の猫、ツクネのイメージ写真" class="hero" role="img"><div class="copy"><p class="hero-kicker">GOOD CHOICES FOR EVERYDAY LIFE</p><h1>毎日の暮らしに、<br/>ちょうどいいものを。</h1><p class="hero-desc">暮らしの「ちょっと困った」を、心地よい選択に。</p><a class="hero-link" href="#trouble">暮らしのヒントを探す <span>→</span></a></div></div>

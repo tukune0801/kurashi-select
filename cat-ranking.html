@@ -246,6 +246,32 @@ table,th,td{border:1px solid #d7e0ef!important}
 input{border:1px solid var(--thin-line)!important;box-shadow:none!important}
 input:focus{outline:1px solid #b9d2ee!important;outline-offset:1px}
 </style>
+<style id="no-frame-all">
+/* 枠はいらない（2027-01-02 ユーザー依頼）：写真・商品/記事カードの細い青枠1px以外、枠・横線・縦線を全部外す。区切りは青い破線＋魚のみ */
+*,*::before,*::after{border:0!important}
+header,footer,main,body>section,section,div{box-shadow:none!important}
+body::before,body::after{border:0!important}
+hr{border:0!important;background:transparent!important;height:0!important}
+/* 区切り：青い破線＋魚アイコン（トップは既存、他ページも統一） */
+body>section,main>section{position:relative;border-top:2px dashed #4a6fa5!important}
+body>section:first-of-type,main>section:first-of-type{border-top:0!important}
+main>section::before{content:"🐟";position:absolute;top:-17px;left:50%;transform:translateX(-50%);background:#ffffff;padding:0 14px;font-size:22px;line-height:1;z-index:2;border:0!important}
+main>section:first-of-type::before{content:none!important}
+/* 写真・カードだけ細い青枠1pxを維持 */
+img{border:1px solid #4a6fa5!important;border-radius:3px}
+.ph img,.neko-frame img,.nc-poly img,.hero img{border:0!important;border-radius:0!important}
+.card,.acard,.relcard{border:1px solid #4a6fa5!important;border-radius:4px!important;box-shadow:none!important}
+.card:hover,.acard:hover,.relcard:hover{box-shadow:0 6px 16px rgba(74,111,165,.12)!important}
+/* 枠なしでも分かるよう薄い背景で区別 */
+.page-links a,.trouble .box{background:#f4f8fc!important}
+.pointbox{background:#fdf3f7!important}
+.faq h3{background:#f4f8fc!important}
+input[type="search"],input[type="text"],input:not([type]){background:#eef5fb!important;border:0!important}
+.chips button,.tags button{border:0!important;background:#eef5fb!important}
+.chips button[aria-pressed="true"],.tags button[aria-pressed="true"]{background:#4a6fa5!important;color:#fff!important}
+tbody tr:nth-child(even) td{background:#f7fafc!important}
+.btn,.nekoday-links a,.nc-links a{border:0!important;box-shadow:0 3px 10px rgba(74,111,165,.16)!important}
+</style>
 </head><body><p>【PR】このページには楽天アフィリエイトの広告リンクが含まれます。</p><h1>猫用品おすすめランキング</h1><p>保護猫ツクネちゃんと暮らす目線で、口コミが多く評価の高い猫用品を選びました。</p><h2><small class="en-accent">HOW TO CHOOSE</small>選び方</h2><p>このランキングは、<strong class="acc">価格</strong>2,000〜4,000円、評価4.5以上、口コミの多い順を目安に、編集部が選んだものです。売上順位ではありません。価格・口コミ件数・評価は確認時点のもので、変動するため最新情報は商品ページでご確認ください。</p>
 <p>猫用品は、猫の体格・性格・暮らす部屋に合うかどうかで満足度が決まります。爪とぎは<strong class="acc">素材</strong>と<strong class="acc">置き場所</strong>、食器は高さと洗いやすさ、毛取り用品は使う場所に合う形状、ケア用品は猫が受け入れるかどうかが基準になります。好みが分かれる物は、まず1つだけ試してから増やすと無駄が減ります。</p>
 <div class="pointbox"><p>ポイント☝️</p><ul><li>困りごとを1つ決めてから選ぶ（爪とぎ・毛・食事など）</li><li>サイズ・耐荷重・置き場所を買う前に測る</li><li>替え・消耗品の費用まで含めて比べる</li></ul></div>
