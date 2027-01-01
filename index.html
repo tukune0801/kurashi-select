@@ -429,9 +429,25 @@ document.addEventListener('DOMContentLoaded',function(){
   header nav a{flex:0 0 auto!important;white-space:nowrap!important}
 }
 </style>
-</head><body>
+<style>
+.nekoday{margin:28px auto;max-width:1100px;padding:0 16px}
+.nekoday-inner{border:1px solid #d8c9a3;border-left:6px solid #315c50;background:linear-gradient(135deg,#fbf7ec,#f3efe2);border-radius:14px;padding:26px 28px}
+.nekoday-kicker{letter-spacing:.18em;font-size:12px;color:#9a8053;font-weight:700;margin:0 0 8px}
+.nekoday h2{margin:0 0 10px;color:#315c50;font-size:clamp(22px,4.5vw,32px);line-height:1.35}
+.nekoday p{margin:0 0 16px;line-height:1.8;color:#3d3a33}
+.nekoday-links{display:flex;flex-wrap:wrap;gap:10px}
+.nekoday-links a{display:inline-block;background:#315c50;color:#fff;text-decoration:none;padding:11px 18px;border-radius:999px;font-weight:700}
+.nekoday-links a.sub{background:#fff;color:#315c50;border:1px solid #315c50}
+@media(max-width:640px){.nekoday-inner{padding:20px 18px}.nekoday-links a{width:100%;text-align:center;box-sizing:border-box}}
+</style></head><body>
 <header><b><a href="index.html">くらしセレクト</a></b><nav><a href="index.html">トップ</a><a href="#items">商品</a><a href="#articles">記事</a><a href="#category-list">カテゴリー</a><a href="privacy.html">プライバシー</a><a href="about.html">運営者情報</a><a href="contact.html">お問い合わせ</a></nav></header>
 <div aria-label="明るいリビングでくつろぐ白と茶色の猫、ツクネのイメージ写真" class="hero" role="img"><div class="copy"><p class="hero-kicker">GOOD CHOICES FOR EVERYDAY LIFE</p><h1>毎日の暮らしに、<br/>ちょうどいいものを。</h1><p class="hero-desc">暮らしの「ちょっと困った」を、心地よい選択に。</p><a class="hero-link" href="#trouble">暮らしのヒントを探す <span>→</span></a></div></div>
+<section class="nekoday" aria-label="猫の日特集"><div class="nekoday-inner">
+<p class="nekoday-kicker">SEASONAL EVENT ｜ 2月22日</p>
+<h2>2月22日は猫の日🐱 猫との暮らしを見直す日</h2>
+<p>「にゃん・にゃん・にゃん」の語呂合わせで知られる2月22日は、猫の日。特別な物を買う日というより、爪とぎ・寝床・トイレまわりなど、毎日使う物を猫の好みに合っているか見直すきっかけにしてみませんか。くらしセレクトでは、猫用品の選び方と、場面別のおすすめをまとめています。</p>
+<div class="nekoday-links"><a href="cat-article.html">猫用品の選び方を見る →</a><a class="sub" href="cat-ranking.html">猫用品ランキングを見る</a></div>
+</div></section>
 <div aria-label="カテゴリー" id="category-list" class="category-intro category-photo-grid">
 <a data-category="ペット用品" href="#items"><img alt="ペット用品" src="images/1ff5707eb8.jpg"/><span>ペット用品</span></a>
 <a data-category="キッチン用品" href="#items"><img alt="キッチン用品" src="images/95763ca5d5.jpg"/><span>キッチン用品</span></a>
