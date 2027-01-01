@@ -261,6 +261,30 @@ input[type="search"],input[type="text"],input:not([type]){background:#eef5fb!imp
 .chips button,.tags button{background:#eef5fb!important}
 .chips button[aria-pressed="true"],.tags button[aria-pressed="true"]{background:#4a6fa5!important;color:#fff!important}
 tbody tr:nth-child(even) td{background:#f7fafc!important}
+
+/* シンプル化（2027-01-02 ユーザー依頼「これくらいシンプルにしたい」）：白背景・余白多め・装飾は破線＋魚/大きなitem番号/黄色ボタン程度。猫の日と締めの可愛さは残す */
+html body{background:#ffffff!important;background-image:none!important}
+html body::before,html body::after{display:none!important}
+html body main,html body section,html body header,html body footer,html body .band{background-color:#ffffff!important;background-image:none!important}
+html body footer{background-color:#f4f8fc!important}
+html body .marquee,html body .commentband{background:#ffffff!important;color:#3a5a9c!important}
+html body .pawband{opacity:.55}
+html body .pointbox{background:#fdf6f9!important}
+html body .faq h3{background:#f7fafc!important}
+/* 猫の日バナー・締めはドットとクリームを残す */
+html body .nekoday-inner{background-image:radial-gradient(rgba(232,122,162,.20) 2.2px,transparent 2.6px)!important;background-size:26px 26px!important;background-color:#fffdf5!important}
+html body .neko-closing{background-color:#fff8d6!important}
+/* 商品カード：枠なし・白背景・写真大きく・余白多め */
+html body #items .grid{gap:44px 22px!important}
+html body #items .card,html body .card,html body .acard,html body .relcard{background:#ffffff!important;border-radius:0!important;padding:0!important}
+html body #items .card{padding-top:58px!important}
+html body .card .ph,html body .acard .ph,html body .relcard .ph{aspect-ratio:1/1!important;overflow:hidden;background:#ffffff!important}
+html body .card .ph img,html body .acard .ph img,html body .relcard .ph img{width:100%!important;height:100%!important;object-fit:cover!important;border-radius:0!important}
+html body #items .card::before{top:2px!important;left:auto!important;right:6px!important;background:transparent!important;color:#3a5a9c!important;font-size:38px!important;font-style:italic!important;font-weight:500!important;letter-spacing:.02em!important;padding:0!important;line-height:1!important}
+html body #items .card h3{color:#3a5a9c!important;margin-top:16px!important}
+html body #items .card .price{color:#3a5a9c!important;font-weight:700!important}
+html body #items .card .btn,html body .card .btn,html body .relcard .btn{background:#ffd83d!important;color:#3a5a9c!important;border-radius:99px!important;font-weight:800!important}
+@media(max-width:640px){html body #items .grid{gap:36px 14px!important}html body #items .card{padding-top:48px!important}html body #items .card::before{font-size:30px!important}}
 </style>
 </head><body><p>【PR】このページには楽天アフィリエイトの広告リンクが含まれます。</p><h1>猫用品おすすめランキング</h1><p>保護猫ツクネちゃんと暮らす目線で、口コミが多く評価の高い猫用品を選びました。</p><h2><small class="en-accent">HOW TO CHOOSE</small>選び方</h2><p>このランキングは、<strong class="acc">価格</strong>2,000〜4,000円、評価4.5以上、口コミの多い順を目安に、編集部が選んだものです。売上順位ではありません。価格・口コミ件数・評価は確認時点のもので、変動するため最新情報は商品ページでご確認ください。</p>
 <p>猫用品は、猫の体格・性格・暮らす部屋に合うかどうかで満足度が決まります。爪とぎは<strong class="acc">素材</strong>と<strong class="acc">置き場所</strong>、食器は高さと洗いやすさ、毛取り用品は使う場所に合う形状、ケア用品は猫が受け入れるかどうかが基準になります。好みが分かれる物は、まず1つだけ試してから増やすと無駄が減ります。</p>
