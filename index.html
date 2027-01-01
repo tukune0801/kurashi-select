@@ -562,6 +562,17 @@ main ul li::marker{content:"🐾 ";font-size:.82em}
 @media(max-width:640px){main{border-radius:0;margin-top:0}.neko-frame{width:min(300px,58vw)}.thumbband img{width:72px;height:72px}}
 @media(prefers-reduced-motion:reduce){.card,.acard,.relcard,.card .ph img,.acard .ph img,.relcard .ph img{transition:none}.card:hover,.acard:hover,.relcard:hover{transform:none}.card:hover .ph img,.acard:hover .ph img,.relcard:hover .ph img{transform:none}.card .tag::before,.acard .tag::before,.pawband span,.neko-vertical,.neko-frame,.thumbband-track,.marquee-track{animation:none!important}}
 </style>
+<style id="noborder-override">
+/* 囲み枠を全部外す（2027-01-02 ユーザー依頼） */
+*,*::before,*::after{border-width:0!important;border-style:none!important;border-color:transparent!important}
+table,th,td{border:0!important}
+hr{border:0!important;height:2px;background:#f6c3d5;opacity:.6}
+/* ボタン下の太い影（枠のように見えるもの）を柔らかい影に */
+.btn,button,.chip,.catbtn,a.btn{box-shadow:0 4px 12px rgba(58,90,156,.16)!important}
+/* 検索入力欄は枠なしでも分かるよう薄い背景に */
+input[type="search"],input[type="text"],input:not([type]){background:#eef4fc!important;border:0!important;box-shadow:inset 0 0 0 0 transparent,0 2px 8px rgba(58,90,156,.10)!important}
+input:focus{outline:2px solid #b9d2ee!important;outline-offset:1px}
+</style>
 </head><body>
 <header><b><a href="index.html">くらしセレクト</a></b><nav><a href="index.html">トップ</a><a href="#items">商品</a><a href="#articles">記事</a><a href="#category-list">カテゴリー</a><a href="privacy.html">プライバシー</a><a href="about.html">運営者情報</a><a href="contact.html">お問い合わせ</a></nav></header>
 <div aria-label="明るいリビングでくつろぐ白と茶色の猫、ツクネのイメージ写真" class="hero" role="img"><div class="copy"><p class="hero-kicker">GOOD CHOICES FOR EVERYDAY LIFE</p><h1>毎日の暮らしに、<br/>ちょうどいいものを。</h1><p class="hero-desc">暮らしの「ちょっと困った」を、心地よい選択に。</p><a class="hero-link" href="#trouble">暮らしのヒントを探す <span>→</span></a></div></div>
