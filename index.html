@@ -804,6 +804,11 @@ html body .pf-price{font-size:12px;color:#52607f}
 html body .pf-btn{display:inline-block;background:#ffd83d;color:#3a5a9c;font-weight:800;border-radius:99px;padding:10px 22px;text-decoration:none;margin-top:6px}
 html body .pf-btn small{display:block;font-size:9px;letter-spacing:.28em;color:#8a5a1e;text-align:center}
 </style>
+<style id="nofish-closing">
+/* 締めセクション直前の魚破線だけ外す（2027-01-02 ユーザー依頼）。直前のギザギザ線のみ残す。他の段落区切りの魚線は維持 */
+html body>section.neko-closing{border-top:0!important}
+html body>section.neko-closing::before{content:none!important;display:none!important}
+</style>
 </head><body>
 <header><b><a href="index.html">くらしセレクト</a></b><nav class="nav-marquee" aria-label="メニュー"><div class="nav-track"><a data-en="TOP" href="index.html">トップ</a><a data-en="SHOP" href="#items">商品</a><a data-en="STORY" href="#articles">記事</a><a data-en="CATEGORY" href="#category-list">カテゴリー</a><a data-en="PRIVACY" href="privacy.html">プライバシー</a><a data-en="ABOUT" href="about.html">運営者情報</a><a data-en="CONTACT" href="contact.html">お問い合わせ</a><a tabindex="-1" aria-hidden="true" data-en="TOP" href="index.html">トップ</a><a tabindex="-1" aria-hidden="true" data-en="SHOP" href="#items">商品</a><a tabindex="-1" aria-hidden="true" data-en="STORY" href="#articles">記事</a><a tabindex="-1" aria-hidden="true" data-en="CATEGORY" href="#category-list">カテゴリー</a><a tabindex="-1" aria-hidden="true" data-en="PRIVACY" href="privacy.html">プライバシー</a><a tabindex="-1" aria-hidden="true" data-en="ABOUT" href="about.html">運営者情報</a><a tabindex="-1" aria-hidden="true" data-en="CONTACT" href="contact.html">お問い合わせ</a></div></nav></header><div class="seasonband" role="note" aria-label="季節のお知らせ"><div class="season-track" aria-hidden="true"><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span></div></div>
 <div aria-label="明るいリビングでくつろぐ白と茶色の猫、ツクネのイメージ写真" class="hero" role="img"><div class="copy"><p class="hero-kicker">GOOD CHOICES FOR EVERYDAY LIFE</p><h1>毎日の暮らしに、<br/>ちょうどいいものを。</h1><p class="hero-desc">暮らしの「ちょっと困った」を、心地よい選択に。</p><a class="hero-link" href="#trouble">暮らしのヒントを探す <span>→</span></a></div></div>
