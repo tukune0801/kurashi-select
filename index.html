@@ -765,6 +765,26 @@ html body .season-track .season-en{color:#e87aa2;letter-spacing:.14em}
   html body .seasonband{overflow-x:auto}
 }
 </style>
+<style id="footer-contrast-fix">
+/* フッター文字が見えない問題の修正＋低コントラスト点検（2027-01-02 ユーザー指摘「見えない」） */
+html body footer{color:#35406b!important}
+html body footer a{color:#3a5a9c!important;text-decoration:underline!important}
+html body footer a:hover{color:#b03a68!important}
+/* 薄ピンクの小さい英語ラベル等を読みやすい濃いピンクに */
+html body .en-accent,html body .nav-track a::after,html body header nav a::after,
+html body #articles h2::before,html body #trouble h2::before,
+html body .card .price::before,html body .pointbox::before,html body .faq::before,
+html body .check::before,html body .chips::before,html body .tags::before,
+html body .page-links a::after,html body .back::after,
+html body .season-track .season-en,html body .nc-from{color:#b03a68!important}
+html body .nav-track a:hover,html body header nav a:hover{color:#b03a68!important}
+/* 薄い水色の小さいラベル */
+html body .nc-kicker,html body .cat-photo-grid .en-accent{color:#4a6fa5!important}
+/* 薄いグレーの小さい本文・注記 */
+html body .pr,html body .prtop,html body .reltag,html body .card>p:not(.tag){color:#52607f!important}
+/* 黄色ボタン上の小さい英語ラベル */
+html body .nc-links a small{color:#8a5a1e!important}
+</style>
 </head><body>
 <header><b><a href="index.html">くらしセレクト</a></b><nav class="nav-marquee" aria-label="メニュー"><div class="nav-track"><a data-en="TOP" href="index.html">トップ</a><a data-en="SHOP" href="#items">商品</a><a data-en="STORY" href="#articles">記事</a><a data-en="CATEGORY" href="#category-list">カテゴリー</a><a data-en="PRIVACY" href="privacy.html">プライバシー</a><a data-en="ABOUT" href="about.html">運営者情報</a><a data-en="CONTACT" href="contact.html">お問い合わせ</a><a tabindex="-1" aria-hidden="true" data-en="TOP" href="index.html">トップ</a><a tabindex="-1" aria-hidden="true" data-en="SHOP" href="#items">商品</a><a tabindex="-1" aria-hidden="true" data-en="STORY" href="#articles">記事</a><a tabindex="-1" aria-hidden="true" data-en="CATEGORY" href="#category-list">カテゴリー</a><a tabindex="-1" aria-hidden="true" data-en="PRIVACY" href="privacy.html">プライバシー</a><a tabindex="-1" aria-hidden="true" data-en="ABOUT" href="about.html">運営者情報</a><a tabindex="-1" aria-hidden="true" data-en="CONTACT" href="contact.html">お問い合わせ</a></div></nav></header><div class="seasonband" role="note" aria-label="季節のお知らせ"><div class="season-track" aria-hidden="true"><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span></div></div>
 <div aria-label="明るいリビングでくつろぐ白と茶色の猫、ツクネのイメージ写真" class="hero" role="img"><div class="copy"><p class="hero-kicker">GOOD CHOICES FOR EVERYDAY LIFE</p><h1>毎日の暮らしに、<br/>ちょうどいいものを。</h1><p class="hero-desc">暮らしの「ちょっと困った」を、心地よい選択に。</p><a class="hero-link" href="#trouble">暮らしのヒントを探す <span>→</span></a></div></div>
