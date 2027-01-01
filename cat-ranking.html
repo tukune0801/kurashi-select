@@ -408,7 +408,27 @@ html body,html body *{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",
 html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,html body .pf-title,html body .itemnum,html body header nav a,html body a.btn.shop-btn,html body a.pf-btn.shop-btn,html body .pf-more-btn,html body .marquee,html body .seasonband,html body .commentband{font-family:"Baloo 2","Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif!important}
 html body p,html body li{line-height:1.9}
 </style>
-</head><body><div class="seasonband" role="note" aria-label="季節のお知らせ"><div class="season-track" aria-hidden="true"><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span></div></div><p>【PR】このページには楽天アフィリエイトの広告リンクが含まれます。</p><h1>猫用品おすすめランキング</h1><p>保護猫ツクネちゃんと暮らす目線で、口コミが多く評価の高い猫用品を選びました。</p><h2><small class="en-accent">HOW TO CHOOSE</small>選び方</h2><p>このランキングは、<strong class="acc">価格</strong>2,000〜4,000円、評価4.5以上、口コミの多い順を目安に、編集部が選んだものです。売上順位ではありません。価格・口コミ件数・評価は確認時点のもので、変動するため最新情報は商品ページでご確認ください。</p>
+<style id="kurashi-sway-reveal">
+/* 商品写真ゆらゆら（吊るしたキーホルダー風・2027-01-02 ユーザー依頼） */
+@keyframes photo-sway{0%{transform:rotate(-2.4deg)}100%{transform:rotate(2.4deg)}}
+@keyframes photo-sway-soft{0%{transform:rotate(-1.5deg)}100%{transform:rotate(1.5deg)}}
+html body .card .ph,html body .relcard>img{transform-origin:50% 0;animation:photo-sway 4.6s ease-in-out infinite alternate;will-change:transform}
+html body .pf-photo{transform-origin:50% 0;animation:photo-sway-soft 6s ease-in-out infinite alternate;will-change:transform}
+/* カードごとに少しずらす */
+html body .card:nth-child(3n+2) .ph,html body .relcard:nth-child(3n+2)>img{animation-delay:-1.5s;animation-duration:5.2s}
+html body .card:nth-child(3n) .ph,html body .relcard:nth-child(3n)>img{animation-delay:-3.1s;animation-duration:4.1s}
+html body .card:nth-child(4n) .ph,html body .relcard:nth-child(4n)>img{animation-delay:-2.3s}
+/* ホバー/タップ中は止める */
+html body .card:hover .ph,html body .card:active .ph,html body .relcard:hover>img,html body .relcard:active>img,html body .pf-photo:hover,html body .pf-photo:active{animation-play-state:paused}
+/* ふわっと表示のずらし（既存revealに追加分も含む） */
+.motion-on .card.reveal,.motion-on .acard.reveal,.motion-on .relcard.reveal{transition:opacity .7s ease,transform .7s ease}
+.motion-on .card.reveal:nth-child(2n),.motion-on .acard.reveal:nth-child(2n),.motion-on .relcard.reveal:nth-child(2n){transition-delay:.08s}
+.motion-on .card.reveal:nth-child(3n),.motion-on .acard.reveal:nth-child(3n),.motion-on .relcard.reveal:nth-child(3n){transition-delay:.16s}
+@media (prefers-reduced-motion: reduce){
+html body .card .ph,html body .relcard>img,html body .pf-photo{animation:none!important}
+.motion-on .reveal{opacity:1!important;transform:none!important;transition:none!important}
+}
+</style></head><body><div class="seasonband" role="note" aria-label="季節のお知らせ"><div class="season-track" aria-hidden="true"><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span></div></div><p>【PR】このページには楽天アフィリエイトの広告リンクが含まれます。</p><h1>猫用品おすすめランキング</h1><p>保護猫ツクネちゃんと暮らす目線で、口コミが多く評価の高い猫用品を選びました。</p><h2><small class="en-accent">HOW TO CHOOSE</small>選び方</h2><p>このランキングは、<strong class="acc">価格</strong>2,000〜4,000円、評価4.5以上、口コミの多い順を目安に、編集部が選んだものです。売上順位ではありません。価格・口コミ件数・評価は確認時点のもので、変動するため最新情報は商品ページでご確認ください。</p>
 <p>猫用品は、猫の体格・性格・暮らす部屋に合うかどうかで満足度が決まります。爪とぎは<strong class="acc">素材</strong>と<strong class="acc">置き場所</strong>、食器は高さと洗いやすさ、毛取り用品は使う場所に合う形状、ケア用品は猫が受け入れるかどうかが基準になります。好みが分かれる物は、まず1つだけ試してから増やすと無駄が減ります。</p>
 <div class="pointbox"><p>ポイント☝️</p><ul><li>困りごとを1つ決めてから選ぶ（爪とぎ・毛・食事など）</li><li>サイズ・耐荷重・置き場所を買う前に測る</li><li>替え・消耗品の費用まで含めて比べる</li></ul></div>
 <h2><small class="en-accent">SCENE</small>場面別に見る</h2><ul><li><strong>ソファや壁紙で爪をとぐ</strong>：爪とぎベッドと壁紙ガードの組み合わせ</li><li><strong>服やソファの毛が気になる</strong>：毛取りローラー</li><li><strong>ブラッシングの時間を増やしたい</strong>：グルーミングスプレー（猫用表示と使用方法を確認）</li><li><strong>食べにくそう・こぼす</strong>：傾斜タイプの食器台</li></ul>
@@ -416,7 +436,7 @@ html body p,html body li{line-height:1.9}
 (function(){
 if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 document.documentElement.classList.add('motion-on');
-var els=document.querySelectorAll('h2,.pointbox,.card,.nekoday-inner');
+var els=document.querySelectorAll('h2,.pointbox,.card,.acard,.relcard,.nekoday-inner,.pickup-feature,.neko-closing,.chips,.page-links,.faq,.check,table,.trouble,.tags,.category-intro');
 if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.08,rootMargin:'0px 0px -4% 0px'});
 els.forEach(function(e){e.classList.add('reveal');io.observe(e);});

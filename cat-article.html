@@ -457,7 +457,27 @@ html body,html body *{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",
 html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,html body .pf-title,html body .itemnum,html body header nav a,html body a.btn.shop-btn,html body a.pf-btn.shop-btn,html body .pf-more-btn,html body .marquee,html body .seasonband,html body .commentband{font-family:"Baloo 2","Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif!important}
 html body p,html body li{line-height:1.9}
 </style>
-</head><body>
+<style id="kurashi-sway-reveal">
+/* 商品写真ゆらゆら（吊るしたキーホルダー風・2027-01-02 ユーザー依頼） */
+@keyframes photo-sway{0%{transform:rotate(-2.4deg)}100%{transform:rotate(2.4deg)}}
+@keyframes photo-sway-soft{0%{transform:rotate(-1.5deg)}100%{transform:rotate(1.5deg)}}
+html body .card .ph,html body .relcard>img{transform-origin:50% 0;animation:photo-sway 4.6s ease-in-out infinite alternate;will-change:transform}
+html body .pf-photo{transform-origin:50% 0;animation:photo-sway-soft 6s ease-in-out infinite alternate;will-change:transform}
+/* カードごとに少しずらす */
+html body .card:nth-child(3n+2) .ph,html body .relcard:nth-child(3n+2)>img{animation-delay:-1.5s;animation-duration:5.2s}
+html body .card:nth-child(3n) .ph,html body .relcard:nth-child(3n)>img{animation-delay:-3.1s;animation-duration:4.1s}
+html body .card:nth-child(4n) .ph,html body .relcard:nth-child(4n)>img{animation-delay:-2.3s}
+/* ホバー/タップ中は止める */
+html body .card:hover .ph,html body .card:active .ph,html body .relcard:hover>img,html body .relcard:active>img,html body .pf-photo:hover,html body .pf-photo:active{animation-play-state:paused}
+/* ふわっと表示のずらし（既存revealに追加分も含む） */
+.motion-on .card.reveal,.motion-on .acard.reveal,.motion-on .relcard.reveal{transition:opacity .7s ease,transform .7s ease}
+.motion-on .card.reveal:nth-child(2n),.motion-on .acard.reveal:nth-child(2n),.motion-on .relcard.reveal:nth-child(2n){transition-delay:.08s}
+.motion-on .card.reveal:nth-child(3n),.motion-on .acard.reveal:nth-child(3n),.motion-on .relcard.reveal:nth-child(3n){transition-delay:.16s}
+@media (prefers-reduced-motion: reduce){
+html body .card .ph,html body .relcard>img,html body .pf-photo{animation:none!important}
+.motion-on .reveal{opacity:1!important;transform:none!important;transition:none!important}
+}
+</style></head><body>
 <header><a href="index.html"><b>くらしセレクト</b></a><nav class="nav-marquee" aria-label="メニュー"><div class="nav-track"><a data-en="TOP" href="index.html">トップ</a><a data-en="SHOP" href="index.html#articles">お役立ち記事</a><a data-en="STORY" href="index.html#items">商品を見る</a><a tabindex="-1" aria-hidden="true" data-en="TOP" href="index.html">トップ</a><a tabindex="-1" aria-hidden="true" data-en="SHOP" href="index.html#articles">お役立ち記事</a><a tabindex="-1" aria-hidden="true" data-en="STORY" href="index.html#items">商品を見る</a></div></nav></header><div class="seasonband" role="note" aria-label="季節のお知らせ"><div class="season-track" aria-hidden="true"><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span></div></div>
 <main><div class="eyebrow">LIVING EDITORIAL</div><h1>猫用品の選び方</h1><p class="lead">猫用品は<strong class="acc">「人気だから」</strong>ではなく、その猫の体格・性格・暮らす部屋に合うかどうかで満足度が決まります。爪とぎ、食器、毛取り、ケア用品、寝床まで、買う順番と選び方の基準を、<strong class="acc2">失敗</strong>しやすいポイントとあわせてまとめました。</p><p class="prtop">【PR】この記事には楽天アフィリエイトの広告リンクが含まれます。価格・送料・在庫・口コミは変動するため、最新情報は各商品ページでご確認ください。紹介は編集部のおすすめで、売上順位や口コミ順位ではありません。</p><section><h2>2月22日は猫の日<span class="catsway" aria-hidden="true">🐱</span> 猫の日に見直したい3つの場面<span class="pawtrail" aria-hidden="true"><i>🐾</i><i>🐾</i><i>🐾</i><i>🐾</i></span></h2>
 <p>2月22日は「にゃん・にゃん・にゃん」の語呂合わせから生まれた猫の日です。新しい物を増やす前に、いま使っている物が<strong class="acc">猫の好みと部屋に合っているか</strong>を見直す日にしてみましょう。見直しやすいのは、次の3つの場面です。</p>
@@ -475,7 +495,7 @@ html body p,html body li{line-height:1.9}
 (function(){
 if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 document.documentElement.classList.add('motion-on');
-var els=document.querySelectorAll('h2,.pointbox,.card,.nekoday-inner');
+var els=document.querySelectorAll('h2,.pointbox,.card,.acard,.relcard,.nekoday-inner,.pickup-feature,.neko-closing,.chips,.page-links,.faq,.check,table,.trouble,.tags,.category-intro');
 if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.08,rootMargin:'0px 0px -4% 0px'});
 els.forEach(function(e){e.classList.add('reveal');io.observe(e);});
