@@ -37,8 +37,52 @@ main td:first-child{font-weight:600;color:#315c50}
 .relcard h3{color:#24332e}
 .relcard h3::before{content:none}
 </style>
-</head><body><p>【PR】このページには楽天アフィリエイトの広告リンクが含まれます。</p><h1>猫用品おすすめランキング</h1><p>保護猫ツクネちゃんと暮らす目線で、口コミが多く評価の高い猫用品を選びました。</p><h2>選び方</h2><p>このランキングは、<strong class="acc">価格</strong>2,000〜4,000円、評価4.5以上、口コミの多い順を目安に、編集部が選んだものです。売上順位ではありません。価格・口コミ件数・評価は確認時点のもので、変動するため最新情報は商品ページでご確認ください。</p>
+<style id="kurashi-motion">
+/* marquee */
+.marquee{overflow:hidden;background:#315c50;color:#f7f1de;margin:0;padding:10px 0;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:0;animation:marquee-move 36s linear infinite;will-change:transform}
+.marquee-track span{display:inline-block;padding-right:3.2em;font-weight:700;letter-spacing:.08em;font-size:15px}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes marquee-move{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* floating paws / cat */
+.nekoday-inner{position:relative;overflow:hidden}
+.pawfloat{position:absolute;pointer-events:none;opacity:.55;animation:paw-float 5s ease-in-out infinite}
+.pawfloat.p1{right:26px;top:14px;font-size:26px}
+.pawfloat.p2{right:78px;bottom:16px;font-size:19px;animation-delay:1.4s}
+.pawfloat.p3{right:130px;top:20px;font-size:15px;animation-delay:2.6s}
+.catsway{display:inline-block;animation:cat-sway 3.6s ease-in-out infinite;transform-origin:50% 85%}
+@keyframes paw-float{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-9px) rotate(7deg)}}
+@keyframes cat-sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg) translateY(-2px)}}
+/* paw trail in cat feature heading */
+.pawtrail{display:inline-block;margin-left:.35em;font-size:.72em;letter-spacing:.25em}
+.pawtrail i{font-style:normal;display:inline-block;opacity:.25;animation:paw-step 2.4s ease-in-out infinite}
+.pawtrail i:nth-child(2){animation-delay:.4s}.pawtrail i:nth-child(3){animation-delay:.8s}.pawtrail i:nth-child(4){animation-delay:1.2s}
+@keyframes paw-step{0%,100%{opacity:.22;transform:translateY(0)}50%{opacity:.95;transform:translateY(-3px)}}
+/* scroll reveal (only when JS on) */
+.motion-on .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.motion-on .reveal.in{opacity:1;transform:none}
+/* buttons & pointbox lift */
+.nekoday-links a,.btn{transition:transform .25s ease,box-shadow .25s ease}
+.nekoday-links a:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(49,92,80,.25)}
+.nekoday-links a:active,.btn:active{transform:translateY(0)}
+.pointbox{transition:transform .35s ease,box-shadow .35s ease}
+.pointbox:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(154,128,83,.22)}
+@media (prefers-reduced-motion: reduce){
+.marquee-track,.pawfloat,.catsway,.pawtrail i{animation:none!important}
+.motion-on .reveal{opacity:1;transform:none;transition:none}
+.nekoday-links a,.btn,.pointbox{transition:none}
+}
+</style></head><body><p>【PR】このページには楽天アフィリエイトの広告リンクが含まれます。</p><h1>猫用品おすすめランキング</h1><p>保護猫ツクネちゃんと暮らす目線で、口コミが多く評価の高い猫用品を選びました。</p><h2>選び方</h2><p>このランキングは、<strong class="acc">価格</strong>2,000〜4,000円、評価4.5以上、口コミの多い順を目安に、編集部が選んだものです。売上順位ではありません。価格・口コミ件数・評価は確認時点のもので、変動するため最新情報は商品ページでご確認ください。</p>
 <p>猫用品は、猫の体格・性格・暮らす部屋に合うかどうかで満足度が決まります。爪とぎは<strong class="acc">素材</strong>と<strong class="acc">置き場所</strong>、食器は高さと洗いやすさ、毛取り用品は使う場所に合う形状、ケア用品は猫が受け入れるかどうかが基準になります。好みが分かれる物は、まず1つだけ試してから増やすと無駄が減ります。</p>
 <div class="pointbox"><p>ポイント☝️</p><ul><li>困りごとを1つ決めてから選ぶ（爪とぎ・毛・食事など）</li><li>サイズ・耐荷重・置き場所を買う前に測る</li><li>替え・消耗品の費用まで含めて比べる</li></ul></div>
 <h2>場面別に見る</h2><ul><li><strong>ソファや壁紙で爪をとぐ</strong>：爪とぎベッドと壁紙ガードの組み合わせ</li><li><strong>服やソファの毛が気になる</strong>：毛取りローラー</li><li><strong>ブラッシングの時間を増やしたい</strong>：グルーミングスプレー（猫用表示と使用方法を確認）</li><li><strong>食べにくそう・こぼす</strong>：傾斜タイプの食器台</li></ul>
-<p>詳しい選び方は<a href="cat-article.html">猫用品の選び方</a>もあわせてご覧ください。</p><div id="list"></div><p><a href="./">くらしセレクトに戻る</a></p><script>const items=[["ぱくぱくローラー ペット毛取りクリーナー","2,420円","猫の毛取りに。口コミ927件・評価4.63です。","https://image.rakuten.co.jp/nipponseal/cabinet/n88c/n88f/09276510/imgrc0088747923.jpg","https://hb.afl.rakuten.co.jp/ichiba/5b9eda7d.04436e27.5b9eda7e.bd99f828/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponseal%2F001%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoYXicmlkX3VybCIsImNvbCI6MH0"],["猫 爪とぎベッド 爪研ぎソファ","3,880円","爪とぎもベッドもこれ1つ。口コミ2,263件・評価4.74です。","https://thumbnail.image.rakuten.co.jp/@0_mall/keytail/cabinet/10549775/original_2609/imgrc0137356050.jpg","https://a.r10.to/hPtBZM"],["壁紙ガード 貼るだけ猫の爪とぎ防止シート","2,180円","壁紙を守る貼るだけシート。口コミ1,820件・評価4.52です。","https://thumbnail.image.rakuten.co.jp/@0_mall/tmartr/cabinet/thumb/wps_4424.jpg","https://a.r10.to/h5tztt"],["mofuwa グルーミングスプレー 300ml","2,970円〜","ブラッシングのお供に。口コミ1,452件・評価4.65です。","https://room.r10s.jp/d/strg/ctrl/22/1cf3aad1e2e092a2579b04274b2b266b36f2e27f.76.9.22.3.jpg","https://a.r10.to/hYr0Ho"],["ペット食器台 フードボウル 傾斜タイプ","3,200円〜","食べやすい傾斜の食器台。口コミ675件・評価4.51です。","https://thumbnail.image.rakuten.co.jp/@0_mall/pet-and-pet/cabinet/rakulogo/no/keat-s.jpg","https://a.r10.to/hPHVoj"]];document.getElementById('list').innerHTML=items.map((x,i)=>`<div class="card"><h2>${i+1}位 ${x[0]}</h2><img src="${x[3]}" alt="${x[0]}"><p>${x[2]}</p><p><strong>${x[1]}</strong></p><a class="btn" href="${x[4]}" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る</a></div>`).join('');</script></body></html>
+<p>詳しい選び方は<a href="cat-article.html">猫用品の選び方</a>もあわせてご覧ください。</p><div id="list"></div><p><a href="./">くらしセレクトに戻る</a></p><script>const items=[["ぱくぱくローラー ペット毛取りクリーナー","2,420円","猫の毛取りに。口コミ927件・評価4.63です。","https://image.rakuten.co.jp/nipponseal/cabinet/n88c/n88f/09276510/imgrc0088747923.jpg","https://hb.afl.rakuten.co.jp/ichiba/5b9eda7d.04436e27.5b9eda7e.bd99f828/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponseal%2F001%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoYXicmlkX3VybCIsImNvbCI6MH0"],["猫 爪とぎベッド 爪研ぎソファ","3,880円","爪とぎもベッドもこれ1つ。口コミ2,263件・評価4.74です。","https://thumbnail.image.rakuten.co.jp/@0_mall/keytail/cabinet/10549775/original_2609/imgrc0137356050.jpg","https://a.r10.to/hPtBZM"],["壁紙ガード 貼るだけ猫の爪とぎ防止シート","2,180円","壁紙を守る貼るだけシート。口コミ1,820件・評価4.52です。","https://thumbnail.image.rakuten.co.jp/@0_mall/tmartr/cabinet/thumb/wps_4424.jpg","https://a.r10.to/h5tztt"],["mofuwa グルーミングスプレー 300ml","2,970円〜","ブラッシングのお供に。口コミ1,452件・評価4.65です。","https://room.r10s.jp/d/strg/ctrl/22/1cf3aad1e2e092a2579b04274b2b266b36f2e27f.76.9.22.3.jpg","https://a.r10.to/hYr0Ho"],["ペット食器台 フードボウル 傾斜タイプ","3,200円〜","食べやすい傾斜の食器台。口コミ675件・評価4.51です。","https://thumbnail.image.rakuten.co.jp/@0_mall/pet-and-pet/cabinet/rakulogo/no/keat-s.jpg","https://a.r10.to/hPHVoj"]];document.getElementById('list').innerHTML=items.map((x,i)=>`<div class="card"><h2>${i+1}位 ${x[0]}</h2><img src="${x[3]}" alt="${x[0]}"><p>${x[2]}</p><p><strong>${x[1]}</strong></p><a class="btn" href="${x[4]}" target="_blank" rel="nofollow sponsored noopener">楽天市場で見る</a></div>`).join('');</script><script id="kurashi-motion-js">
+(function(){
+if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+document.documentElement.classList.add('motion-on');
+var els=document.querySelectorAll('h2,.pointbox,.card,.nekoday-inner');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.08,rootMargin:'0px 0px -4% 0px'});
+els.forEach(function(e){e.classList.add('reveal');io.observe(e);});
+})();
+</script></body></html>

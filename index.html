@@ -439,12 +439,48 @@ document.addEventListener('DOMContentLoaded',function(){
 .nekoday-links a{display:inline-block;background:#315c50;color:#fff;text-decoration:none;padding:11px 18px;border-radius:999px;font-weight:700}
 .nekoday-links a.sub{background:#fff;color:#315c50;border:1px solid #315c50}
 @media(max-width:640px){.nekoday-inner{padding:20px 18px}.nekoday-links a{width:100%;text-align:center;box-sizing:border-box}}
+</style><style id="kurashi-motion">
+/* marquee */
+.marquee{overflow:hidden;background:#315c50;color:#f7f1de;margin:0;padding:10px 0;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:0;animation:marquee-move 36s linear infinite;will-change:transform}
+.marquee-track span{display:inline-block;padding-right:3.2em;font-weight:700;letter-spacing:.08em;font-size:15px}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes marquee-move{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* floating paws / cat */
+.nekoday-inner{position:relative;overflow:hidden}
+.pawfloat{position:absolute;pointer-events:none;opacity:.55;animation:paw-float 5s ease-in-out infinite}
+.pawfloat.p1{right:26px;top:14px;font-size:26px}
+.pawfloat.p2{right:78px;bottom:16px;font-size:19px;animation-delay:1.4s}
+.pawfloat.p3{right:130px;top:20px;font-size:15px;animation-delay:2.6s}
+.catsway{display:inline-block;animation:cat-sway 3.6s ease-in-out infinite;transform-origin:50% 85%}
+@keyframes paw-float{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-9px) rotate(7deg)}}
+@keyframes cat-sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg) translateY(-2px)}}
+/* paw trail in cat feature heading */
+.pawtrail{display:inline-block;margin-left:.35em;font-size:.72em;letter-spacing:.25em}
+.pawtrail i{font-style:normal;display:inline-block;opacity:.25;animation:paw-step 2.4s ease-in-out infinite}
+.pawtrail i:nth-child(2){animation-delay:.4s}.pawtrail i:nth-child(3){animation-delay:.8s}.pawtrail i:nth-child(4){animation-delay:1.2s}
+@keyframes paw-step{0%,100%{opacity:.22;transform:translateY(0)}50%{opacity:.95;transform:translateY(-3px)}}
+/* scroll reveal (only when JS on) */
+.motion-on .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.motion-on .reveal.in{opacity:1;transform:none}
+/* buttons & pointbox lift */
+.nekoday-links a,.btn{transition:transform .25s ease,box-shadow .25s ease}
+.nekoday-links a:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(49,92,80,.25)}
+.nekoday-links a:active,.btn:active{transform:translateY(0)}
+.pointbox{transition:transform .35s ease,box-shadow .35s ease}
+.pointbox:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(154,128,83,.22)}
+@media (prefers-reduced-motion: reduce){
+.marquee-track,.pawfloat,.catsway,.pawtrail i{animation:none!important}
+.motion-on .reveal{opacity:1;transform:none;transition:none}
+.nekoday-links a,.btn,.pointbox{transition:none}
+}
 </style></head><body>
 <header><b><a href="index.html">くらしセレクト</a></b><nav><a href="index.html">トップ</a><a href="#items">商品</a><a href="#articles">記事</a><a href="#category-list">カテゴリー</a><a href="privacy.html">プライバシー</a><a href="about.html">運営者情報</a><a href="contact.html">お問い合わせ</a></nav></header>
 <div aria-label="明るいリビングでくつろぐ白と茶色の猫、ツクネのイメージ写真" class="hero" role="img"><div class="copy"><p class="hero-kicker">GOOD CHOICES FOR EVERYDAY LIFE</p><h1>毎日の暮らしに、<br/>ちょうどいいものを。</h1><p class="hero-desc">暮らしの「ちょっと困った」を、心地よい選択に。</p><a class="hero-link" href="#trouble">暮らしのヒントを探す <span>→</span></a></div></div>
-<section class="nekoday" aria-label="猫の日特集"><div class="nekoday-inner">
+<div class="marquee" aria-label="2月22日は猫の日、猫との暮らしを見直す日"><div class="marquee-track" aria-hidden="true"><span>2月22日は猫の日🐱　にゃん・にゃん・にゃん🐾　猫との暮らしを見直す日　🐾　爪とぎ・寝床・トイレまわりをチェック　🐾　</span><span>2月22日は猫の日🐱　にゃん・にゃん・にゃん🐾　猫との暮らしを見直す日　🐾　爪とぎ・寝床・トイレまわりをチェック　🐾　</span><span>2月22日は猫の日🐱　にゃん・にゃん・にゃん🐾　猫との暮らしを見直す日　🐾　爪とぎ・寝床・トイレまわりをチェック　🐾　</span><span>2月22日は猫の日🐱　にゃん・にゃん・にゃん🐾　猫との暮らしを見直す日　🐾　爪とぎ・寝床・トイレまわりをチェック　🐾　</span></div></div>
+<section class="nekoday" aria-label="猫の日特集"><div class="nekoday-inner"><span class="pawfloat p1" aria-hidden="true">🐾</span><span class="pawfloat p2" aria-hidden="true">🐾</span><span class="pawfloat p3" aria-hidden="true">🐾</span>
 <p class="nekoday-kicker">SEASONAL EVENT ｜ 2月22日</p>
-<h2>2月22日は猫の日🐱 猫との暮らしを見直す日</h2>
+<h2>2月22日は猫の日<span class="catsway" aria-hidden="true">🐱</span> 猫との暮らしを見直す日</h2>
 <p>「にゃん・にゃん・にゃん」の語呂合わせで知られる2月22日は、猫の日。特別な物を買う日というより、爪とぎ・寝床・トイレまわりなど、毎日使う物を猫の好みに合っているか見直すきっかけにしてみませんか。くらしセレクトでは、猫用品の選び方と、場面別のおすすめをまとめています。</p>
 <div class="nekoday-links"><a href="cat-article.html">猫用品の選び方を見る →</a><a class="sub" href="cat-ranking.html">猫用品ランキングを見る</a></div>
 </div></section>
@@ -489,4 +525,13 @@ document.querySelectorAll('.category-photo-grid a[data-category]').forEach(link=
   });
 });
 </script>
-</body></html>
+<script id="kurashi-motion-js">
+(function(){
+if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+document.documentElement.classList.add('motion-on');
+var els=document.querySelectorAll('h2,.pointbox,.card,.nekoday-inner');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.08,rootMargin:'0px 0px -4% 0px'});
+els.forEach(function(e){e.classList.add('reveal');io.observe(e);});
+})();
+</script></body></html>
