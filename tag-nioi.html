@@ -598,4 +598,61 @@ els.forEach(function(e){e.classList.add('reveal');io.observe(e);});
   });
 })();
 </script>
+<!-- cat-menu-button 2027-01-02 ユーザー依頼: 押したら見れる猫型メニュー -->
+<style id="cat-menu-style">
+#catMenuBtn{position:fixed!important;top:14px!important;right:14px!important;z-index:10001!important;width:58px!important;height:52px!important;padding:0!important;margin:0!important;border:0!important;background:transparent!important;cursor:pointer!important;-webkit-tap-highlight-color:transparent}
+#catMenuBtn svg{display:block;width:58px;height:52px;filter:drop-shadow(0 3px 8px rgba(58,90,156,.35));transition:transform .25s ease}
+#catMenuBtn:hover svg,#catMenuBtn:focus-visible svg{transform:translateY(-2px) rotate(-3deg)}
+#catMenuBtn:focus-visible{outline:3px solid #ffd83d;outline-offset:3px;border-radius:50%}
+#catMenuBtn .cm-close{display:none}
+#catMenuBtn[aria-expanded="true"] .cm-open{display:none}
+#catMenuBtn[aria-expanded="true"] .cm-close{display:block}
+#catMenuFish{position:fixed!important;top:24px!important;left:16px!important;z-index:9998!important;width:42px!important;height:24px!important;pointer-events:none!important;opacity:.9}
+#catMenuFish svg{display:block;width:42px;height:24px}
+#catMenuOverlay{position:fixed!important;inset:0!important;z-index:9999!important;background:rgba(58,90,156,.28)!important;opacity:0!important;pointer-events:none!important;transition:opacity .3s ease!important}
+#catMenuOverlay.cm-show{opacity:1!important;pointer-events:auto!important}
+#catMenuPanel{position:fixed!important;top:0!important;right:0!important;z-index:10000!important;width:min(320px,86vw)!important;height:100dvh!important;max-height:100dvh!important;overflow-y:auto!important;background:#fffdf4!important;box-shadow:-8px 0 30px rgba(58,90,156,.25)!important;padding:84px 28px 36px!important;box-sizing:border-box!important;transform:translateX(105%)!important;transition:transform .35s cubic-bezier(.22,1,.36,1)!important;text-align:left!important}
+#catMenuPanel.cm-show{transform:translateX(0)!important}
+#catMenuPanel .cm-title{margin:0 0 4px!important;color:#3a5a9c!important;font-size:13px!important;font-weight:800!important;letter-spacing:.22em!important}
+#catMenuPanel .cm-sub{margin:0 0 18px!important;color:#e58bb1!important;font-size:12px!important;font-weight:700!important;letter-spacing:.08em!important}
+#catMenuPanel nav{display:block!important}
+#catMenuPanel nav a{display:flex!important;align-items:baseline!important;gap:10px!important;padding:11px 2px!important;color:#3a5a9c!important;text-decoration:none!important;border-bottom:1px dashed #cfdef5!important;font-size:17px!important;font-weight:800!important;line-height:1.4!important}
+#catMenuPanel nav a small{color:#8aa6d6!important;font-size:11px!important;font-weight:700!important;letter-spacing:.14em!important}
+#catMenuPanel nav a:hover,#catMenuPanel nav a:focus-visible{color:#e58bb1!important}
+#catMenuPanel .cm-sns{display:flex!important;flex-wrap:wrap!important;gap:8px!important;margin-top:20px!important}
+#catMenuPanel .cm-sns a{display:inline-block!important;padding:7px 14px!important;border-radius:999px!important;background:#eef4ff!important;color:#3a5a9c!important;text-decoration:none!important;font-size:13px!important;font-weight:800!important}
+#catMenuPanel .cm-sns a:hover{background:#ffd83d!important;color:#3a5a9c!important}
+@media (max-width:640px){#catMenuBtn{top:10px!important;right:10px!important}#catMenuFish{display:none!important}}
+@media (prefers-reduced-motion:reduce){#catMenuPanel,#catMenuOverlay,#catMenuBtn svg{transition:none!important}}
+</style>
+<div id="catMenuFish" aria-hidden="true"><svg viewBox="0 0 42 24" xmlns="http://www.w3.org/2000/svg"><path d="M2 12 Q14 1 27 6 L40 1 Q36 12 40 23 L27 18 Q14 23 2 12 Z" fill="#3a5a9c"/><circle cx="10" cy="10" r="1.8" fill="#fff"/></svg></div>
+<button id="catMenuBtn" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="catMenuPanel">
+<svg viewBox="0 0 58 52" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10 16 L7 3 L20 9 Q29 5 38 9 L51 3 L48 16 Q56 24 54 34 Q51 49 29 49 Q7 49 4 34 Q2 24 10 16 Z" fill="#2f4f9e"/><g class="cm-open" stroke="#fff" stroke-width="3.4" stroke-linecap="round"><line x1="20" y1="27" x2="38" y2="27"/><line x1="20" y1="35" x2="38" y2="35"/></g><g class="cm-close" stroke="#fff" stroke-width="3.4" stroke-linecap="round"><line x1="21" y1="24" x2="37" y2="38"/><line x1="37" y1="24" x2="21" y2="38"/></g></svg>
+</button>
+<div id="catMenuOverlay" aria-hidden="true"></div>
+<aside id="catMenuPanel" aria-label="サイトメニュー" aria-hidden="true">
+<p class="cm-title">MENU</p>
+<p class="cm-sub">くらしセレクト</p>
+<nav>
+<a href="index.html">TOP <small>トップ</small></a>
+<a href="index.html#items">SHOP <small>商品</small></a>
+<a href="index.html#articles">STORY <small>記事</small></a>
+<a href="index.html#category-list">CATEGORY <small>カテゴリー</small></a>
+<a href="cat-article.html">CAT <small>猫用品の選び方</small></a>
+<a href="cat-ranking.html">RANKING <small>猫用品ランキング</small></a>
+<a href="about.html">ABOUT <small>運営者情報</small></a>
+<a href="contact.html">CONTACT <small>お問い合わせ</small></a>
+<a href="privacy.html">PRIVACY <small>プライバシー</small></a>
+</nav>
+<div class="cm-sns">
+<a href="https://x.com/eroero08010306" target="_blank" rel="noopener">X</a>
+<a href="https://www.threads.net/@eroerosan08010306" target="_blank" rel="noopener">Threads</a>
+<a href="https://www.tiktok.com/@eroerosan08010306" target="_blank" rel="noopener">TikTok</a>
+<a href="https://room.rakuten.co.jp/room_69c6071694/items" target="_blank" rel="noopener">楽天ROOM</a>
+</div>
+</aside>
+<script id="cat-menu-script">
+(function(){var b=document.getElementById('catMenuBtn'),p=document.getElementById('catMenuPanel'),o=document.getElementById('catMenuOverlay');if(!b||!p||!o)return;function set(open){b.setAttribute('aria-expanded',open?'true':'false');b.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');p.classList.toggle('cm-show',open);o.classList.toggle('cm-show',open);p.setAttribute('aria-hidden',open?'false':'true');document.body.style.overflow=open?'hidden':'';}b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});o.addEventListener('click',function(){set(false);});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});p.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});})();
+</script>
+<!-- /cat-menu-button -->
 </body></html>
