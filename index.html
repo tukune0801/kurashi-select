@@ -599,6 +599,55 @@ input:focus{outline:2px solid #b9d2ee!important;outline-offset:1px}
 @keyframes nc-bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-8px) rotate(6deg)}}
 @media (prefers-reduced-motion:reduce){.nc-poly img,.nc-fish{animation:none}}
 </style>
+<style id="thin-blue-frame">
+/* 参考ギャラリー風：写真・カード・バナーは細い青枠1px、区切りは薄い破線（2027-01-02 ユーザー依頼「囲ってる枠をこんな感じ」「太い」） */
+:root{--thin-line:#4a6fa5;--thin-dash:#ccd5e6}
+/* 両脇クリーム余白＋細い青縦線 */
+body::before{border-right:1px solid var(--thin-line)!important}
+body::after{content:"";position:fixed;right:0;top:0;bottom:0;width:12px;z-index:60;background:#ffe98a;background-image:radial-gradient(rgba(232,122,162,.55) 2.4px,transparent 2.8px);background-size:12px 26px;border-left:1px solid var(--thin-line);pointer-events:none}
+@media(max-width:640px){body::after{width:8px}}
+header{border-bottom:1px solid var(--thin-line)!important}
+/* 白い中央カラム */
+main{background:#ffffff!important;border-left:1px solid var(--thin-line)!important;border-right:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
+body>section,section.nekoday,section.trouble,section.page-check{background:#ffffff;border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
+main>section{border:0!important;border-bottom:1px dashed var(--thin-dash)!important;border-radius:0!important;box-shadow:none!important;background:#ffffff}
+main>section:last-of-type{border-bottom:0!important}
+hr{border:0!important;border-top:1px dashed var(--thin-dash)!important;height:0!important;background:transparent!important}
+/* 見出しの太い左バー・下線を細く */
+main h2,body>h2{border-left:1px solid #e87aa2!important;border-bottom:1px dashed #f0bfd2!important;border-radius:0!important}
+.prtop{border-left:1px solid #e87aa2!important}
+/* バナー帯・猫の日外枠も細く */
+.marquee,.commentband{border:1px solid var(--thin-line)!important;box-shadow:none!important}
+.nekoday-inner{border:1px solid var(--thin-line)!important;border-radius:6px!important;box-shadow:none!important}
+.neko-vertical{border:1px dotted #e8a7c0!important;box-shadow:none!important}
+.thumbband{border-top:1px dashed var(--thin-dash)!important;border-bottom:1px dashed var(--thin-dash)!important}
+.thumbband img{border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
+/* 写真：細い青枠、角は直角〜小さな丸み */
+img{border:1px solid var(--thin-line)!important;border-radius:3px}
+.ph{border-bottom:1px solid var(--thin-line)!important;border-radius:0!important}
+.ph img{border:0!important;border-radius:0!important}
+.neko-frame img,.nc-poly img,.hero img{border:0!important;border-radius:0!important}
+.category-photo-grid img{border:1px solid var(--thin-line)!important;border-radius:3px!important}
+/* 商品・記事カード：細枠＋白背景、影なし */
+.card,.acard,.relcard{background:#ffffff!important;border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
+.card:hover,.acard:hover,.relcard:hover{box-shadow:0 6px 16px rgba(74,111,165,.12)!important}
+.relcard img,.card>img{border:1px solid var(--thin-line)!important;border-radius:3px!important}
+#items .card::before{border:1px solid var(--thin-line)!important;box-shadow:none!important}
+/* ポイント枠・FAQ・表・その他囲みも細く */
+.pointbox{border:1px dashed #e0aec4!important;border-left:1px solid #e87aa2!important;border-radius:4px!important;box-shadow:none!important}
+.faq h3{border:1px solid var(--thin-line)!important;border-radius:6px!important}
+.faq h3::after{border-right:1px solid var(--thin-line)!important;border-bottom:1px solid var(--thin-line)!important}
+table,th,td{border:1px solid #d7e0ef!important}
+.trouble .box{border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
+.category-intro{border-bottom:1px dashed var(--thin-dash)!important}
+.category-intro a{border-right:1px dashed var(--thin-dash)!important}
+.category-intro a:first-child{border-left:1px dashed var(--thin-dash)!important}
+/* ボタンは枠なし（黄色ボタン等）、カテゴリ選択・検索だけ細枠で分かりやすく */
+.btn,.nekoday-links a,.nc-links a{border:0!important;box-shadow:0 3px 10px rgba(74,111,165,.16)!important}
+.chips button,.tags button{border:1px solid var(--thin-line)!important;box-shadow:none!important}
+input{border:1px solid var(--thin-line)!important;box-shadow:none!important}
+input:focus{outline:1px solid #b9d2ee!important;outline-offset:1px}
+</style>
 </head><body>
 <header><b><a href="index.html">くらしセレクト</a></b><nav><a href="index.html">トップ</a><a href="#items">商品</a><a href="#articles">記事</a><a href="#category-list">カテゴリー</a><a href="privacy.html">プライバシー</a><a href="about.html">運営者情報</a><a href="contact.html">お問い合わせ</a></nav></header>
 <div aria-label="明るいリビングでくつろぐ白と茶色の猫、ツクネのイメージ写真" class="hero" role="img"><div class="copy"><p class="hero-kicker">GOOD CHOICES FOR EVERYDAY LIFE</p><h1>毎日の暮らしに、<br/>ちょうどいいものを。</h1><p class="hero-desc">暮らしの「ちょっと困った」を、心地よい選択に。</p><a class="hero-link" href="#trouble">暮らしのヒントを探す <span>→</span></a></div></div>
