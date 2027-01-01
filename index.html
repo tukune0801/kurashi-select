@@ -663,6 +663,16 @@ body::after{border-left:0!important}
 .thumbband{border-top:0!important;border-bottom:0!important}
 hr{border:0!important;background:transparent!important}
 </style>
+
+<style>
+/* セクション区切り: 青い破線＋魚アイコン */
+body>section{position:relative;border-top:2px dashed #4a6fa5!important;margin-top:38px!important}
+body>section::before{content:"🐟";position:absolute;top:-17px;left:50%;transform:translateX(-50%);background:#ffffff;padding:0 14px;font-size:22px;line-height:1;z-index:2}
+body>section.neko-closing::before{background:#fff8d6}
+body>section.nekoday{margin-top:26px!important}
+/* 商品カードのitem番号を大きく */
+#items .card::before{font-size:clamp(19px,2.4vw,25px)!important;padding:2px 8px!important;background:rgba(255,255,255,.88)!important;border:0!important;border-radius:6px!important;color:#3a5a9c!important;font-style:italic;letter-spacing:.02em;text-shadow:0 1px 0 #fff}
+</style>
 </head><body>
 <header><b><a href="index.html">くらしセレクト</a></b><nav><a href="index.html">トップ</a><a href="#items">商品</a><a href="#articles">記事</a><a href="#category-list">カテゴリー</a><a href="privacy.html">プライバシー</a><a href="about.html">運営者情報</a><a href="contact.html">お問い合わせ</a></nav></header>
 <div aria-label="明るいリビングでくつろぐ白と茶色の猫、ツクネのイメージ写真" class="hero" role="img"><div class="copy"><p class="hero-kicker">GOOD CHOICES FOR EVERYDAY LIFE</p><h1>毎日の暮らしに、<br/>ちょうどいいものを。</h1><p class="hero-desc">暮らしの「ちょっと困った」を、心地よい選択に。</p><a class="hero-link" href="#trouble">暮らしのヒントを探す <span>→</span></a></div></div>
