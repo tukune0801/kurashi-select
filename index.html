@@ -617,7 +617,7 @@ hr{border:0!important;border-top:1px dashed var(--thin-dash)!important;height:0!
 main h2,body>h2{border-left:1px solid #e87aa2!important;border-bottom:1px dashed #f0bfd2!important;border-radius:0!important}
 .prtop{border-left:1px solid #e87aa2!important}
 /* バナー帯・猫の日外枠も細く */
-.marquee,.commentband{border:1px solid var(--thin-line)!important;box-shadow:none!important}
+.marquee,.commentband{border:0!important;background:#ffffff!important;box-shadow:none!important}
 .nekoday-inner{border:1px solid var(--thin-line)!important;border-radius:6px!important;box-shadow:none!important}
 .neko-vertical{border:1px dotted #e8a7c0!important;box-shadow:none!important}
 .thumbband{border-top:1px dashed var(--thin-dash)!important;border-bottom:1px dashed var(--thin-dash)!important}
@@ -644,7 +644,8 @@ table,th,td{border:1px solid #d7e0ef!important}
 .category-intro a:first-child{border-left:1px dashed var(--thin-dash)!important}
 /* ボタンは枠なし（黄色ボタン等）、カテゴリ選択・検索だけ細枠で分かりやすく */
 .btn,.nekoday-links a,.nc-links a{border:0!important;box-shadow:0 3px 10px rgba(74,111,165,.16)!important}
-.chips button,.tags button{border:1px solid var(--thin-line)!important;box-shadow:none!important}
+.chips button,.tags button{border:0!important;background:#eef3fa!important;box-shadow:none!important}
+.chips button[aria-pressed="true"],.tags button[aria-pressed="true"]{background:#4a6fa5!important;color:#fff!important}
 input{border:1px solid var(--thin-line)!important;box-shadow:none!important}
 input:focus{outline:1px solid #b9d2ee!important;outline-offset:1px}
 </style>
