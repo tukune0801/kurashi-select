@@ -5,14 +5,14 @@
 <style>
 :root{--ink:#35406b;--green:#4a6fa5;--gold:#d96a92;--bg:#fbfaf7;--soft:#eef3fb}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;line-height:1.9;letter-spacing:.02em}
-header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px clamp(18px,5vw,76px);border-bottom:1px solid #e7e5de;background:#fbfaf7}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px clamp(18px,5vw,76px);background:#fbfaf7}
 header a{text-decoration:none}header b{font-family:Georgia,"Yu Mincho",serif;font-size:21px;letter-spacing:.08em;color:#3a5a9c}nav{display:flex;gap:22px;font-size:12px}nav a{color:#52625a}
-main{max-width:960px;margin:auto;padding:58px clamp(18px,5vw,50px) 80px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:.22em;color:var(--gold)}h1{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(29px,5vw,46px);font-weight:500;line-height:1.5;margin:12px 0 14px}.lead{font-size:16px;color:#5b6b8c}.panel{margin:34px 0;padding:26px;background:var(--soft);border:1px solid #e3ecfa}h2{font-family:"Yu Mincho",serif;font-weight:500;font-size:22px;margin:0 0 12px}p{margin:0 0 18px}.btn{display:inline-block;margin-top:12px;padding:12px 22px;background:var(--green);color:#fff;text-decoration:none;font-size:13px}.back{display:inline-block;margin-top:28px;color:var(--green)}.pr{font-size:12px;color:#6b7a99;margin-top:28px}footer{background:#4a6fa5;color:#eef3fb;padding:30px clamp(18px,5vw,76px);font-size:12px}footer a{color:#fff}@media(max-width:600px){header{align-items:flex-start;flex-direction:column}nav{width:100%;justify-content:space-between;gap:8px;font-size:10px}main{padding-top:40px}.panel{padding:20px}}
+main{max-width:960px;margin:auto;padding:58px clamp(18px,5vw,50px) 80px}.eyebrow{font:11px Arial,sans-serif;letter-spacing:.22em;color:var(--gold)}h1{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(29px,5vw,46px);font-weight:500;line-height:1.5;margin:12px 0 14px}.lead{font-size:16px;color:#5b6b8c}.panel{margin:34px 0;padding:26px;background:var(--soft);}h2{font-family:"Yu Mincho",serif;font-weight:500;font-size:22px;margin:0 0 12px}p{margin:0 0 18px}.btn{display:inline-block;margin-top:12px;padding:12px 22px;background:var(--green);color:#fff;text-decoration:none;font-size:13px}.back{display:inline-block;margin-top:28px;color:var(--green)}.pr{font-size:12px;color:#6b7a99;margin-top:28px}footer{background:#4a6fa5;color:#eef3fb;padding:30px clamp(18px,5vw,76px);font-size:12px}footer a{color:#fff}@media(max-width:600px){header{align-items:flex-start;flex-direction:column}nav{width:100%;justify-content:space-between;gap:8px;font-size:10px}main{padding-top:40px}.panel{padding:20px}}
 </style><style>
 /* mobile readability fix */
 @media(max-width:640px){
  header nav a{font-size:14px!important;padding:10px 0;display:inline-block;white-space:nowrap}
- .hero .copy .hero-link{color:#3a5a9c!important;background:#ffd83d!important;border:2px solid #3a5a9c!important;border-radius:99px!important;font-weight:800!important;box-shadow:0 3px 0 #3a5a9c!important;font-size:14px!important;opacity:1!important}
+ .hero .copy .hero-link{color:#3a5a9c!important;background:#ffd83d!important;border-radius:99px!important;font-weight:800!important;font-size:14px!important;opacity:1!important}
  .hero .copy>:first-child{color:#c94f7c!important;opacity:1!important;font-size:12px!important}
  .hero .copy .hero-desc{font-size:14px!important}
  #items .grid{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}
@@ -35,23 +35,23 @@ main{max-width:960px;margin:auto;padding:58px clamp(18px,5vw,50px) 80px}.eyebrow
 </style>
 <style>
 /* 2027-01-01 記事拡充 */
-main h2{margin-top:44px;padding-bottom:8px;border-bottom:2px solid #d8ded2}
+main h2{margin-top:44px;padding-bottom:8px;}
 main h3{font-family:"Yu Mincho",serif;font-weight:600;font-size:18px;margin:26px 0 8px;color:#3a5a9c}
 main ul,main ol{margin:0 0 18px;padding-left:1.4em}
 main li{margin:0 0 8px}
 .tblwrap{overflow-x:auto;margin:0 0 22px}
-main table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
-main th,main td{border:1px solid #e3ecfa;padding:10px 12px;text-align:left;vertical-align:top;line-height:1.7}
+main table{width:100%;font-size:14px;background:#fff}
+main th,main td{padding:10px 12px;text-align:left;vertical-align:top;line-height:1.7}
 main th{background:#eef3fb;white-space:nowrap}
-.check{background:#fff;border:1px solid #e3ecfa;padding:20px 24px;margin:0 0 22px}
+.check{background:#fff;padding:20px 24px;margin:0 0 22px}
 .check ul{list-style:none;padding-left:0;margin:0}
 .check li{padding-left:1.6em;text-indent:-1.6em}
 .faq h3{font-size:16px}
-.prtop{font-size:12px;color:#6b7a99;border:1px solid #e3ecfa;background:#fff;padding:10px 14px;margin:0 0 26px}
+.prtop{font-size:12px;color:#6b7a99;background:#fff;padding:10px 14px;margin:0 0 26px}
 @media(max-width:640px){main table{font-size:13px}main th,main td{padding:8px}}
 </style>
 <style>
-.pointbox{background:#fdf6e9;border:1px solid #e8dcc0;border-left:5px solid #d96a92;padding:16px 20px;margin:24px 0}
+.pointbox{background:#fdf6e9;padding:16px 20px;margin:24px 0}
 .pointbox .pointtitle{font-weight:700;color:#7a6238;margin:0 0 8px;font-size:16px}
 .pointbox ul{margin:0;padding-left:1.3em}
 .pointbox li{margin:0 0 6px}
@@ -60,29 +60,29 @@ main th{background:#eef3fb;white-space:nowrap}
 /* 2027-01-01 文字色アクセント（長文の読みやすさ） */
 main h1,body>h1{color:#3a5a9c}
 main .lead{color:#46554c}
-main h2,body>h2{color:#3a5a9c;border-left:5px solid #4a6fa5;border-bottom:1px solid #dbe7f5;background:#eef3fb;padding:8px 12px}
+main h2,body>h2{color:#3a5a9c;background:#eef3fb;padding:8px 12px}
 main h3,body>h3{color:#4a6fa5}
 main h3::before,body>h3::before{content:"◆ ";color:#e87aa2;font-size:.72em;vertical-align:.18em}
 main strong,body>ul strong,body>p strong{color:#3a5a9c}
 .acc{color:#3a5a9c;font-weight:700}
 .acc2{color:#9c4a2f;font-weight:700}
 main ul li::marker,main ol li::marker,body>ul li::marker{color:#b07d3c;font-weight:700}
-.pointbox{background:#fdf3df;border-color:#e3cf9f;border-left:6px solid #e87aa2}
+.pointbox{background:#fdf3df;}
 .pointbox .pointtitle,.pointbox>p:first-child{color:#8a5a1e;font-size:17px}
 .pointbox li::marker{color:#e87aa2}
 main th{background:#e3ecfa;color:#3a5a9c}
 main td:first-child{font-weight:600;color:#4a6fa5}
-.check{border-left:5px solid #4a6fa5}
+.check{}
 .check li::first-letter{color:#4a6fa5;font-weight:700}
 .faq h3{color:#4a6fa5}
 .faq h3::before{content:none}
 .faq .qmark{color:#9c4a2f;font-weight:700}
 .faq .amark{color:#3a5a9c;font-weight:700}
-.warnsec h2{color:#8f3b2a;border-left-color:#b45a41;background:#faf0ec;border-bottom-color:#e8cfc6}
+.warnsec h2{color:#8f3b2a;background:#faf0ec;}
 .warnsec h3{color:#9c4a2f}
 .warnsec h3::before{color:#b45a41}
 .warnsec strong{color:#9c3d2e}
-.prtop{border-left:4px solid #d96a92}
+.prtop{}
 .relcard h3{color:#35406b}
 .relcard h3::before{content:none}
 </style>
@@ -112,10 +112,10 @@ main td:first-child{font-weight:600;color:#4a6fa5}
 .motion-on .reveal.in{opacity:1;transform:none}
 /* buttons & pointbox lift */
 .nekoday-links a,.btn{transition:transform .25s ease,box-shadow .25s ease}
-.nekoday-links a:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(49,92,80,.25)}
+.nekoday-links a:hover,.btn:hover{transform:translateY(-2px);}
 .nekoday-links a:active,.btn:active{transform:translateY(0)}
 .pointbox{transition:transform .35s ease,box-shadow .35s ease}
-.pointbox:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(154,128,83,.22)}
+.pointbox:hover{transform:translateY(-3px);}
 @media (prefers-reduced-motion: reduce){
 .marquee-track,.pawfloat,.catsway,.pawtrail i{animation:none!important}
 .motion-on .reveal{opacity:1;transform:none;transition:none}
@@ -126,28 +126,28 @@ main td:first-child{font-weight:600;color:#4a6fa5}
 /* 2027-01-02 クリームイエロー×濃い青×ピンクの色合い・文字スタイル */
 :root{--bg:#fff8d6;--ink:#35406b;--main:#4a6fa5;--green:#4a6fa5;--gold:#e87aa2;--soft:#fff3c4}
 body{background-color:#fff8d6;background-image:radial-gradient(rgba(232,122,162,.14) 2.2px,transparent 2.6px),radial-gradient(rgba(74,111,165,.10) 2px,transparent 2.4px);background-size:34px 34px,34px 34px;background-position:0 0,17px 17px;color:#35406b}
-header{background:#fffdf0!important;border-bottom:3px solid #4a6fa5!important}
+header{background:#fffdf0!important;}
 header b,header a{color:#3a5a9c!important}
 header nav a:hover{color:#e87aa2!important}
 h1,h2,h3,header b,.nekoday h2{font-family:"Hiragino Maru Gothic ProN","M PLUS Rounded 1c","Yu Gothic","Hiragino Kaku Gothic ProN",sans-serif!important;font-weight:800!important;color:#3a5a9c!important;letter-spacing:.02em}
-main{background:#ffffff;border-radius:18px;box-shadow:0 6px 28px rgba(58,90,156,.10);margin-top:26px;margin-bottom:34px}
-main h2,body>h2{color:#3a5a9c!important;border-left:6px solid #e87aa2!important;border-bottom:2px dotted #f6c3d5!important;background:#ffffff!important;border-radius:0 12px 12px 0}
+main{background:#ffffff;border-radius:18px;margin-top:26px;margin-bottom:34px}
+main h2,body>h2{color:#3a5a9c!important;background:#ffffff!important;border-radius:0 12px 12px 0}
 main h3,body>h3{color:#4a6fa5!important}
 main h3::before,body>h3::before{content:"● "!important;color:#e87aa2!important;font-size:.55em!important}
 main strong,.acc{color:#3a5a9c!important}
 .acc2{color:#c94f7c!important}
-.pointbox{background:#ffffff!important;border:2px dotted #f6c3d5!important;border-left:6px solid #e87aa2!important;border-radius:14px}
+.pointbox{background:#ffffff!important;border-radius:14px}
 .pointbox .pointtitle{color:#c94f7c!important;font-family:"Hiragino Maru Gothic ProN","Yu Gothic",sans-serif}
 main table th{background:#e3ecfa!important;color:#3a5a9c!important}
-.btn,#items .card .btn,.acard .btn{background:#4a6fa5!important;color:#fff!important;border-radius:99px!important;box-shadow:0 3px 0 #3d5c8a!important}
-.nekoday-links a{background:#ffd83d!important;color:#3a5a9c!important;border:2px solid #3a5a9c!important;border-radius:99px!important;font-weight:800!important;box-shadow:0 3px 0 #3a5a9c!important}
-.btn:hover,#items .card .btn:hover,.nekoday-links a:hover{background:#e87aa2!important;box-shadow:0 3px 0 #b5507a!important}
-.nekoday-links a.sub{background:#fff!important;color:#4a6fa5!important;border:2px solid #4a6fa5!important}
-.chips button,.tags button{border:2px solid #4a6fa5!important;color:#3a5a9c!important;background:#fffdf0!important;border-radius:99px!important;font-weight:700}
+.btn,#items .card .btn,.acard .btn{background:#4a6fa5!important;color:#fff!important;border-radius:99px!important;}
+.nekoday-links a{background:#ffd83d!important;color:#3a5a9c!important;border-radius:99px!important;font-weight:800!important;}
+.btn:hover,#items .card .btn:hover,.nekoday-links a:hover{background:#e87aa2!important;}
+.nekoday-links a.sub{background:#fff!important;color:#4a6fa5!important;}
+.chips button,.tags button{color:#3a5a9c!important;background:#fffdf0!important;border-radius:99px!important;font-weight:700}
 .chips button[aria-pressed="true"]{background:#4a6fa5!important;color:#fff!important}
-input{border:2px solid #4a6fa5!important;background:#fff!important}
-.card,.acard,.relcard{background:#fff!important;border:2px solid #e3ecfa!important;border-radius:16px!important;overflow:hidden;transition:transform .45s ease,box-shadow .45s ease}
-.card:hover,.acard:hover,.relcard:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(58,90,156,.18)}
+input{background:#fff!important}
+.card,.acard,.relcard{background:#fff!important;border-radius:16px!important;overflow:hidden;transition:transform .45s ease,box-shadow .45s ease}
+.card:hover,.acard:hover,.relcard:hover{transform:translateY(-5px);}
 .card .ph,.acard .ph,.relcard .ph{overflow:hidden}
 .card .ph img,.acard .ph img,.relcard .ph img{transition:transform 1.1s ease}
 .card:hover .ph img,.acard:hover .ph img,.relcard:hover .ph img{transform:scale(1.07)}
@@ -157,24 +157,24 @@ input{border:2px solid #4a6fa5!important;background:#fff!important}
 @keyframes paw-sway{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg) translateY(-2px)}}
 #items .card .price,#items .card>p.price:not(.tag){font-size:12px!important;color:#6b7280!important;font-weight:400!important;letter-spacing:.02em}
 .relcard .price{font-size:19px!important;color:#3a5a9c!important;font-weight:800!important}
-.marquee{background:#ffffff!important;color:#3a5a9c!important;border:2px solid #3a5a9c!important;border-radius:99px!important;margin:14px 16px!important;padding:8px 0!important;font-weight:800}
-.nekoday-inner{background:#ffffff!important;background-image:radial-gradient(rgba(232,122,162,.22) 3px,transparent 3.6px)!important;background-size:30px 30px!important;border:3px solid #4a6fa5!important;border-radius:22px!important;color:#35406b!important}
+.marquee{background:#ffffff!important;color:#3a5a9c!important;border-radius:99px!important;margin:14px 16px!important;padding:8px 0!important;font-weight:800}
+.nekoday-inner{background:#ffffff!important;background-image:radial-gradient(rgba(232,122,162,.22) 3px,transparent 3.6px)!important;background-size:30px 30px!important;border-radius:22px!important;color:#35406b!important}
 .nekoday-kicker{color:#c94f7c!important;font-weight:800}
 .pawband{overflow:hidden;white-space:nowrap;margin:2px 0 18px;color:#e87aa2;font-size:17px;letter-spacing:1.1em}
 .pawband span{display:inline-block;animation:pawband-move 16s linear infinite}
 @keyframes pawband-move{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .neko-visual{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(8px,3vw,28px);max-width:760px;margin:6px auto 20px}
-.neko-vertical{writing-mode:vertical-rl;font-family:"Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;font-weight:800;color:#3a5a9c;font-size:clamp(17px,3.4vw,28px);letter-spacing:.28em;background:#fff;border:2px dotted #f6c3d5;border-radius:99px;padding:16px 7px;animation:neko-bob 4.5s ease-in-out infinite}
+.neko-vertical{writing-mode:vertical-rl;font-family:"Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;font-weight:800;color:#3a5a9c;font-size:clamp(17px,3.4vw,28px);letter-spacing:.28em;background:#fff;border-radius:99px;padding:16px 7px;animation:neko-bob 4.5s ease-in-out infinite}
 .neko-vertical.v2{color:#c94f7c;animation-delay:1.2s}
 .neko-frame{justify-self:center;width:min(430px,62vw);aspect-ratio:1.18;clip-path:polygon(18% 0,82% 0,100% 22%,100% 78%,82% 100%,18% 100%,0 78%,0 22%);background:#f6c3d5;padding:0;animation:neko-bob 5.5s ease-in-out infinite}
 .neko-frame img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block;clip-path:polygon(18% 0,82% 0,100% 22%,100% 78%,82% 100%,18% 100%,0 78%,0 22%)}
 @keyframes neko-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-.thumbband{overflow:hidden;margin:18px -6px 2px;border-top:3px dotted #f6c3d5;border-bottom:3px dotted #f6c3d5;padding:10px 0;background:rgba(255,255,255,.55)}
+.thumbband{overflow:hidden;margin:18px -6px 2px;padding:10px 0;background:rgba(255,255,255,.55)}
 .thumbband-track{display:inline-flex;gap:14px;animation:thumbband-move 42s linear infinite;will-change:transform}
 .thumbband:hover .thumbband-track{animation-play-state:paused}
-.thumbband img{width:92px;height:92px;object-fit:cover;border-radius:16px;border:3px solid #fff;box-shadow:0 4px 12px rgba(58,90,156,.18);flex:0 0 auto}
+.thumbband img{width:92px;height:92px;object-fit:cover;border-radius:16px;flex:0 0 auto}
 @keyframes thumbband-move{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-section{background:#ffffff;border-radius:22px;box-shadow:0 6px 28px rgba(58,90,156,.08);margin-top:26px;margin-bottom:26px}
+section{background:#ffffff;border-radius:22px;margin-top:26px;margin-bottom:26px}
 .band{background:transparent}
 .trouble{background:#ffffff}
 footer{background:#4a6fa5!important;color:#fff8d6!important}
@@ -183,10 +183,10 @@ footer a{color:#ffd7e6!important}
 /* 商品カード: 番号バッジ・黄色い丸ボタン・コメント帯・魚装飾 */
 #items .grid{counter-reset:kurashi-item}
 #items .card{position:relative}
-#items .card::before{counter-increment:kurashi-item;content:"item " counter(kurashi-item,decimal-leading-zero);position:absolute;top:10px;left:10px;z-index:3;background:#ffffff;color:#3a5a9c;border:2px solid #3a5a9c;border-radius:99px;padding:2px 11px;font-weight:800;font-size:12px;letter-spacing:.06em;box-shadow:0 2px 8px rgba(58,90,156,.18)}
-#items .card .btn,.relcard .btn{background:#ffd83d!important;color:#3a5a9c!important;border:2px solid #3a5a9c!important;border-radius:99px!important;font-weight:800!important;box-shadow:0 3px 0 #3a5a9c!important}
+#items .card::before{counter-increment:kurashi-item;content:"item " counter(kurashi-item,decimal-leading-zero);position:absolute;top:10px;left:10px;z-index:3;background:#ffffff;color:#3a5a9c;border-radius:99px;padding:2px 11px;font-weight:800;font-size:12px;letter-spacing:.06em;}
+#items .card .btn,.relcard .btn{background:#ffd83d!important;color:#3a5a9c!important;border-radius:99px!important;font-weight:800!important;}
 #items .card .btn:hover,.relcard .btn:hover{background:#ffe873!important;color:#c94f7c!important}
-.commentband{overflow:hidden;white-space:nowrap;border:2px solid #3a5a9c;border-radius:99px;background:#ffffff;color:#3a5a9c;font-weight:800;padding:7px 0;margin:0 0 18px}
+.commentband{overflow:hidden;white-space:nowrap;border-radius:99px;background:#ffffff;color:#3a5a9c;font-weight:800;padding:7px 0;margin:0 0 18px}
 .commentband span{display:inline-block;padding-right:3em;animation:commentband-move 30s linear infinite}
 .commentband:hover span{animation-play-state:paused}
 @keyframes commentband-move{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -199,9 +199,9 @@ main h2::after{content:"🐾";position:absolute;right:12px;top:50%;transform:tra
 main ul li::marker{content:"🐾 ";font-size:.82em}
 .pointbox li::marker{content:"🐟 ";font-size:.9em}
 .pointbox .pointtitle::after{content:" 🐾";display:inline-block;transform:rotate(-7deg)}
-.faq h3{position:relative;background:#ffffff;border:2px solid #4a6fa5;border-radius:18px;padding:13px 18px;margin:30px 0 14px;color:#3a5a9c!important}
+.faq h3{position:relative;background:#ffffff;border-radius:18px;padding:13px 18px;margin:30px 0 14px;color:#3a5a9c!important}
 .faq h3::before{content:none!important}
-.faq h3::after{content:"";position:absolute;left:34px;bottom:-11px;width:16px;height:16px;background:#ffffff;border-right:2px solid #4a6fa5;border-bottom:2px solid #4a6fa5;transform:rotate(45deg) skew(12deg,12deg)}
+.faq h3::after{content:"";position:absolute;left:34px;bottom:-11px;width:16px;height:16px;background:#ffffff;transform:rotate(45deg) skew(12deg,12deg)}
 .faq .qmark{display:inline-block;background:#e87aa2;color:#ffffff;border-radius:99px;padding:1px 10px;margin-right:6px;font-weight:800}
 .faq .amark{color:#c94f7c!important;font-weight:800}
 .faq p{padding-left:14px}
@@ -211,14 +211,14 @@ main ul li::marker{content:"🐾 ";font-size:.82em}
 </style>
 <style id="noborder-override">
 /* 囲み枠を全部外す（2027-01-02 ユーザー依頼） */
-*,*::before,*::after{border-width:0!important;border-style:none!important;border-color:transparent!important}
-table,th,td{border:0!important}
-hr{border:0!important;height:2px;background:#f6c3d5;opacity:.6}
+*,*::before,*::after{}
+table,th,td{}
+hr{height:2px;background:#f6c3d5;opacity:.6}
 /* ボタン下の太い影（枠のように見えるもの）を柔らかい影に */
-.btn,button,.chip,.catbtn,a.btn{box-shadow:0 4px 12px rgba(58,90,156,.16)!important}
+.btn,button,.chip,.catbtn,a.btn{}
 /* 検索入力欄は枠なしでも分かるよう薄い背景に */
-input[type="search"],input[type="text"],input:not([type]){background:#eef4fc!important;border:0!important;box-shadow:inset 0 0 0 0 transparent,0 2px 8px rgba(58,90,156,.10)!important}
-input:focus{outline:2px solid #b9d2ee!important;outline-offset:1px}
+input[type="search"],input[type="text"],input:not([type]){background:#eef4fc!important;}
+input:focus{}
 </style>
 <style id="nekoday-closing">
 /* 英語アクセント＋猫の日締めセクション（2027-01-02 ユーザー依頼）枠なし */
@@ -235,12 +235,12 @@ input:focus{outline:2px solid #b9d2ee!important;outline-offset:1px}
 .nc-poly{position:relative;aspect-ratio:1.15;clip-path:polygon(24% 0,76% 0,100% 26%,100% 74%,76% 100%,24% 100%,0 74%,0 26%);background-color:#fff8d6;background-image:radial-gradient(#f2a7c3 2.6px,transparent 3px);background-size:22px 22px;overflow:hidden}
 .nc-poly img{position:absolute;right:6%;bottom:-6%;width:58%;height:72%;object-fit:cover;object-position:center 30%;border-radius:50% 50% 0 0;animation:nc-sway 5s ease-in-out infinite;transform-origin:50% 100%}
 .nc-fish{position:absolute;left:16%;bottom:12%;font-size:1.7rem;animation:nc-bob 3.6s ease-in-out infinite}
-.nc-tag{position:absolute;right:-6px;top:-26px;writing-mode:vertical-rl;background:#fff;color:#3a5a9c;font-weight:800;letter-spacing:.18em;padding:16px 7px 12px;border-radius:8px;box-shadow:0 6px 16px rgba(58,90,156,.14);transform:rotate(3deg);z-index:2}
+.nc-tag{position:absolute;right:-6px;top:-26px;writing-mode:vertical-rl;background:#fff;color:#3a5a9c;font-weight:800;letter-spacing:.18em;padding:16px 7px 12px;border-radius:8px;transform:rotate(3deg);z-index:2}
 .nc-tag::before{content:"";display:block;width:10px;height:10px;border-radius:50%;background:#e87aa2;margin:0 auto 8px}
 .nc-sub{color:#3a5a9c;font-weight:700;margin:22px 0 6px}
 .nc-from{color:#e87aa2;font-style:italic;font-weight:700;letter-spacing:.08em;margin:0 0 24px;transform:rotate(-3deg)}
 .nc-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.nc-links a{background:#ffd83d;color:#3a5a9c;font-weight:800;text-decoration:none;padding:13px 24px;border-radius:999px;box-shadow:0 4px 12px rgba(58,90,156,.16)}
+.nc-links a{background:#ffd83d;color:#3a5a9c;font-weight:800;text-decoration:none;padding:13px 24px;border-radius:999px;}
 .nc-links a small{display:block;font-size:.6rem;letter-spacing:.3em;color:#b07d10}
 @keyframes nc-sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
 @keyframes nc-bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-8px) rotate(6deg)}}
@@ -250,80 +250,70 @@ input:focus{outline:2px solid #b9d2ee!important;outline-offset:1px}
 /* 参考ギャラリー風：写真・カード・バナーは細い青枠1px、区切りは薄い破線（2027-01-02 ユーザー依頼「囲ってる枠をこんな感じ」「太い」） */
 :root{--thin-line:#4a6fa5;--thin-dash:#ccd5e6}
 /* 両脇クリーム余白＋細い青縦線 */
-body::before{border-right:1px solid var(--thin-line)!important}
-body::after{content:"";position:fixed;right:0;top:0;bottom:0;width:12px;z-index:60;background:#ffe98a;background-image:radial-gradient(rgba(232,122,162,.55) 2.4px,transparent 2.8px);background-size:12px 26px;border-left:1px solid var(--thin-line);pointer-events:none}
+body::before{}
+body::after{content:"";position:fixed;right:0;top:0;bottom:0;width:12px;z-index:60;background:#ffe98a;background-image:radial-gradient(rgba(232,122,162,.55) 2.4px,transparent 2.8px);background-size:12px 26px;pointer-events:none}
 @media(max-width:640px){body::after{width:8px}}
-header{border-bottom:1px solid var(--thin-line)!important}
+header{}
 /* 白い中央カラム */
-main{background:#ffffff!important;border-left:1px solid var(--thin-line)!important;border-right:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
-body>section,section.nekoday,section.trouble,section.page-check{background:#ffffff;border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
-main>section{border:0!important;border-bottom:1px dashed var(--thin-dash)!important;border-radius:0!important;box-shadow:none!important;background:#ffffff}
-main>section:last-of-type{border-bottom:0!important}
-hr{border:0!important;border-top:1px dashed var(--thin-dash)!important;height:0!important;background:transparent!important}
+main{background:#ffffff!important;border-radius:4px!important;}
+body>section,section.nekoday,section.trouble,section.page-check{background:#ffffff;border-radius:4px!important;}
+main>section{border-radius:0!important;background:#ffffff}
+main>section:last-of-type{}
+hr{height:0!important;background:transparent!important}
 /* 見出しの太い左バー・下線を細く */
-main h2,body>h2{border-left:1px solid #e87aa2!important;border-bottom:1px dashed #f0bfd2!important;border-radius:0!important}
-.prtop{border-left:1px solid #e87aa2!important}
+main h2,body>h2{border-radius:0!important}
+.prtop{}
 /* バナー帯・猫の日外枠も細く */
-.marquee,.commentband{border:1px solid var(--thin-line)!important;box-shadow:none!important}
-.nekoday-inner{border:1px solid var(--thin-line)!important;border-radius:6px!important;box-shadow:none!important}
-.neko-vertical{border:1px dotted #e8a7c0!important;box-shadow:none!important}
-.thumbband{border-top:1px dashed var(--thin-dash)!important;border-bottom:1px dashed var(--thin-dash)!important}
-.thumbband img{border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
+.marquee,.commentband{}
+.nekoday-inner{border-radius:6px!important;}
+.neko-vertical{}
+.thumbband{}
+.thumbband img{border-radius:4px!important;}
 /* 写真：細い青枠、角は直角〜小さな丸み */
-img{border:1px solid var(--thin-line)!important;border-radius:3px}
-.ph{border-bottom:1px solid var(--thin-line)!important;border-radius:0!important}
-.ph img{border:0!important;border-radius:0!important}
-.neko-frame img,.nc-poly img,.hero img{border:0!important;border-radius:0!important}
-.category-photo-grid img{border:1px solid var(--thin-line)!important;border-radius:3px!important}
+img{border-radius:3px}
+.ph{border-radius:0!important}
+.ph img{border-radius:0!important}
+.neko-frame img,.nc-poly img,.hero img{border-radius:0!important}
+.category-photo-grid img{border-radius:3px!important}
 /* 商品・記事カード：細枠＋白背景、影なし */
-.card,.acard,.relcard{background:#ffffff!important;border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
-.card:hover,.acard:hover,.relcard:hover{box-shadow:0 6px 16px rgba(74,111,165,.12)!important}
-.relcard img,.card>img{border:1px solid var(--thin-line)!important;border-radius:3px!important}
-#items .card::before{border:1px solid var(--thin-line)!important;box-shadow:none!important}
+.card,.acard,.relcard{background:#ffffff!important;border-radius:4px!important;}
+.card:hover,.acard:hover,.relcard:hover{}
+.relcard img,.card>img{border-radius:3px!important}
+#items .card::before{}
 /* ポイント枠・FAQ・表・その他囲みも細く */
-.pointbox{border:1px dashed #e0aec4!important;border-left:1px solid #e87aa2!important;border-radius:4px!important;box-shadow:none!important}
-.faq h3{border:1px solid var(--thin-line)!important;border-radius:6px!important}
-.faq h3::after{border-right:1px solid var(--thin-line)!important;border-bottom:1px solid var(--thin-line)!important}
-table,th,td{border:1px solid #d7e0ef!important}
-.trouble .box{border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
-.category-intro{border-bottom:1px dashed var(--thin-dash)!important}
-.category-intro a{border-right:1px dashed var(--thin-dash)!important}
-.category-intro a:first-child{border-left:1px dashed var(--thin-dash)!important}
+.pointbox{border-radius:4px!important;}
+.faq h3{border-radius:6px!important}
+.faq h3::after{}
+table,th,td{}
+.trouble .box{border-radius:4px!important;}
+.category-intro{}
+.category-intro a{}
+.category-intro a:first-child{}
 /* ボタンは枠なし（黄色ボタン等）、カテゴリ選択・検索だけ細枠で分かりやすく */
-.btn,.nekoday-links a,.nc-links a{border:0!important;box-shadow:0 3px 10px rgba(74,111,165,.16)!important}
-.chips button,.tags button{border:1px solid var(--thin-line)!important;box-shadow:none!important}
-input{border:1px solid var(--thin-line)!important;box-shadow:none!important}
-input:focus{outline:1px solid #b9d2ee!important;outline-offset:1px}
+.btn,.nekoday-links a,.nc-links a{}
+.chips button,.tags button{}
+input{}
+input:focus{}
 </style>
-<style id="no-frame-all">
-/* 枠はいらない（2027-01-02 ユーザー依頼）：写真・商品/記事カードの細い青枠1px以外、枠・横線・縦線を全部外す。区切りは青い破線＋魚のみ */
-*,*::before,*::after{border:0!important}
-header,footer,main,body>section,section,div{box-shadow:none!important}
-body::before,body::after{border:0!important}
-hr{border:0!important;background:transparent!important;height:0!important}
-/* 区切り：青い破線＋魚アイコン（トップは既存、他ページも統一） */
-body>section,main>section{position:relative;border-top:2px dashed #4a6fa5!important}
-body>section:first-of-type,main>section:first-of-type{border-top:0!important}
-main>section::before{content:"🐟";position:absolute;top:-17px;left:50%;transform:translateX(-50%);background:#ffffff;padding:0 14px;font-size:22px;line-height:1;z-index:2;border:0!important}
-main>section:first-of-type::before{content:none!important}
-/* 写真・カードだけ細い青枠1pxを維持 */
-img{border:1px solid #4a6fa5!important;border-radius:3px}
-.ph img,.neko-frame img,.nc-poly img,.hero img{border:0!important;border-radius:0!important}
-.card,.acard,.relcard{border:1px solid #4a6fa5!important;border-radius:4px!important;box-shadow:none!important}
-.card:hover,.acard:hover,.relcard:hover{box-shadow:0 6px 16px rgba(74,111,165,.12)!important}
-/* 枠なしでも分かるよう薄い背景で区別 */
+<style id="no-frame-final">
+/* 囲ってる全部を消して（2027-01-02 ユーザー依頼）：元のborder指定自体を削除済み。ここは保険の上書きのみ。区切りは青い破線＋魚だけ残す */
+html body *,html body *::before,html body *::after{border:0!important;outline:0!important;box-shadow:none!important}
+html body hr{border:0!important;background:transparent!important;height:0!important}
+html body main>section,html body>section{position:relative;border-top:2px dashed #4a6fa5!important}
+html body main>section:first-of-type,html body>section:first-of-type{border-top:0!important}
+html body main>section::before{content:"🐟";position:absolute;top:-17px;left:50%;transform:translateX(-50%);background:#ffffff;padding:0 14px;font-size:22px;line-height:1;z-index:2;border:0!important}
+html body main>section:first-of-type::before{content:none!important}
 .page-links a,.trouble .box{background:#f4f8fc!important}
 .pointbox{background:#fdf3f7!important}
 .faq h3{background:#f4f8fc!important}
-input[type="search"],input[type="text"],input:not([type]){background:#eef5fb!important;border:0!important}
-.chips button,.tags button{border:0!important;background:#eef5fb!important}
+input[type="search"],input[type="text"],input:not([type]){background:#eef5fb!important}
+.chips button,.tags button{background:#eef5fb!important}
 .chips button[aria-pressed="true"],.tags button[aria-pressed="true"]{background:#4a6fa5!important;color:#fff!important}
 tbody tr:nth-child(even) td{background:#f7fafc!important}
-.btn,.nekoday-links a,.nc-links a{border:0!important;box-shadow:0 3px 10px rgba(74,111,165,.16)!important}
 </style>
 </head><body>
 <header><a href="index.html"><b>くらしセレクト</b></a><nav><a href="index.html">トップ</a><a href="index.html#articles">お役立ち記事</a><a href="index.html#items">商品を見る</a></nav></header>
-<main><div class="eyebrow">TROUBLE GUIDE</div><h1>キッチンの汚れで困っている人へ</h1><p class="lead">キッチンの汚れは、固まってから落とすより<strong class="acc">「汚れにくくする・軽いうちに処理する」</strong>方が楽です。コンロまわり、シンク、冷蔵庫まわりなど場所別に、対策用品の選び方と<strong class="acc2">注意</strong>点をまとめました。</p><p class="prtop">【PR】この記事には楽天アフィリエイトの広告リンクが含まれます。価格・送料・在庫・口コミは変動するため、最新情報は各商品ページでご確認ください。紹介は編集部のおすすめで、売上順位や口コミ順位ではありません。</p><section><h2><small class="en-accent">CONCLUSION</small>まず結論：落とすより「汚れにくくする」</h2><p>キッチンの汚れで負担が大きいのは、油汚れが固まった後の掃除です。汚れる面を平らなカバーで覆う、物を浮かせて台を空ける、水を残さない、といった<strong class="acc">「汚れにくくする」</strong>工夫を取り入れると、日々の掃除が軽くなります。</p><div class="pointbox"><p class="pointtitle">ポイント☝️</p><ul><li>汚れが固まる前に、短時間で処理できる仕組みを作る</li><li>油・水に触れる物は掃除のしやすさを優先</li><li>洗剤は混ぜない。表示どおりに使うのが大前提</li></ul></div></section><section><h2><small class="en-accent">SCENE</small>悩み別：誰の、どの場面で効くか</h2><h3>コンロまわりの油はね・排気口の汚れ</h3><p>排気口まわりは油汚れがたまりやすく、掃除も手が届きにくい場所です。フラットなカバーで覆うと、汚れる面が平らになって拭きやすくなります。ただし熱源の近くで使うため、対応するコンロの種類、<strong class="acc">サイズ</strong>、耐熱の仕様とメーカーの使用条件を必ず<strong class="acc">確認してください</strong>。</p><h3>シンクまわりの水あか・ぬめり</h3><p>水まわりは、軽いうちに短時間で処理する方が楽です。水切り用品で水を残さない、生ごみの置き場を浮かせるなど、水と汚れがたまる場所を減らす工夫が効きます。使う場所に道具を置いておくと、ついで掃除が続けやすくなります。</p><h3>調理台に物が並んで拭き掃除ができない</h3><p>調味料や布巾、キッチンツールをマグネットや吊り下げで浮かせると、台の上が空き、拭き掃除もラクになります。マグネット式は設置面に付くことが前提で、<strong class="acc">耐荷重</strong>に余裕を持たせることが大切です。</p><h3>冷蔵庫まわり・床の汚れと傷</h3><p>冷蔵庫の下は掃除がしにくく、床の傷や汚れも気になる場所です。マットのような敷物は床を守り、掃除のしやすさも選ぶ基準になります。冷蔵庫の<strong class="acc">サイズ</strong>とマットの<strong class="acc">寸法</strong>、厚み、滑りにくさを確認しましょう。</p></section><section><h2><small class="en-accent">HOW TO CHOOSE</small>選び方の基準5つ</h2><h3>1. 汚れの種類と場所に合わせる</h3><div class="tblwrap"><table><tr><th>場所</th><th>汚れの例</th><th>対策の方向</th></tr><tr><td>コンロまわり</td><td>油はね、排気口の油汚れ</td><td>平らなカバーで覆う。耐熱と対応コンロを確認</td></tr><tr><td>シンクまわり</td><td>水あか、ぬめり、生ごみ</td><td>水を残さない、置き場を浮かせる</td></tr><tr><td>調理台</td><td>調味料の垂れ、小物の下の汚れ</td><td>物を浮かせて台を空け、拭ける状態にする</td></tr><tr><td>冷蔵庫・床</td><td>床の傷、ほこり、こぼれ</td><td>マットで守る。サイズと滑りにくさを確認</td></tr></table></div><h3>2. 設置場所の寸法を測る</h3><p>幅・奥行き・高さだけでなく、扉が閉まるか、蛇口や排水管に当たらないか、コンロの火元からどれくらい離れるかまで確認します。</p><h3>3. 素材は水と熱に合わせて選ぶ</h3><p>シンクまわりは水に強い<strong class="acc">素材</strong>、コンロ近くは耐熱温度の表示がある物を選びます。食品に触れる物は、食品衛生に関する表示や使用条件も<strong class="acc">確認してください</strong>。</p><h3>4. 掃除のしやすさ</h3><p>毎日使う物ほど、<strong class="acc">洗える</strong>・拭ける・取り外せることが重要です。凹凸が多く汚れがたまる形状は、便利でも掃除の手間が増えて使われなくなりがちです。</p><h3>5. 洗剤は安全に使う</h3><p>洗剤は表示どおりに使い、異なる製品を混ぜないでください。特に塩素系と酸性タイプの混合は危険です。新しい洗剤は目立たない場所で試してから使うと、<strong class="acc">素材</strong>への影響を確認しやすくなります。</p><div class="pointbox"><p class="pointtitle">ポイント☝️</p><ul><li>排気口カバーは対応コンロと耐熱を必ず確認</li><li>マグネットが付く面か、買う前に確かめる</li><li>新しい洗剤は目立たない場所で試してから</li></ul></div></section><section class="warnsec"><h2><small class="en-accent">CAUTION</small>よくある失敗</h2><ul><li><strong>寸法を測らずに買って合わない</strong>：排気口やシンクまわりは、内寸と火元からの距離まで測りましょう。</li><li><strong>マグネットが付かない面だった</strong>：冷蔵庫の側面でも素材によって付かない場合があります。小さなマグネットで事前に確認すると確実です。</li><li><strong>洗剤を混ぜてしまう</strong>：異なる製品の混合は危険です。表示を守り、換気をして使いましょう。</li><li><strong>掃除が面倒で使われなくなる</strong>：油や水に触れる物は、洗いやすさ・拭きやすさを優先すると長く使えます。</li></ul></section><section><h2><small class="en-accent">CHECK LIST</small>購入前チェックリスト</h2><div class="check"><ul><li>☐ 汚れの場所と種類が決まっている</li><li>☐ 設置場所の寸法と火元からの距離を測った</li><li>☐ 対応コンロ・耐熱・耐荷重の仕様を確認した</li><li>☐ 取り付け方法が設置面に合う</li><li>☐ 洗える・拭けるなど掃除の方法を確認した</li><li>☐ 価格・送料・返品条件を販売ページで確認した</li></ul></div><p>商品ごとに<strong class="acc">サイズ</strong>・<strong class="acc">素材</strong>・仕様・価格・送料・返品条件などが異なります。購入前に販売ページで最新情報を確認し、ご自身の環境や用途に合うかをご判断ください。</p><a class="btn" href="index.html#items">関連商品を見る</a></section><section class="faq"><h2><small class="en-accent">FAQ</small>よくある質問</h2><h3><span class="qmark">Q.</span> 排気口カバーはコンロの種類を選びますか？</h3><p><span class="amark">A.</span> ガスコンロとIHでは形状や使用条件が異なる場合があります。対応するコンロの種類、サイズ、耐熱の仕様を商品ページで確認し、メーカーの使用条件を守ってください。</p><h3><span class="qmark">Q.</span> キッチンの汚れ掃除を楽にするコツは？</h3><p><span class="amark">A.</span> 汚れが固まる前に短時間で処理することと、汚れる面をカバーで覆う、物を浮かせて台を空けるなど「汚れにくくする」工夫です。道具は使う場所の近くに置くと続けやすくなります。</p><h3><span class="qmark">Q.</span> 洗剤は混ぜると汚れが落ちやすくなりますか？</h3><p><span class="amark">A.</span> 混ぜてはいけません。特に塩素系と酸性タイプの混合は有毒ガスが発生する危険があります。表示どおりに、単独で使いましょう。</p><h3><span class="qmark">Q.</span> マグネット収納は賃貸でも使えますか？</h3><p><span class="amark">A.</span> 壁に穴を開けないため賃貸でも取り入れやすい方法ですが、設置面にマグネットが付くことが前提です。耐荷重に余裕を持ち、重い物は低い位置に置きましょう。</p></section><section><h2><small class="en-accent">SUMMARY</small>まとめ</h2><p>キッチンの汚れ対策は、場所と汚れの種類に合わせ、<strong class="acc">「汚れにくくする」</strong>工夫から始めるのが近道です。<strong class="acc">寸法</strong>・耐熱・取り付け方法・掃除のしやすさを確認して選びましょう。下の関連商品も、困っている場所に合うものから見てみてください。</p></section><!-- related-products --><style>.relgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:18px 0}.relcard{background:#fff;border:1px solid #e3ecfa;padding:16px}.relcard img{width:100%;height:180px;object-fit:cover;display:block}.relcard h3{font-size:17px;margin:10px 0 6px;line-height:1.5}.relcard p{font-size:14px;margin:0 0 10px}.relcard .price{font-size:20px;font-weight:700;color:#4a6fa5}.reltag{font-size:12px;color:#6b7a99}@media(max-width:640px){.relgrid{grid-template-columns:minmax(0,1fr)}}</style><section><h2><small class="en-accent">PICK UP</small>関連商品</h2><p><strong class="acc">価格</strong>・口コミ件数・評価は2026年12月29日確認時点のものです。最新情報は商品ページで<strong class="acc">確認してください</strong>。</p><div class="relgrid"><article class="relcard"><img alt="[CICADA] 排気口カバー フラット" loading="lazy" src="https://tshop.r10s.jp/e-kit/cabinet/description/ek-hk60f01/ek-hk60f01_1.jpg?downsize=320:*"><p class="reltag">【PR】キッチン用品｜編集部おすすめ</p><h3>[CICADA] 排気口カバー フラット</h3><p>置くだけで排気口の油汚れを防いで、調理スペースも広く使えます。</p><p class="price">3,380円</p><a class="btn" href="https://a.r10.to/hP9PZ3" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="relcard"><img alt="浮かせる水切りネットホルダー" loading="lazy" src="https://tshop.r10s.jp/taigu188/cabinet/11403808/imgrc0143388320.jpg?_ex=1024x1024"><p class="reltag">【PR】キッチン用品｜編集部おすすめ</p><h3>浮かせる水切りネットホルダー</h3><p>三角コーナーいらず。浮かせて衛生的で、掃除もラクです。</p><p class="price">2,180円</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b931b0e.c7d6b48d.5b931b0f.4d37e47f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaigu188%2Fshort_sieve%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="relcard"><img alt="冷蔵庫マット ゼロキーパー" loading="lazy" src="https://tshop.r10s.jp/e-kit/cabinet/description/ek-kbmr01mcl/ek-kbmr01_1.jpg?downsize=320:*"><p class="reltag">【PR】生活便利グッズ｜編集部おすすめ</p><h3>冷蔵庫マット ゼロキーパー</h3><p>透明で目立たず、冷蔵庫の下の床の傷や汚れを防ぎます。</p><p class="price">3,180円</p><a class="btn" href="https://a.r10.to/h9ip6W" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article></div></section><p class="pr">【PR】当サイトには楽天アフィリエイトの広告リンクが含まれます。編集部の紹介は、売上順位や口コミ順位を示すものではありません。</p>
+<main><div class="eyebrow">TROUBLE GUIDE</div><h1>キッチンの汚れで困っている人へ</h1><p class="lead">キッチンの汚れは、固まってから落とすより<strong class="acc">「汚れにくくする・軽いうちに処理する」</strong>方が楽です。コンロまわり、シンク、冷蔵庫まわりなど場所別に、対策用品の選び方と<strong class="acc2">注意</strong>点をまとめました。</p><p class="prtop">【PR】この記事には楽天アフィリエイトの広告リンクが含まれます。価格・送料・在庫・口コミは変動するため、最新情報は各商品ページでご確認ください。紹介は編集部のおすすめで、売上順位や口コミ順位ではありません。</p><section><h2><small class="en-accent">CONCLUSION</small>まず結論：落とすより「汚れにくくする」</h2><p>キッチンの汚れで負担が大きいのは、油汚れが固まった後の掃除です。汚れる面を平らなカバーで覆う、物を浮かせて台を空ける、水を残さない、といった<strong class="acc">「汚れにくくする」</strong>工夫を取り入れると、日々の掃除が軽くなります。</p><div class="pointbox"><p class="pointtitle">ポイント☝️</p><ul><li>汚れが固まる前に、短時間で処理できる仕組みを作る</li><li>油・水に触れる物は掃除のしやすさを優先</li><li>洗剤は混ぜない。表示どおりに使うのが大前提</li></ul></div></section><section><h2><small class="en-accent">SCENE</small>悩み別：誰の、どの場面で効くか</h2><h3>コンロまわりの油はね・排気口の汚れ</h3><p>排気口まわりは油汚れがたまりやすく、掃除も手が届きにくい場所です。フラットなカバーで覆うと、汚れる面が平らになって拭きやすくなります。ただし熱源の近くで使うため、対応するコンロの種類、<strong class="acc">サイズ</strong>、耐熱の仕様とメーカーの使用条件を必ず<strong class="acc">確認してください</strong>。</p><h3>シンクまわりの水あか・ぬめり</h3><p>水まわりは、軽いうちに短時間で処理する方が楽です。水切り用品で水を残さない、生ごみの置き場を浮かせるなど、水と汚れがたまる場所を減らす工夫が効きます。使う場所に道具を置いておくと、ついで掃除が続けやすくなります。</p><h3>調理台に物が並んで拭き掃除ができない</h3><p>調味料や布巾、キッチンツールをマグネットや吊り下げで浮かせると、台の上が空き、拭き掃除もラクになります。マグネット式は設置面に付くことが前提で、<strong class="acc">耐荷重</strong>に余裕を持たせることが大切です。</p><h3>冷蔵庫まわり・床の汚れと傷</h3><p>冷蔵庫の下は掃除がしにくく、床の傷や汚れも気になる場所です。マットのような敷物は床を守り、掃除のしやすさも選ぶ基準になります。冷蔵庫の<strong class="acc">サイズ</strong>とマットの<strong class="acc">寸法</strong>、厚み、滑りにくさを確認しましょう。</p></section><section><h2><small class="en-accent">HOW TO CHOOSE</small>選び方の基準5つ</h2><h3>1. 汚れの種類と場所に合わせる</h3><div class="tblwrap"><table><tr><th>場所</th><th>汚れの例</th><th>対策の方向</th></tr><tr><td>コンロまわり</td><td>油はね、排気口の油汚れ</td><td>平らなカバーで覆う。耐熱と対応コンロを確認</td></tr><tr><td>シンクまわり</td><td>水あか、ぬめり、生ごみ</td><td>水を残さない、置き場を浮かせる</td></tr><tr><td>調理台</td><td>調味料の垂れ、小物の下の汚れ</td><td>物を浮かせて台を空け、拭ける状態にする</td></tr><tr><td>冷蔵庫・床</td><td>床の傷、ほこり、こぼれ</td><td>マットで守る。サイズと滑りにくさを確認</td></tr></table></div><h3>2. 設置場所の寸法を測る</h3><p>幅・奥行き・高さだけでなく、扉が閉まるか、蛇口や排水管に当たらないか、コンロの火元からどれくらい離れるかまで確認します。</p><h3>3. 素材は水と熱に合わせて選ぶ</h3><p>シンクまわりは水に強い<strong class="acc">素材</strong>、コンロ近くは耐熱温度の表示がある物を選びます。食品に触れる物は、食品衛生に関する表示や使用条件も<strong class="acc">確認してください</strong>。</p><h3>4. 掃除のしやすさ</h3><p>毎日使う物ほど、<strong class="acc">洗える</strong>・拭ける・取り外せることが重要です。凹凸が多く汚れがたまる形状は、便利でも掃除の手間が増えて使われなくなりがちです。</p><h3>5. 洗剤は安全に使う</h3><p>洗剤は表示どおりに使い、異なる製品を混ぜないでください。特に塩素系と酸性タイプの混合は危険です。新しい洗剤は目立たない場所で試してから使うと、<strong class="acc">素材</strong>への影響を確認しやすくなります。</p><div class="pointbox"><p class="pointtitle">ポイント☝️</p><ul><li>排気口カバーは対応コンロと耐熱を必ず確認</li><li>マグネットが付く面か、買う前に確かめる</li><li>新しい洗剤は目立たない場所で試してから</li></ul></div></section><section class="warnsec"><h2><small class="en-accent">CAUTION</small>よくある失敗</h2><ul><li><strong>寸法を測らずに買って合わない</strong>：排気口やシンクまわりは、内寸と火元からの距離まで測りましょう。</li><li><strong>マグネットが付かない面だった</strong>：冷蔵庫の側面でも素材によって付かない場合があります。小さなマグネットで事前に確認すると確実です。</li><li><strong>洗剤を混ぜてしまう</strong>：異なる製品の混合は危険です。表示を守り、換気をして使いましょう。</li><li><strong>掃除が面倒で使われなくなる</strong>：油や水に触れる物は、洗いやすさ・拭きやすさを優先すると長く使えます。</li></ul></section><section><h2><small class="en-accent">CHECK LIST</small>購入前チェックリスト</h2><div class="check"><ul><li>☐ 汚れの場所と種類が決まっている</li><li>☐ 設置場所の寸法と火元からの距離を測った</li><li>☐ 対応コンロ・耐熱・耐荷重の仕様を確認した</li><li>☐ 取り付け方法が設置面に合う</li><li>☐ 洗える・拭けるなど掃除の方法を確認した</li><li>☐ 価格・送料・返品条件を販売ページで確認した</li></ul></div><p>商品ごとに<strong class="acc">サイズ</strong>・<strong class="acc">素材</strong>・仕様・価格・送料・返品条件などが異なります。購入前に販売ページで最新情報を確認し、ご自身の環境や用途に合うかをご判断ください。</p><a class="btn" href="index.html#items">関連商品を見る</a></section><section class="faq"><h2><small class="en-accent">FAQ</small>よくある質問</h2><h3><span class="qmark">Q.</span> 排気口カバーはコンロの種類を選びますか？</h3><p><span class="amark">A.</span> ガスコンロとIHでは形状や使用条件が異なる場合があります。対応するコンロの種類、サイズ、耐熱の仕様を商品ページで確認し、メーカーの使用条件を守ってください。</p><h3><span class="qmark">Q.</span> キッチンの汚れ掃除を楽にするコツは？</h3><p><span class="amark">A.</span> 汚れが固まる前に短時間で処理することと、汚れる面をカバーで覆う、物を浮かせて台を空けるなど「汚れにくくする」工夫です。道具は使う場所の近くに置くと続けやすくなります。</p><h3><span class="qmark">Q.</span> 洗剤は混ぜると汚れが落ちやすくなりますか？</h3><p><span class="amark">A.</span> 混ぜてはいけません。特に塩素系と酸性タイプの混合は有毒ガスが発生する危険があります。表示どおりに、単独で使いましょう。</p><h3><span class="qmark">Q.</span> マグネット収納は賃貸でも使えますか？</h3><p><span class="amark">A.</span> 壁に穴を開けないため賃貸でも取り入れやすい方法ですが、設置面にマグネットが付くことが前提です。耐荷重に余裕を持ち、重い物は低い位置に置きましょう。</p></section><section><h2><small class="en-accent">SUMMARY</small>まとめ</h2><p>キッチンの汚れ対策は、場所と汚れの種類に合わせ、<strong class="acc">「汚れにくくする」</strong>工夫から始めるのが近道です。<strong class="acc">寸法</strong>・耐熱・取り付け方法・掃除のしやすさを確認して選びましょう。下の関連商品も、困っている場所に合うものから見てみてください。</p></section><!-- related-products --><style>.relgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:18px 0}.relcard{background:#fff;padding:16px}.relcard img{width:100%;height:180px;object-fit:cover;display:block}.relcard h3{font-size:17px;margin:10px 0 6px;line-height:1.5}.relcard p{font-size:14px;margin:0 0 10px}.relcard .price{font-size:20px;font-weight:700;color:#4a6fa5}.reltag{font-size:12px;color:#6b7a99}@media(max-width:640px){.relgrid{grid-template-columns:minmax(0,1fr)}}</style><section><h2><small class="en-accent">PICK UP</small>関連商品</h2><p><strong class="acc">価格</strong>・口コミ件数・評価は2026年12月29日確認時点のものです。最新情報は商品ページで<strong class="acc">確認してください</strong>。</p><div class="relgrid"><article class="relcard"><img alt="[CICADA] 排気口カバー フラット" loading="lazy" src="https://tshop.r10s.jp/e-kit/cabinet/description/ek-hk60f01/ek-hk60f01_1.jpg?downsize=320:*"><p class="reltag">【PR】キッチン用品｜編集部おすすめ</p><h3>[CICADA] 排気口カバー フラット</h3><p>置くだけで排気口の油汚れを防いで、調理スペースも広く使えます。</p><p class="price">3,380円</p><a class="btn" href="https://a.r10.to/hP9PZ3" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="relcard"><img alt="浮かせる水切りネットホルダー" loading="lazy" src="https://tshop.r10s.jp/taigu188/cabinet/11403808/imgrc0143388320.jpg?_ex=1024x1024"><p class="reltag">【PR】キッチン用品｜編集部おすすめ</p><h3>浮かせる水切りネットホルダー</h3><p>三角コーナーいらず。浮かせて衛生的で、掃除もラクです。</p><p class="price">2,180円</p><a class="btn" href="https://hb.afl.rakuten.co.jp/ichiba/5b931b0e.c7d6b48d.5b931b0f.4d37e47f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaigu188%2Fshort_sieve%2F&amp;link_type=text&amp;ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article><article class="relcard"><img alt="冷蔵庫マット ゼロキーパー" loading="lazy" src="https://tshop.r10s.jp/e-kit/cabinet/description/ek-kbmr01mcl/ek-kbmr01_1.jpg?downsize=320:*"><p class="reltag">【PR】生活便利グッズ｜編集部おすすめ</p><h3>冷蔵庫マット ゼロキーパー</h3><p>透明で目立たず、冷蔵庫の下の床の傷や汚れを防ぎます。</p><p class="price">3,180円</p><a class="btn" href="https://a.r10.to/h9ip6W" rel="nofollow sponsored noopener" target="_blank">楽天市場で見る</a></article></div></section><p class="pr">【PR】当サイトには楽天アフィリエイトの広告リンクが含まれます。編集部の紹介は、売上順位や口コミ順位を示すものではありません。</p>
 <a class="back" href="index.html">← くらしセレクトのトップへ戻る</a></main>
 <footer>くらしセレクト｜毎日の暮らしに、ちょうどいいものを。<br><a href="about.html">運営者情報</a>　<a href="privacy.html">プライバシーポリシー</a></footer><script id="kurashi-motion-js">
 (function(){

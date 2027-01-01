@@ -2,7 +2,7 @@
 <html lang="ja"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>くらしセレクト｜毎日の暮らしに、ちょうどいいものを。</title><meta content="暮らしの困りごとから、猫用品・キッチン用品・生活便利グッズなどを探せるライフスタイルメディアです。" name="description"/><style>
 :root{color-scheme:light;--ink:#17323a;--bg:#fff;--soft:#eef4f3;--main:#0f6e68;--sun:#f2c14e}
 *{box-sizing:border-box;margin:0}body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8}
-header{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:12px 20px;z-index:2;border-bottom:1px solid var(--soft)}
+header{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:12px 20px;z-index:2;}
 a{color:inherit}header a{text-decoration:none;font-size:14px}header b{font-size:18px}
 .hero{position:relative;height:78vh;min-height:440px;overflow:hidden}
 .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s}.slide.on{opacity:1}
@@ -15,15 +15,15 @@ h2{font-size:30px;margin-bottom:28px}h2 small{display:block;font-size:13px;color
 .ph{aspect-ratio:4/3;display:grid;place-items:center;color:#fff;border-radius:4px 40px 4px 4px}.p0{background:#6fa8a1}.p1{background:#c99a4a}.p2{background:#6d87a6}.p3{background:#8a9b6e}
 .tag{font-size:12px;color:var(--main);margin-top:10px}.price{font-weight:700}
 .btn{display:block;text-align:center;background:var(--main);color:#fff;border-radius:99px;padding:10px;margin-top:8px}.off{background:#e3e8e8;color:#4c5c60}
-input{width:100%;font-size:16px;padding:12px 18px;border:2px solid var(--main);border-radius:99px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 32px}button{font:inherit;font-size:14px;padding:6px 16px;border-radius:99px;border:1px solid var(--main);background:var(--bg);color:var(--ink)}button[aria-pressed=true]{background:var(--main);color:#fff}
-.band{background:var(--soft)}ul{list-style:none;padding:0}li{border-top:1px solid #cbdbd9;padding:20px 0}li h3{font-size:20px}
+input{width:100%;font-size:16px;padding:12px 18px;border-radius:99px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 32px}button{font:inherit;font-size:14px;padding:6px 16px;border-radius:99px;background:var(--bg);color:var(--ink)}button[aria-pressed=true]{background:var(--main);color:#fff}
+.band{background:var(--soft)}ul{list-style:none;padding:0}li{padding:20px 0}li h3{font-size:20px}
 footer{background:var(--ink);color:#fff;padding:40px 20px;font-size:13px}
 .ph{overflow:hidden;background:var(--soft)}.ph img{width:100%;height:100%;object-fit:cover;display:block}
 .acard a{text-decoration:none}.note{font-size:13px;color:#4c5c60;margin:-12px 0 28px}.pr{font-size:13px;color:#4c5c60;margin:0 0 20px}
 header nav{display:flex;gap:16px}
 .trouble{background:var(--soft);border-radius:0 0 32px 32px}
-.trouble .box{background:#fff;border:2px solid var(--main);border-radius:20px;padding:24px}
+.trouble .box{background:#fff;border-radius:20px;padding:24px}
 .trouble p.lead{margin:-12px 0 18px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
 .tags button{background:#fff}
@@ -32,11 +32,11 @@ header nav{display:flex;gap:16px}
 @media(prefers-reduced-motion:reduce){.slide{transition:none}}
 
 /* PREMIUM EDITORIAL REDESIGN */
-.category-intro{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #e7e5de;background:#fbfaf7;padding:0 clamp(18px,5vw,76px)}.category-intro a{padding:23px 12px;text-align:center;text-decoration:none;border-right:1px solid #e7e5de;font-family:Georgia,serif;font-size:11px;letter-spacing:.14em;color:#8b754d}.category-intro a:first-child{border-left:1px solid #e7e5de}.category-intro span{display:block;margin-top:4px;font-family: sans-serif;font-size:11px;letter-spacing:.04em;color:#5b6b8c}@media(max-width:640px){.category-intro{grid-template-columns:repeat(2,1fr);padding:0 16px}.category-intro a{padding:15px 4px}.category-intro a:nth-child(3){border-left:1px solid #e7e5de}.category-intro a:nth-child(3),.category-intro a:nth-child(4){border-top:1px solid #e7e5de}}
+.category-intro{display:grid;grid-template-columns:repeat(4,1fr);background:#fbfaf7;padding:0 clamp(18px,5vw,76px)}.category-intro a{padding:23px 12px;text-align:center;text-decoration:none;font-family:Georgia,serif;font-size:11px;letter-spacing:.14em;color:#8b754d}.category-intro a:first-child{}.category-intro span{display:block;margin-top:4px;font-family: sans-serif;font-size:11px;letter-spacing:.04em;color:#5b6b8c}@media(max-width:640px){.category-intro{grid-template-columns:repeat(2,1fr);padding:0 16px}.category-intro a{padding:15px 4px}.category-intro a:nth-child(3){}.category-intro a:nth-child(3),.category-intro a:nth-child(4){}}
 :root{--ink:#35406b;--bg:#fbfaf7;--soft:#eef3fb;--main:#4a6fa5;--sun:#d6b77a}
 html{scroll-behavior:smooth}
 body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;letter-spacing:.015em;background:#fbfaf7;color:#35406b}
-header{padding:15px clamp(18px,5vw,76px);background:rgba(251,250,247,.96);border-bottom:1px solid #e7e5de;backdrop-filter:blur(14px)}
+header{padding:15px clamp(18px,5vw,76px);background:rgba(251,250,247,.96);backdrop-filter:blur(14px)}
 header b{font-family:Georgia,"Yu Mincho",serif;font-size:21px;letter-spacing:.08em;color:#3a5a9c}
 header nav{gap:clamp(12px,2.4vw,34px)}
 header nav a{font-size:12px;letter-spacing:.08em;color:#52625a;transition:color .2s}
@@ -50,19 +50,19 @@ header nav a:hover{color:#b18a4b}
 .copy h1{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(36px,6.5vw,76px);font-weight:500;letter-spacing:.06em;line-height:1.55;text-shadow:0 2px 24px rgba(0,0,0,.18)}
 .hero-kicker{font-size:11px;letter-spacing:.22em;margin-bottom:16px;color:#f1dfbd}
 .hero-desc{font-size:clamp(13px,1.5vw,16px);margin-top:14px;letter-spacing:.08em}
-.hero-link{display:inline-flex;align-items:center;gap:28px;margin-top:28px;padding:12px 22px;border:1px solid rgba(255,255,255,.75);color:white;text-decoration:none;font-size:12px;letter-spacing:.1em;transition:.2s}
+.hero-link{display:inline-flex;align-items:center;gap:28px;margin-top:28px;padding:12px 22px;color:white;text-decoration:none;font-size:12px;letter-spacing:.1em;transition:.2s}
 .hero-link:hover{background:#fff;color:#3a5a9c}
 section{max-width:1180px;padding:88px clamp(18px,5vw,76px)}
 h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(25px,3vw,36px);font-weight:500;letter-spacing:.07em;margin-bottom:30px;color:#3a5a9c}
 h2 small{font-family:Arial,sans-serif;font-size:10px;letter-spacing:.24em;color:#9b8051;margin-bottom:8px}
 .trouble{max-width:none;padding:84px max(18px,calc((100vw - 1028px)/2));background:#eef3fb;border-radius:0}
-.trouble .box{border:1px solid #d9ded5;border-radius:2px;padding:clamp(20px,4vw,42px);box-shadow:0 12px 35px rgba(37,57,47,.04)}
+.trouble .box{border-radius:2px;padding:clamp(20px,4vw,42px);}
 .trouble p.lead{font-size:14px;color:#647169;line-height:2;margin-bottom:22px}
-input{border:1px solid #cbd3ca;border-radius:2px;background:#fff;padding:15px 18px;outline:none}
-input:focus{border-color:#4a6fa5;box-shadow:0 0 0 3px rgba(49,92,80,.1)}
+input{border-radius:2px;background:#fff;padding:15px 18px;}
+input:focus{}
 .tags,.chips{gap:9px}
-.tags button,.chips button{border:1px solid #d5dbd2;border-radius:2px;background:#fff;padding:9px 16px;font-size:12px;transition:.2s}
-.tags button:hover,.chips button:hover,.chips button[aria-pressed=true]{background:#4a6fa5;color:#fff;border-color:#4a6fa5}
+.tags button,.chips button{border-radius:2px;background:#fff;padding:9px 16px;font-size:12px;transition:.2s}
+.tags button:hover,.chips button:hover,.chips button[aria-pressed=true]{background:#4a6fa5;color:#fff;}
 #tcount{font-size:12px;color:#6d806f;font-weight:500}
 .grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:42px 24px}
 .acard,.card{min-width:0}
@@ -72,9 +72,9 @@ input:focus{border-color:#4a6fa5;box-shadow:0 0 0 3px rgba(49,92,80,.1)}
 .acard:hover .ph img,.card:hover .ph img{transform:scale(1.045)}
 .tag{font-size:10px;letter-spacing:.1em;color:#d96a92;margin:13px 0 7px}
 .acard h3,.card h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:18px;line-height:1.65;font-weight:500;color:#293c34}
-.card{background:#fff;padding:0 0 18px;border:1px solid #eeeee8;box-shadow:0 5px 24px rgba(35,50,42,.035);transition:transform .25s,box-shadow .25s}
-.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(35,50,42,.09)}
-.card .ph{border:0}
+.card{background:#fff;padding:0 0 18px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);}
+.card .ph{}
 .card .tag,.card h3,.card>p:not(.tag),.card .btn{margin-left:17px;margin-right:17px}
 .card h3{margin-top:3px}
 .card>p:not(.tag){font-size:12px;line-height:1.8;color:#6b7a99;margin-top:7px}
@@ -90,7 +90,7 @@ input:focus{border-color:#4a6fa5;box-shadow:0 0 0 3px rgba(49,92,80,.1)}
 #articles .ph{aspect-ratio:4/3}
 #articles .acard h3{font-size:19px}
 section>p:not(.note):not(.pr){max-width:760px;color:#5b6b8c;font-size:14px;line-height:2.2}
-ul li{border-color:#dce1d9}
+ul li{}
 ul li h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:17px;font-weight:500}
 footer{background:#4a6fa5;color:#eef3fb;padding:42px clamp(18px,5vw,76px);line-height:2;letter-spacing:.04em}
 @media(max-width:640px){
@@ -131,7 +131,7 @@ footer{background:#4a6fa5;color:#eef3fb;padding:42px clamp(18px,5vw,76px);line-h
   padding:clamp(18px,3vw,32px);
   border-radius:2px 28px 2px 28px;
   max-width:min(680px,84vw);
-  box-shadow:0 12px 38px rgba(47,38,25,.10);
+  
   backdrop-filter:blur(5px);
 }
 .hero .copy h1{color:#35406b}
@@ -148,7 +148,7 @@ footer{background:#4a6fa5;color:#eef3fb;padding:42px clamp(18px,5vw,76px);line-h
   grid-template-columns:repeat(6,minmax(0,1fr));
   gap:14px;
   padding:22px clamp(16px,4vw,64px);
-  border:0;
+  
   background:#fbfaf7;
 }
 .category-photo-grid a{
@@ -156,14 +156,14 @@ footer{background:#4a6fa5;color:#eef3fb;padding:42px clamp(18px,5vw,76px);line-h
   display:block;
   padding:0;
   overflow:hidden;
-  border:0;
+  
   border-radius:14px;
   aspect-ratio:1.18/1;
   color:#fff;
   font-family:inherit;
   font-size:15px;
   letter-spacing:.02em;
-  box-shadow:0 5px 18px rgba(38,45,38,.10);
+  
 }
 .category-photo-grid a img{
   display:block;
@@ -204,7 +204,7 @@ footer{background:#4a6fa5;color:#eef3fb;padding:42px clamp(18px,5vw,76px);line-h
 body{background:#fffdf8;color:#3b2a18}
 header{
   background:rgba(255,253,248,.97);
-  box-shadow:0 2px 14px rgba(70,48,20,.06);
+  
 }
 header b{color:#563715;font-family:"Yu Mincho","Hiragino Mincho ProN",serif}
 header nav a{color:#33291f;font-weight:600}
@@ -213,19 +213,19 @@ header nav a{color:#33291f;font-weight:600}
 #items .note,#items .pr{line-height:1.8}
 #items .chips{gap:9px;margin:20px 0 24px}
 #items .chips button{
-  border:1px solid #c9b993;background:#fffdf8;color:#59452b;
+  background:#fffdf8;color:#59452b;
   padding:9px 15px;font-weight:600;transition:.2s;
 }
 #items .chips button[aria-pressed=true],
-#items .chips button:hover{background:#5b6b16;border-color:#5b6b16;color:white}
+#items .chips button:hover{background:#5b6b16;color:white}
 #items .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 #items .card{
-  background:#fff;border:1px solid #eee7d9;border-radius:18px;
-  padding:13px;overflow:hidden;box-shadow:0 5px 18px rgba(66,44,24,.07);
+  background:#fff;border-radius:18px;
+  padding:13px;overflow:hidden;
   transition:transform .22s ease,box-shadow .22s ease;
   display:flex;flex-direction:column;align-items:stretch;
 }
-#items .card:hover{transform:translateY(-4px);box-shadow:0 10px 25px rgba(66,44,24,.12)}
+#items .card:hover{transform:translateY(-4px);}
 #items .card .ph{aspect-ratio:1/1;border-radius:12px;background:#f7f5ef;margin-bottom:12px}
 #items .card .ph img{width:100%;height:100%;object-fit:contain;padding:5px}
 #items .card .tag{
@@ -238,10 +238,10 @@ header nav a{color:#33291f;font-weight:600}
 #items .card .btn{
   display:block;background:#5b6b16;color:#fff;border-radius:9px;
   padding:12px 10px;margin-top:10px;font-size:14px;font-weight:700;
-  text-decoration:none;box-shadow:0 3px 0 #3f4b0e;
+  text-decoration:none;
 }
 #items .card .btn:hover{background:#465411}
-#items .pr{background:#fff;border-left:3px solid #b79a60;padding:10px 13px;border-radius:0 8px 8px 0}
+#items .pr{background:#fff;padding:10px 13px;border-radius:0 8px 8px 0}
 #items #none{padding:24px;text-align:center;color:#756b5c}
 @media(max-width:760px){
   #items{margin:0 10px;padding:25px 14px;border-radius:20px}
@@ -266,8 +266,8 @@ header nav a{color:#33291f;font-weight:600}
 /* Page navigation panel */
 .page-check{max-width:1180px;padding-top:58px;padding-bottom:58px}
 .page-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;border:1px solid #e8e3d8;text-decoration:none;color:#3b2a18;transition:.2s}
-.page-links a:hover{border-color:#9b8051;background:#faf7ef}
+.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;text-decoration:none;color:#3b2a18;transition:.2s}
+.page-links a:hover{background:#faf7ef}
 .page-links strong{font-size:15px;font-weight:700}
 .page-links span{font-size:12px;color:#777064}
 @media(max-width:640px){.page-links{grid-template-columns:1fr}header nav{flex-wrap:wrap;justify-content:flex-start!important;gap:8px 14px!important}header nav a{font-size:11px!important}}
@@ -276,7 +276,7 @@ header nav a{color:#33291f;font-weight:600}
 /* mobile readability fix */
 @media(max-width:640px){
  header nav a{font-size:14px!important;padding:10px 0;display:inline-block;white-space:nowrap}
- .hero .copy .hero-link{color:#3a5a9c!important;background:#ffd83d!important;border:2px solid #3a5a9c!important;border-radius:99px!important;font-weight:800!important;box-shadow:0 3px 0 #3a5a9c!important;font-size:14px!important;opacity:1!important}
+ .hero .copy .hero-link{color:#3a5a9c!important;background:#ffd83d!important;border-radius:99px!important;font-weight:800!important;font-size:14px!important;opacity:1!important}
  .hero .copy>:first-child{color:#c94f7c!important;opacity:1!important;font-size:12px!important}
  .hero .copy .hero-desc{font-size:14px!important}
  #items .grid{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}
@@ -291,8 +291,8 @@ header nav a{color:#33291f;font-weight:600}
 /* Page navigation panel */
 .page-check{max-width:1180px;padding-top:58px;padding-bottom:58px}
 .page-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;border:1px solid #e8e3d8;text-decoration:none;color:#3b2a18;transition:.2s}
-.page-links a:hover{border-color:#9b8051;background:#faf7ef}
+.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;text-decoration:none;color:#3b2a18;transition:.2s}
+.page-links a:hover{background:#faf7ef}
 .page-links strong{font-size:15px;font-weight:700}
 .page-links span{font-size:12px;color:#777064}
 @media(max-width:640px){.page-links{grid-template-columns:1fr}header nav{flex-wrap:wrap;justify-content:flex-start!important;gap:8px 14px!important}header nav a{font-size:11px!important}}
@@ -323,8 +323,8 @@ header nav a{color:#33291f;font-weight:600}
 /* Page navigation panel */
 .page-check{max-width:1180px;padding-top:58px;padding-bottom:58px}
 .page-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;border:1px solid #e8e3d8;text-decoration:none;color:#3b2a18;transition:.2s}
-.page-links a:hover{border-color:#9b8051;background:#faf7ef}
+.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;text-decoration:none;color:#3b2a18;transition:.2s}
+.page-links a:hover{background:#faf7ef}
 .page-links strong{font-size:15px;font-weight:700}
 .page-links span{font-size:12px;color:#777064}
 @media(max-width:640px){.page-links{grid-template-columns:1fr}header nav{flex-wrap:wrap;justify-content:flex-start!important;gap:8px 14px!important}header nav a{font-size:11px!important}}
@@ -340,7 +340,7 @@ header nav a{color:#33291f;font-weight:600}
    ============================================================ */
 section{scroll-margin-top:84px}
 h2{line-height:1.5}
-:focus-visible{outline:3px solid var(--main);outline-offset:2px;border-radius:4px}
+:focus-visible{border-radius:4px}
 
 /* おすすめ商品: 4分割グリッド（PC） */
 @media(min-width:1025px){
@@ -388,8 +388,8 @@ input{min-height:48px;font-size:16px}
 /* Page navigation panel */
 .page-check{max-width:1180px;padding-top:58px;padding-bottom:58px}
 .page-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;border:1px solid #e8e3d8;text-decoration:none;color:#3b2a18;transition:.2s}
-.page-links a:hover{border-color:#9b8051;background:#faf7ef}
+.page-links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:#fff;text-decoration:none;color:#3b2a18;transition:.2s}
+.page-links a:hover{background:#faf7ef}
 .page-links strong{font-size:15px;font-weight:700}
 .page-links span{font-size:12px;color:#777064}
 @media(max-width:640px){.page-links{grid-template-columns:1fr}header nav{flex-wrap:wrap;justify-content:flex-start!important;gap:8px 14px!important}header nav a{font-size:11px!important}}
@@ -431,13 +431,13 @@ document.addEventListener('DOMContentLoaded',function(){
 </style>
 <style>
 .nekoday{margin:28px auto;max-width:1100px;padding:0 16px}
-.nekoday-inner{border:1px solid #d8c9a3;border-left:6px solid #4a6fa5;background:linear-gradient(135deg,#fbf7ec,#f3efe2);border-radius:14px;padding:26px 28px}
+.nekoday-inner{background:linear-gradient(135deg,#fbf7ec,#f3efe2);border-radius:14px;padding:26px 28px}
 .nekoday-kicker{letter-spacing:.18em;font-size:12px;color:#d96a92;font-weight:700;margin:0 0 8px}
 .nekoday h2{margin:0 0 10px;color:#4a6fa5;font-size:clamp(22px,4.5vw,32px);line-height:1.35}
 .nekoday p{margin:0 0 16px;line-height:1.8;color:#3d3a33}
 .nekoday-links{display:flex;flex-wrap:wrap;gap:10px}
 .nekoday-links a{display:inline-block;background:#4a6fa5;color:#fff;text-decoration:none;padding:11px 18px;border-radius:999px;font-weight:700}
-.nekoday-links a.sub{background:#fff;color:#4a6fa5;border:1px solid #4a6fa5}
+.nekoday-links a.sub{background:#fff;color:#4a6fa5;}
 @media(max-width:640px){.nekoday-inner{padding:20px 18px}.nekoday-links a{width:100%;text-align:center;box-sizing:border-box}}
 </style><style id="kurashi-motion">
 /* marquee */
@@ -465,10 +465,10 @@ document.addEventListener('DOMContentLoaded',function(){
 .motion-on .reveal.in{opacity:1;transform:none}
 /* buttons & pointbox lift */
 .nekoday-links a,.btn{transition:transform .25s ease,box-shadow .25s ease}
-.nekoday-links a:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(49,92,80,.25)}
+.nekoday-links a:hover,.btn:hover{transform:translateY(-2px);}
 .nekoday-links a:active,.btn:active{transform:translateY(0)}
 .pointbox{transition:transform .35s ease,box-shadow .35s ease}
-.pointbox:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(154,128,83,.22)}
+.pointbox:hover{transform:translateY(-3px);}
 @media (prefers-reduced-motion: reduce){
 .marquee-track,.pawfloat,.catsway,.pawtrail i{animation:none!important}
 .motion-on .reveal{opacity:1;transform:none;transition:none}
@@ -479,28 +479,28 @@ document.addEventListener('DOMContentLoaded',function(){
 /* 2027-01-02 クリームイエロー×濃い青×ピンクの色合い・文字スタイル */
 :root{--bg:#fff8d6;--ink:#35406b;--main:#4a6fa5;--green:#4a6fa5;--gold:#e87aa2;--soft:#fff3c4}
 body{background-color:#fff8d6;background-image:radial-gradient(rgba(232,122,162,.14) 2.2px,transparent 2.6px),radial-gradient(rgba(74,111,165,.10) 2px,transparent 2.4px);background-size:34px 34px,34px 34px;background-position:0 0,17px 17px;color:#35406b}
-header{background:#fffdf0!important;border-bottom:3px solid #4a6fa5!important}
+header{background:#fffdf0!important;}
 header b,header a{color:#3a5a9c!important}
 header nav a:hover{color:#e87aa2!important}
 h1,h2,h3,header b,.nekoday h2{font-family:"Hiragino Maru Gothic ProN","M PLUS Rounded 1c","Yu Gothic","Hiragino Kaku Gothic ProN",sans-serif!important;font-weight:800!important;color:#3a5a9c!important;letter-spacing:.02em}
-main{background:#ffffff;border-radius:18px;box-shadow:0 6px 28px rgba(58,90,156,.10);margin-top:26px;margin-bottom:34px}
-main h2,body>h2{color:#3a5a9c!important;border-left:6px solid #e87aa2!important;border-bottom:2px dotted #f6c3d5!important;background:#ffffff!important;border-radius:0 12px 12px 0}
+main{background:#ffffff;border-radius:18px;margin-top:26px;margin-bottom:34px}
+main h2,body>h2{color:#3a5a9c!important;background:#ffffff!important;border-radius:0 12px 12px 0}
 main h3,body>h3{color:#4a6fa5!important}
 main h3::before,body>h3::before{content:"● "!important;color:#e87aa2!important;font-size:.55em!important}
 main strong,.acc{color:#3a5a9c!important}
 .acc2{color:#c94f7c!important}
-.pointbox{background:#ffffff!important;border:2px dotted #f6c3d5!important;border-left:6px solid #e87aa2!important;border-radius:14px}
+.pointbox{background:#ffffff!important;border-radius:14px}
 .pointbox .pointtitle{color:#c94f7c!important;font-family:"Hiragino Maru Gothic ProN","Yu Gothic",sans-serif}
 main table th{background:#e3ecfa!important;color:#3a5a9c!important}
-.btn,#items .card .btn,.acard .btn{background:#4a6fa5!important;color:#fff!important;border-radius:99px!important;box-shadow:0 3px 0 #3d5c8a!important}
-.nekoday-links a{background:#ffd83d!important;color:#3a5a9c!important;border:2px solid #3a5a9c!important;border-radius:99px!important;font-weight:800!important;box-shadow:0 3px 0 #3a5a9c!important}
-.btn:hover,#items .card .btn:hover,.nekoday-links a:hover{background:#e87aa2!important;box-shadow:0 3px 0 #b5507a!important}
-.nekoday-links a.sub{background:#fff!important;color:#4a6fa5!important;border:2px solid #4a6fa5!important}
-.chips button,.tags button{border:2px solid #4a6fa5!important;color:#3a5a9c!important;background:#fffdf0!important;border-radius:99px!important;font-weight:700}
+.btn,#items .card .btn,.acard .btn{background:#4a6fa5!important;color:#fff!important;border-radius:99px!important;}
+.nekoday-links a{background:#ffd83d!important;color:#3a5a9c!important;border-radius:99px!important;font-weight:800!important;}
+.btn:hover,#items .card .btn:hover,.nekoday-links a:hover{background:#e87aa2!important;}
+.nekoday-links a.sub{background:#fff!important;color:#4a6fa5!important;}
+.chips button,.tags button{color:#3a5a9c!important;background:#fffdf0!important;border-radius:99px!important;font-weight:700}
 .chips button[aria-pressed="true"]{background:#4a6fa5!important;color:#fff!important}
-input{border:2px solid #4a6fa5!important;background:#fff!important}
-.card,.acard,.relcard{background:#fff!important;border:2px solid #e3ecfa!important;border-radius:16px!important;overflow:hidden;transition:transform .45s ease,box-shadow .45s ease}
-.card:hover,.acard:hover,.relcard:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(58,90,156,.18)}
+input{background:#fff!important}
+.card,.acard,.relcard{background:#fff!important;border-radius:16px!important;overflow:hidden;transition:transform .45s ease,box-shadow .45s ease}
+.card:hover,.acard:hover,.relcard:hover{transform:translateY(-5px);}
 .card .ph,.acard .ph,.relcard .ph{overflow:hidden}
 .card .ph img,.acard .ph img,.relcard .ph img{transition:transform 1.1s ease}
 .card:hover .ph img,.acard:hover .ph img,.relcard:hover .ph img{transform:scale(1.07)}
@@ -510,24 +510,24 @@ input{border:2px solid #4a6fa5!important;background:#fff!important}
 @keyframes paw-sway{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg) translateY(-2px)}}
 #items .card .price,#items .card>p.price:not(.tag){font-size:12px!important;color:#6b7280!important;font-weight:400!important;letter-spacing:.02em}
 .relcard .price{font-size:19px!important;color:#3a5a9c!important;font-weight:800!important}
-.marquee{background:#ffffff!important;color:#3a5a9c!important;border:2px solid #3a5a9c!important;border-radius:99px!important;margin:14px 16px!important;padding:8px 0!important;font-weight:800}
-.nekoday-inner{background:#ffffff!important;background-image:radial-gradient(rgba(232,122,162,.22) 3px,transparent 3.6px)!important;background-size:30px 30px!important;border:3px solid #4a6fa5!important;border-radius:22px!important;color:#35406b!important}
+.marquee{background:#ffffff!important;color:#3a5a9c!important;border-radius:99px!important;margin:14px 16px!important;padding:8px 0!important;font-weight:800}
+.nekoday-inner{background:#ffffff!important;background-image:radial-gradient(rgba(232,122,162,.22) 3px,transparent 3.6px)!important;background-size:30px 30px!important;border-radius:22px!important;color:#35406b!important}
 .nekoday-kicker{color:#c94f7c!important;font-weight:800}
 .pawband{overflow:hidden;white-space:nowrap;margin:2px 0 18px;color:#e87aa2;font-size:17px;letter-spacing:1.1em}
 .pawband span{display:inline-block;animation:pawband-move 16s linear infinite}
 @keyframes pawband-move{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .neko-visual{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(8px,3vw,28px);max-width:760px;margin:6px auto 20px}
-.neko-vertical{writing-mode:vertical-rl;font-family:"Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;font-weight:800;color:#3a5a9c;font-size:clamp(17px,3.4vw,28px);letter-spacing:.28em;background:#fff;border:2px dotted #f6c3d5;border-radius:99px;padding:16px 7px;animation:neko-bob 4.5s ease-in-out infinite}
+.neko-vertical{writing-mode:vertical-rl;font-family:"Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;font-weight:800;color:#3a5a9c;font-size:clamp(17px,3.4vw,28px);letter-spacing:.28em;background:#fff;border-radius:99px;padding:16px 7px;animation:neko-bob 4.5s ease-in-out infinite}
 .neko-vertical.v2{color:#c94f7c;animation-delay:1.2s}
 .neko-frame{justify-self:center;width:min(430px,62vw);aspect-ratio:1.18;clip-path:polygon(18% 0,82% 0,100% 22%,100% 78%,82% 100%,18% 100%,0 78%,0 22%);background:#f6c3d5;padding:0;animation:neko-bob 5.5s ease-in-out infinite}
 .neko-frame img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block;clip-path:polygon(18% 0,82% 0,100% 22%,100% 78%,82% 100%,18% 100%,0 78%,0 22%)}
 @keyframes neko-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-.thumbband{overflow:hidden;margin:18px -6px 2px;border-top:3px dotted #f6c3d5;border-bottom:3px dotted #f6c3d5;padding:10px 0;background:rgba(255,255,255,.55)}
+.thumbband{overflow:hidden;margin:18px -6px 2px;padding:10px 0;background:rgba(255,255,255,.55)}
 .thumbband-track{display:inline-flex;gap:14px;animation:thumbband-move 42s linear infinite;will-change:transform}
 .thumbband:hover .thumbband-track{animation-play-state:paused}
-.thumbband img{width:92px;height:92px;object-fit:cover;border-radius:16px;border:3px solid #fff;box-shadow:0 4px 12px rgba(58,90,156,.18);flex:0 0 auto}
+.thumbband img{width:92px;height:92px;object-fit:cover;border-radius:16px;flex:0 0 auto}
 @keyframes thumbband-move{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-section{background:#ffffff;border-radius:22px;box-shadow:0 6px 28px rgba(58,90,156,.08);margin-top:26px;margin-bottom:26px}
+section{background:#ffffff;border-radius:22px;margin-top:26px;margin-bottom:26px}
 .band{background:transparent}
 .trouble{background:#ffffff}
 footer{background:#4a6fa5!important;color:#fff8d6!important}
@@ -536,10 +536,10 @@ footer a{color:#ffd7e6!important}
 /* 商品カード: 番号バッジ・黄色い丸ボタン・コメント帯・魚装飾 */
 #items .grid{counter-reset:kurashi-item}
 #items .card{position:relative}
-#items .card::before{counter-increment:kurashi-item;content:"item " counter(kurashi-item,decimal-leading-zero);position:absolute;top:10px;left:10px;z-index:3;background:#ffffff;color:#3a5a9c;border:2px solid #3a5a9c;border-radius:99px;padding:2px 11px;font-weight:800;font-size:12px;letter-spacing:.06em;box-shadow:0 2px 8px rgba(58,90,156,.18)}
-#items .card .btn,.relcard .btn{background:#ffd83d!important;color:#3a5a9c!important;border:2px solid #3a5a9c!important;border-radius:99px!important;font-weight:800!important;box-shadow:0 3px 0 #3a5a9c!important}
+#items .card::before{counter-increment:kurashi-item;content:"item " counter(kurashi-item,decimal-leading-zero);position:absolute;top:10px;left:10px;z-index:3;background:#ffffff;color:#3a5a9c;border-radius:99px;padding:2px 11px;font-weight:800;font-size:12px;letter-spacing:.06em;}
+#items .card .btn,.relcard .btn{background:#ffd83d!important;color:#3a5a9c!important;border-radius:99px!important;font-weight:800!important;}
 #items .card .btn:hover,.relcard .btn:hover{background:#ffe873!important;color:#c94f7c!important}
-.commentband{overflow:hidden;white-space:nowrap;border:2px solid #3a5a9c;border-radius:99px;background:#ffffff;color:#3a5a9c;font-weight:800;padding:7px 0;margin:0 0 18px}
+.commentband{overflow:hidden;white-space:nowrap;border-radius:99px;background:#ffffff;color:#3a5a9c;font-weight:800;padding:7px 0;margin:0 0 18px}
 .commentband span{display:inline-block;padding-right:3em;animation:commentband-move 30s linear infinite}
 .commentband:hover span{animation-play-state:paused}
 @keyframes commentband-move{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -552,9 +552,9 @@ main h2::after{content:"🐾";position:absolute;right:12px;top:50%;transform:tra
 main ul li::marker{content:"🐾 ";font-size:.82em}
 .pointbox li::marker{content:"🐟 ";font-size:.9em}
 .pointbox .pointtitle::after{content:" 🐾";display:inline-block;transform:rotate(-7deg)}
-.faq h3{position:relative;background:#ffffff;border:2px solid #4a6fa5;border-radius:18px;padding:13px 18px;margin:30px 0 14px;color:#3a5a9c!important}
+.faq h3{position:relative;background:#ffffff;border-radius:18px;padding:13px 18px;margin:30px 0 14px;color:#3a5a9c!important}
 .faq h3::before{content:none!important}
-.faq h3::after{content:"";position:absolute;left:34px;bottom:-11px;width:16px;height:16px;background:#ffffff;border-right:2px solid #4a6fa5;border-bottom:2px solid #4a6fa5;transform:rotate(45deg) skew(12deg,12deg)}
+.faq h3::after{content:"";position:absolute;left:34px;bottom:-11px;width:16px;height:16px;background:#ffffff;transform:rotate(45deg) skew(12deg,12deg)}
 .faq .qmark{display:inline-block;background:#e87aa2;color:#ffffff;border-radius:99px;padding:1px 10px;margin-right:6px;font-weight:800}
 .faq .amark{color:#c94f7c!important;font-weight:800}
 .faq p{padding-left:14px}
@@ -564,14 +564,14 @@ main ul li::marker{content:"🐾 ";font-size:.82em}
 </style>
 <style id="noborder-override">
 /* 囲み枠を全部外す（2027-01-02 ユーザー依頼） */
-*,*::before,*::after{border-width:0!important;border-style:none!important;border-color:transparent!important}
-table,th,td{border:0!important}
-hr{border:0!important;height:2px;background:#f6c3d5;opacity:.6}
+*,*::before,*::after{}
+table,th,td{}
+hr{height:2px;background:#f6c3d5;opacity:.6}
 /* ボタン下の太い影（枠のように見えるもの）を柔らかい影に */
-.btn,button,.chip,.catbtn,a.btn{box-shadow:0 4px 12px rgba(58,90,156,.16)!important}
+.btn,button,.chip,.catbtn,a.btn{}
 /* 検索入力欄は枠なしでも分かるよう薄い背景に */
-input[type="search"],input[type="text"],input:not([type]){background:#eef4fc!important;border:0!important;box-shadow:inset 0 0 0 0 transparent,0 2px 8px rgba(58,90,156,.10)!important}
-input:focus{outline:2px solid #b9d2ee!important;outline-offset:1px}
+input[type="search"],input[type="text"],input:not([type]){background:#eef4fc!important;}
+input:focus{}
 </style>
 <style id="nekoday-closing">
 /* 英語アクセント＋猫の日締めセクション（2027-01-02 ユーザー依頼）枠なし */
@@ -588,12 +588,12 @@ input:focus{outline:2px solid #b9d2ee!important;outline-offset:1px}
 .nc-poly{position:relative;aspect-ratio:1.15;clip-path:polygon(24% 0,76% 0,100% 26%,100% 74%,76% 100%,24% 100%,0 74%,0 26%);background-color:#fff8d6;background-image:radial-gradient(#f2a7c3 2.6px,transparent 3px);background-size:22px 22px;overflow:hidden}
 .nc-poly img{position:absolute;right:6%;bottom:-6%;width:58%;height:72%;object-fit:cover;object-position:center 30%;border-radius:50% 50% 0 0;animation:nc-sway 5s ease-in-out infinite;transform-origin:50% 100%}
 .nc-fish{position:absolute;left:16%;bottom:12%;font-size:1.7rem;animation:nc-bob 3.6s ease-in-out infinite}
-.nc-tag{position:absolute;right:-6px;top:-26px;writing-mode:vertical-rl;background:#fff;color:#3a5a9c;font-weight:800;letter-spacing:.18em;padding:16px 7px 12px;border-radius:8px;box-shadow:0 6px 16px rgba(58,90,156,.14);transform:rotate(3deg);z-index:2}
+.nc-tag{position:absolute;right:-6px;top:-26px;writing-mode:vertical-rl;background:#fff;color:#3a5a9c;font-weight:800;letter-spacing:.18em;padding:16px 7px 12px;border-radius:8px;transform:rotate(3deg);z-index:2}
 .nc-tag::before{content:"";display:block;width:10px;height:10px;border-radius:50%;background:#e87aa2;margin:0 auto 8px}
 .nc-sub{color:#3a5a9c;font-weight:700;margin:22px 0 6px}
 .nc-from{color:#e87aa2;font-style:italic;font-weight:700;letter-spacing:.08em;margin:0 0 24px;transform:rotate(-3deg)}
 .nc-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.nc-links a{background:#ffd83d;color:#3a5a9c;font-weight:800;text-decoration:none;padding:13px 24px;border-radius:999px;box-shadow:0 4px 12px rgba(58,90,156,.16)}
+.nc-links a{background:#ffd83d;color:#3a5a9c;font-weight:800;text-decoration:none;padding:13px 24px;border-radius:999px;}
 .nc-links a small{display:block;font-size:.6rem;letter-spacing:.3em;color:#b07d10}
 @keyframes nc-sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
 @keyframes nc-bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-8px) rotate(6deg)}}
@@ -603,101 +603,91 @@ input:focus{outline:2px solid #b9d2ee!important;outline-offset:1px}
 /* 参考ギャラリー風：写真・カード・バナーは細い青枠1px、区切りは薄い破線（2027-01-02 ユーザー依頼「囲ってる枠をこんな感じ」「太い」） */
 :root{--thin-line:#4a6fa5;--thin-dash:#ccd5e6}
 /* 両脇クリーム余白＋細い青縦線 */
-body::before{border-right:1px solid var(--thin-line)!important}
-body::after{content:"";position:fixed;right:0;top:0;bottom:0;width:12px;z-index:60;background:#ffe98a;background-image:radial-gradient(rgba(232,122,162,.55) 2.4px,transparent 2.8px);background-size:12px 26px;border-left:1px solid var(--thin-line);pointer-events:none}
+body::before{}
+body::after{content:"";position:fixed;right:0;top:0;bottom:0;width:12px;z-index:60;background:#ffe98a;background-image:radial-gradient(rgba(232,122,162,.55) 2.4px,transparent 2.8px);background-size:12px 26px;pointer-events:none}
 @media(max-width:640px){body::after{width:8px}}
-header{border-bottom:1px solid var(--thin-line)!important}
+header{}
 /* 白い中央カラム */
-main{background:#ffffff!important;border-left:1px solid var(--thin-line)!important;border-right:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
-body>section,section.nekoday,section.trouble,section.page-check{background:#ffffff;border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
-main>section{border:0!important;border-bottom:1px dashed var(--thin-dash)!important;border-radius:0!important;box-shadow:none!important;background:#ffffff}
-main>section:last-of-type{border-bottom:0!important}
-hr{border:0!important;border-top:1px dashed var(--thin-dash)!important;height:0!important;background:transparent!important}
+main{background:#ffffff!important;border-radius:4px!important;}
+body>section,section.nekoday,section.trouble,section.page-check{background:#ffffff;border-radius:4px!important;}
+main>section{border-radius:0!important;background:#ffffff}
+main>section:last-of-type{}
+hr{height:0!important;background:transparent!important}
 /* 見出しの太い左バー・下線を細く */
-main h2,body>h2{border-left:1px solid #e87aa2!important;border-bottom:1px dashed #f0bfd2!important;border-radius:0!important}
-.prtop{border-left:1px solid #e87aa2!important}
+main h2,body>h2{border-radius:0!important}
+.prtop{}
 /* バナー帯・猫の日外枠も細く */
-.marquee,.commentband{border:0!important;background:#ffffff!important;box-shadow:none!important}
-.nekoday-inner{border:1px solid var(--thin-line)!important;border-radius:6px!important;box-shadow:none!important}
-.neko-vertical{border:1px dotted #e8a7c0!important;box-shadow:none!important}
-.thumbband{border-top:1px dashed var(--thin-dash)!important;border-bottom:1px dashed var(--thin-dash)!important}
-.thumbband img{border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
+.marquee,.commentband{background:#ffffff!important;}
+.nekoday-inner{border-radius:6px!important;}
+.neko-vertical{}
+.thumbband{}
+.thumbband img{border-radius:4px!important;}
 /* 写真：細い青枠、角は直角〜小さな丸み */
-img{border:1px solid var(--thin-line)!important;border-radius:3px}
-.ph{border-bottom:1px solid var(--thin-line)!important;border-radius:0!important}
-.ph img{border:0!important;border-radius:0!important}
-.neko-frame img,.nc-poly img,.hero img{border:0!important;border-radius:0!important}
-.category-photo-grid img{border:1px solid var(--thin-line)!important;border-radius:3px!important}
+img{border-radius:3px}
+.ph{border-radius:0!important}
+.ph img{border-radius:0!important}
+.neko-frame img,.nc-poly img,.hero img{border-radius:0!important}
+.category-photo-grid img{border-radius:3px!important}
 /* 商品・記事カード：細枠＋白背景、影なし */
-.card,.acard,.relcard{background:#ffffff!important;border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
-.card:hover,.acard:hover,.relcard:hover{box-shadow:0 6px 16px rgba(74,111,165,.12)!important}
-.relcard img,.card>img{border:1px solid var(--thin-line)!important;border-radius:3px!important}
-#items .card::before{border:1px solid var(--thin-line)!important;box-shadow:none!important}
+.card,.acard,.relcard{background:#ffffff!important;border-radius:4px!important;}
+.card:hover,.acard:hover,.relcard:hover{}
+.relcard img,.card>img{border-radius:3px!important}
+#items .card::before{}
 /* ポイント枠・FAQ・表・その他囲みも細く */
-.pointbox{border:1px dashed #e0aec4!important;border-left:1px solid #e87aa2!important;border-radius:4px!important;box-shadow:none!important}
-.faq h3{border:1px solid var(--thin-line)!important;border-radius:6px!important}
-.faq h3::after{border-right:1px solid var(--thin-line)!important;border-bottom:1px solid var(--thin-line)!important}
-table,th,td{border:1px solid #d7e0ef!important}
-.trouble .box{border:1px solid var(--thin-line)!important;border-radius:4px!important;box-shadow:none!important}
-.category-intro{border-bottom:1px dashed var(--thin-dash)!important}
-.category-intro a{border-right:1px dashed var(--thin-dash)!important}
-.category-intro a:first-child{border-left:1px dashed var(--thin-dash)!important}
+.pointbox{border-radius:4px!important;}
+.faq h3{border-radius:6px!important}
+.faq h3::after{}
+table,th,td{}
+.trouble .box{border-radius:4px!important;}
+.category-intro{}
+.category-intro a{}
+.category-intro a:first-child{}
 /* ボタンは枠なし（黄色ボタン等）、カテゴリ選択・検索だけ細枠で分かりやすく */
-.btn,.nekoday-links a,.nc-links a{border:0!important;box-shadow:0 3px 10px rgba(74,111,165,.16)!important}
-.chips button,.tags button{border:0!important;background:#eef3fa!important;box-shadow:none!important}
+.btn,.nekoday-links a,.nc-links a{}
+.chips button,.tags button{background:#eef3fa!important;}
 .chips button[aria-pressed="true"],.tags button[aria-pressed="true"]{background:#4a6fa5!important;color:#fff!important}
-input{border:1px solid var(--thin-line)!important;box-shadow:none!important}
-input:focus{outline:1px solid #b9d2ee!important;outline-offset:1px}
+input{}
+input:focus{}
 </style>
 
 <style>
 /* 記事セクションまわり・トップ全体のセクション外枠と横線を外す（写真/カードの細枠は維持） */
-body>section,section,main,.trouble .box,.nekoday-inner,#articles,#tcount{border:0!important;box-shadow:none!important}
-body>section,section{border-top:0!important;border-bottom:0!important;border-left:0!important;border-right:0!important}
-header{border-bottom:0!important}
-footer{border-top:0!important}
-body::before{border-right:0!important}
-body::after{border-left:0!important}
-.category-intro{border-bottom:0!important}
-.category-intro a{border-left:0!important;border-right:0!important;border-top:0!important}
-.thumbband{border-top:0!important;border-bottom:0!important}
-hr{border:0!important;background:transparent!important}
+body>section,section,main,.trouble .box,.nekoday-inner,#articles,#tcount{}
+body>section,section{}
+header{}
+footer{}
+body::before{}
+body::after{}
+.category-intro{}
+.category-intro a{}
+.thumbband{}
+hr{background:transparent!important}
 </style>
 
 <style>
 /* セクション区切り: 青い破線＋魚アイコン */
-body>section{position:relative;border-top:2px dashed #4a6fa5!important;margin-top:38px!important}
+body>section{position:relative;margin-top:38px!important}
 body>section::before{content:"🐟";position:absolute;top:-17px;left:50%;transform:translateX(-50%);background:#ffffff;padding:0 14px;font-size:22px;line-height:1;z-index:2}
 body>section.neko-closing::before{background:#fff8d6}
 body>section.nekoday{margin-top:26px!important}
 /* 商品カードのitem番号を大きく */
-#items .card::before{font-size:clamp(19px,2.4vw,25px)!important;padding:2px 8px!important;background:rgba(255,255,255,.88)!important;border:0!important;border-radius:6px!important;color:#3a5a9c!important;font-style:italic;letter-spacing:.02em;text-shadow:0 1px 0 #fff}
+#items .card::before{font-size:clamp(19px,2.4vw,25px)!important;padding:2px 8px!important;background:rgba(255,255,255,.88)!important;border-radius:6px!important;color:#3a5a9c!important;font-style:italic;letter-spacing:.02em;text-shadow:0 1px 0 #fff}
 </style>
-<style id="no-frame-all">
-/* 枠はいらない（2027-01-02 ユーザー依頼）：写真・商品/記事カードの細い青枠1px以外、枠・横線・縦線を全部外す。区切りは青い破線＋魚のみ */
-*,*::before,*::after{border:0!important}
-header,footer,main,body>section,section,div{box-shadow:none!important}
-body::before,body::after{border:0!important}
-hr{border:0!important;background:transparent!important;height:0!important}
-/* 区切り：青い破線＋魚アイコン（トップは既存、他ページも統一） */
-body>section,main>section{position:relative;border-top:2px dashed #4a6fa5!important}
-body>section:first-of-type,main>section:first-of-type{border-top:0!important}
-main>section::before{content:"🐟";position:absolute;top:-17px;left:50%;transform:translateX(-50%);background:#ffffff;padding:0 14px;font-size:22px;line-height:1;z-index:2;border:0!important}
-main>section:first-of-type::before{content:none!important}
-/* 写真・カードだけ細い青枠1pxを維持 */
-img{border:1px solid #4a6fa5!important;border-radius:3px}
-.ph img,.neko-frame img,.nc-poly img,.hero img{border:0!important;border-radius:0!important}
-.card,.acard,.relcard{border:1px solid #4a6fa5!important;border-radius:4px!important;box-shadow:none!important}
-.card:hover,.acard:hover,.relcard:hover{box-shadow:0 6px 16px rgba(74,111,165,.12)!important}
-/* 枠なしでも分かるよう薄い背景で区別 */
+<style id="no-frame-final">
+/* 囲ってる全部を消して（2027-01-02 ユーザー依頼）：元のborder指定自体を削除済み。ここは保険の上書きのみ。区切りは青い破線＋魚だけ残す */
+html body *,html body *::before,html body *::after{border:0!important;outline:0!important;box-shadow:none!important}
+html body hr{border:0!important;background:transparent!important;height:0!important}
+html body main>section,html body>section{position:relative;border-top:2px dashed #4a6fa5!important}
+html body main>section:first-of-type,html body>section:first-of-type{border-top:0!important}
+html body main>section::before{content:"🐟";position:absolute;top:-17px;left:50%;transform:translateX(-50%);background:#ffffff;padding:0 14px;font-size:22px;line-height:1;z-index:2;border:0!important}
+html body main>section:first-of-type::before{content:none!important}
 .page-links a,.trouble .box{background:#f4f8fc!important}
 .pointbox{background:#fdf3f7!important}
 .faq h3{background:#f4f8fc!important}
-input[type="search"],input[type="text"],input:not([type]){background:#eef5fb!important;border:0!important}
-.chips button,.tags button{border:0!important;background:#eef5fb!important}
+input[type="search"],input[type="text"],input:not([type]){background:#eef5fb!important}
+.chips button,.tags button{background:#eef5fb!important}
 .chips button[aria-pressed="true"],.tags button[aria-pressed="true"]{background:#4a6fa5!important;color:#fff!important}
 tbody tr:nth-child(even) td{background:#f7fafc!important}
-.btn,.nekoday-links a,.nc-links a{border:0!important;box-shadow:0 3px 10px rgba(74,111,165,.16)!important}
 </style>
 </head><body>
 <header><b><a href="index.html">くらしセレクト</a></b><nav><a href="index.html">トップ</a><a href="#items">商品</a><a href="#articles">記事</a><a href="#category-list">カテゴリー</a><a href="privacy.html">プライバシー</a><a href="about.html">運営者情報</a><a href="contact.html">お問い合わせ</a></nav></header>
