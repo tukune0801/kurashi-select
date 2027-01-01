@@ -740,8 +740,33 @@ html body .page-links a::after{content:" CHECK →";font-size:10px;letter-spacin
 html body footer::before{content:"ABOUT / CONTACT / PRIVACY — KURASHI SELECT";display:block;font-size:11px;letter-spacing:.26em;color:#4a6fa5;font-weight:800;margin-bottom:14px}
 html body .back::after{content:" / BACK TO TOP";font-size:10px;letter-spacing:.18em;color:#e87aa2;font-weight:800}
 </style>
+<style id="nav-season-marquee">
+/* メニューを流れるバナーに＋季節バナー（2027-01-02 ユーザー依頼「両方とも」） */
+html body header{flex-direction:column!important;align-items:stretch!important;gap:2px!important;padding-bottom:6px!important}
+html body header nav.nav-marquee{width:100%!important;max-width:100%!important;overflow:hidden!important;flex-wrap:nowrap!important;padding:0!important}
+html body .nav-track{display:flex;align-items:center;gap:8px;width:max-content;animation:navflow 46s linear infinite;will-change:transform}
+html body header nav.nav-marquee:hover .nav-track,html body header nav.nav-marquee:focus-within .nav-track,html body header nav.nav-marquee:active .nav-track{animation-play-state:paused}
+@keyframes navflow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+html body .nav-track a{flex:0 0 auto!important;white-space:nowrap!important;display:inline-flex!important;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:4px 14px!important;font-size:13px!important;color:#3a5a9c!important}
+html body .nav-track a:hover{color:#e87aa2!important}
+/* 英語ラベル（複製分も同じ順序で） */
+html body .nav-track a::after{display:block;font-size:8px;letter-spacing:.22em;color:#e87aa2;font-weight:700;line-height:1.4;text-align:center}
+html body .nav-track a[data-en]::after{content:attr(data-en)}
+/* 季節の流れるバナー（ヘッダー直下、白背景・枠なし・柔らかい青） */
+html body .seasonband{background:#ffffff;color:#3a5a9c;overflow:hidden;padding:7px 0 9px}
+html body .season-track{display:flex;width:max-content;animation:seasonflow 38s linear infinite;will-change:transform}
+html body .seasonband:hover .season-track,html body .seasonband:active .season-track{animation-play-state:paused}
+@keyframes seasonflow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+html body .season-track span{white-space:nowrap;font-size:13px;font-weight:700;letter-spacing:.06em;padding-right:12px}
+html body .season-track .season-en{color:#e87aa2;letter-spacing:.14em}
+@media (prefers-reduced-motion:reduce){
+  html body .nav-track,html body .season-track{animation:none!important}
+  html body header nav.nav-marquee{overflow-x:auto!important}
+  html body .seasonband{overflow-x:auto}
+}
+</style>
 </head><body>
-<header><b><a href="index.html">くらしセレクト</a></b><nav><a href="index.html">トップ</a><a href="#items">商品</a><a href="#articles">記事</a><a href="#category-list">カテゴリー</a><a href="privacy.html">プライバシー</a><a href="about.html">運営者情報</a><a href="contact.html">お問い合わせ</a></nav></header>
+<header><b><a href="index.html">くらしセレクト</a></b><nav class="nav-marquee" aria-label="メニュー"><div class="nav-track"><a data-en="TOP" href="index.html">トップ</a><a data-en="SHOP" href="#items">商品</a><a data-en="STORY" href="#articles">記事</a><a data-en="CATEGORY" href="#category-list">カテゴリー</a><a data-en="PRIVACY" href="privacy.html">プライバシー</a><a data-en="ABOUT" href="about.html">運営者情報</a><a data-en="CONTACT" href="contact.html">お問い合わせ</a><a tabindex="-1" aria-hidden="true" data-en="TOP" href="index.html">トップ</a><a tabindex="-1" aria-hidden="true" data-en="SHOP" href="#items">商品</a><a tabindex="-1" aria-hidden="true" data-en="STORY" href="#articles">記事</a><a tabindex="-1" aria-hidden="true" data-en="CATEGORY" href="#category-list">カテゴリー</a><a tabindex="-1" aria-hidden="true" data-en="PRIVACY" href="privacy.html">プライバシー</a><a tabindex="-1" aria-hidden="true" data-en="ABOUT" href="about.html">運営者情報</a><a tabindex="-1" aria-hidden="true" data-en="CONTACT" href="contact.html">お問い合わせ</a></div></nav></header><div class="seasonband" role="note" aria-label="季節のお知らせ"><div class="season-track" aria-hidden="true"><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span></div></div>
 <div aria-label="明るいリビングでくつろぐ白と茶色の猫、ツクネのイメージ写真" class="hero" role="img"><div class="copy"><p class="hero-kicker">GOOD CHOICES FOR EVERYDAY LIFE</p><h1>毎日の暮らしに、<br/>ちょうどいいものを。</h1><p class="hero-desc">暮らしの「ちょっと困った」を、心地よい選択に。</p><a class="hero-link" href="#trouble">暮らしのヒントを探す <span>→</span></a></div></div>
 <div class="marquee" aria-label="2月22日は猫の日、猫との暮らしを見直す日"><div class="marquee-track" aria-hidden="true"><span>2月22日は猫の日🐱　にゃん・にゃん・にゃん🐾　猫との暮らしを見直す日　🐾　爪とぎ・寝床・トイレまわりをチェック　🐾　</span><span>2月22日は猫の日🐱　にゃん・にゃん・にゃん🐾　猫との暮らしを見直す日　🐾　爪とぎ・寝床・トイレまわりをチェック　🐾　</span><span>2月22日は猫の日🐱　にゃん・にゃん・にゃん🐾　猫との暮らしを見直す日　🐾　爪とぎ・寝床・トイレまわりをチェック　🐾　</span><span>2月22日は猫の日🐱　にゃん・にゃん・にゃん🐾　猫との暮らしを見直す日　🐾　爪とぎ・寝床・トイレまわりをチェック　🐾　</span></div></div>
 <section class="nekoday" aria-label="猫の日特集"><div class="nekoday-inner"><span class="pawfloat p1" aria-hidden="true">🐾</span><span class="pawfloat p2" aria-hidden="true">🐾</span><span class="pawfloat p3" aria-hidden="true">🐾</span>
@@ -808,4 +833,31 @@ if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add(
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.08,rootMargin:'0px 0px -4% 0px'});
 els.forEach(function(e){e.classList.add('reveal');io.observe(e);});
 })();
-</script></body></html>
+</script><script id="season-band-js">
+(function(){
+  var M=[
+    ["HAPPY NEW YEAR!","新年の整理・収納を見直そう"],
+    ["HAPPY CAT DAY!","2月22日は猫の日🐱 猫との暮らしを見直す日"],
+    ["SPRING HAS COME!","新生活の準備を始めよう"],
+    ["NEW LIFE, NEW HOME!","新生活スタート、暮らしを整えよう"],
+    ["GOLDEN WEEK!","おうち時間を快適に"],
+    ["RAINY SEASON CARE","梅雨の湿気・におい対策を"],
+    ["SUMMER COOL LIFE","夏の暑さ対策、涼しく過ごそう"],
+    ["SUMMER HOLIDAY!","夏休み、おうちでゆっくり"],
+    ["AUTUMN REFRESH","秋の衣替えと整理を"],
+    ["HAPPY HALLOWEEN!🎃","秋の夜長を楽しもう"],
+    ["WINTER READY","冬支度、あったかグッズの準備を"],
+    ["MERRY CHRISTMAS!","年末の大掃除と整理を"]
+  ];
+  var m=M[new Date().getMonth()];
+  var band=document.querySelector('.seasonband');
+  if(!band)return;
+  band.setAttribute('aria-label','季節のお知らせ：'+m[0]+' '+m[1]);
+  band.querySelectorAll('.season-msg').forEach(function(el){
+    el.innerHTML='<span class="season-en"></span>　<span class="season-ja"></span>　🐾　';
+    el.querySelector('.season-en').textContent=m[0];
+    el.querySelector('.season-ja').textContent=m[1];
+  });
+})();
+</script>
+</body></html>

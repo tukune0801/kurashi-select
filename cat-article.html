@@ -362,8 +362,33 @@ html body .page-links a::after{content:" CHECK →";font-size:10px;letter-spacin
 html body footer::before{content:"ABOUT / CONTACT / PRIVACY — KURASHI SELECT";display:block;font-size:11px;letter-spacing:.26em;color:#4a6fa5;font-weight:800;margin-bottom:14px}
 html body .back::after{content:" / BACK TO TOP";font-size:10px;letter-spacing:.18em;color:#e87aa2;font-weight:800}
 </style>
+<style id="nav-season-marquee">
+/* メニューを流れるバナーに＋季節バナー（2027-01-02 ユーザー依頼「両方とも」） */
+html body header{flex-direction:column!important;align-items:stretch!important;gap:2px!important;padding-bottom:6px!important}
+html body header nav.nav-marquee{width:100%!important;max-width:100%!important;overflow:hidden!important;flex-wrap:nowrap!important;padding:0!important}
+html body .nav-track{display:flex;align-items:center;gap:8px;width:max-content;animation:navflow 46s linear infinite;will-change:transform}
+html body header nav.nav-marquee:hover .nav-track,html body header nav.nav-marquee:focus-within .nav-track,html body header nav.nav-marquee:active .nav-track{animation-play-state:paused}
+@keyframes navflow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+html body .nav-track a{flex:0 0 auto!important;white-space:nowrap!important;display:inline-flex!important;flex-direction:column;align-items:center;justify-content:center;min-height:44px;padding:4px 14px!important;font-size:13px!important;color:#3a5a9c!important}
+html body .nav-track a:hover{color:#e87aa2!important}
+/* 英語ラベル（複製分も同じ順序で） */
+html body .nav-track a::after{display:block;font-size:8px;letter-spacing:.22em;color:#e87aa2;font-weight:700;line-height:1.4;text-align:center}
+html body .nav-track a[data-en]::after{content:attr(data-en)}
+/* 季節の流れるバナー（ヘッダー直下、白背景・枠なし・柔らかい青） */
+html body .seasonband{background:#ffffff;color:#3a5a9c;overflow:hidden;padding:7px 0 9px}
+html body .season-track{display:flex;width:max-content;animation:seasonflow 38s linear infinite;will-change:transform}
+html body .seasonband:hover .season-track,html body .seasonband:active .season-track{animation-play-state:paused}
+@keyframes seasonflow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+html body .season-track span{white-space:nowrap;font-size:13px;font-weight:700;letter-spacing:.06em;padding-right:12px}
+html body .season-track .season-en{color:#e87aa2;letter-spacing:.14em}
+@media (prefers-reduced-motion:reduce){
+  html body .nav-track,html body .season-track{animation:none!important}
+  html body header nav.nav-marquee{overflow-x:auto!important}
+  html body .seasonband{overflow-x:auto}
+}
+</style>
 </head><body>
-<header><a href="index.html"><b>くらしセレクト</b></a><nav><a href="index.html">トップ</a><a href="index.html#articles">お役立ち記事</a><a href="index.html#items">商品を見る</a></nav></header>
+<header><a href="index.html"><b>くらしセレクト</b></a><nav class="nav-marquee" aria-label="メニュー"><div class="nav-track"><a data-en="TOP" href="index.html">トップ</a><a data-en="SHOP" href="index.html#articles">お役立ち記事</a><a data-en="STORY" href="index.html#items">商品を見る</a><a tabindex="-1" aria-hidden="true" data-en="TOP" href="index.html">トップ</a><a tabindex="-1" aria-hidden="true" data-en="SHOP" href="index.html#articles">お役立ち記事</a><a tabindex="-1" aria-hidden="true" data-en="STORY" href="index.html#items">商品を見る</a></div></nav></header><div class="seasonband" role="note" aria-label="季節のお知らせ"><div class="season-track" aria-hidden="true"><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span><span class="season-msg"></span></div></div>
 <main><div class="eyebrow">LIVING EDITORIAL</div><h1>猫用品の選び方</h1><p class="lead">猫用品は<strong class="acc">「人気だから」</strong>ではなく、その猫の体格・性格・暮らす部屋に合うかどうかで満足度が決まります。爪とぎ、食器、毛取り、ケア用品、寝床まで、買う順番と選び方の基準を、<strong class="acc2">失敗</strong>しやすいポイントとあわせてまとめました。</p><p class="prtop">【PR】この記事には楽天アフィリエイトの広告リンクが含まれます。価格・送料・在庫・口コミは変動するため、最新情報は各商品ページでご確認ください。紹介は編集部のおすすめで、売上順位や口コミ順位ではありません。</p><section><h2>2月22日は猫の日<span class="catsway" aria-hidden="true">🐱</span> 猫の日に見直したい3つの場面<span class="pawtrail" aria-hidden="true"><i>🐾</i><i>🐾</i><i>🐾</i><i>🐾</i></span></h2>
 <p>2月22日は「にゃん・にゃん・にゃん」の語呂合わせから生まれた猫の日です。新しい物を増やす前に、いま使っている物が<strong class="acc">猫の好みと部屋に合っているか</strong>を見直す日にしてみましょう。見直しやすいのは、次の3つの場面です。</p>
 <h3>くつろぎの場面：寝床・ハンモック</h3>
@@ -385,4 +410,31 @@ if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add(
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.08,rootMargin:'0px 0px -4% 0px'});
 els.forEach(function(e){e.classList.add('reveal');io.observe(e);});
 })();
-</script></body></html>
+</script><script id="season-band-js">
+(function(){
+  var M=[
+    ["HAPPY NEW YEAR!","新年の整理・収納を見直そう"],
+    ["HAPPY CAT DAY!","2月22日は猫の日🐱 猫との暮らしを見直す日"],
+    ["SPRING HAS COME!","新生活の準備を始めよう"],
+    ["NEW LIFE, NEW HOME!","新生活スタート、暮らしを整えよう"],
+    ["GOLDEN WEEK!","おうち時間を快適に"],
+    ["RAINY SEASON CARE","梅雨の湿気・におい対策を"],
+    ["SUMMER COOL LIFE","夏の暑さ対策、涼しく過ごそう"],
+    ["SUMMER HOLIDAY!","夏休み、おうちでゆっくり"],
+    ["AUTUMN REFRESH","秋の衣替えと整理を"],
+    ["HAPPY HALLOWEEN!🎃","秋の夜長を楽しもう"],
+    ["WINTER READY","冬支度、あったかグッズの準備を"],
+    ["MERRY CHRISTMAS!","年末の大掃除と整理を"]
+  ];
+  var m=M[new Date().getMonth()];
+  var band=document.querySelector('.seasonband');
+  if(!band)return;
+  band.setAttribute('aria-label','季節のお知らせ：'+m[0]+' '+m[1]);
+  band.querySelectorAll('.season-msg').forEach(function(el){
+    el.innerHTML='<span class="season-en"></span>　<span class="season-ja"></span>　🐾　';
+    el.querySelector('.season-en').textContent=m[0];
+    el.querySelector('.season-ja').textContent=m[1];
+  });
+})();
+</script>
+</body></html>
